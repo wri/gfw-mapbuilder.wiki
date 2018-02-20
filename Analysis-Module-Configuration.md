@@ -21,8 +21,8 @@ customAnalysisModules = [
 
 This is an example of a module that you may configure with no ui elements or parameters.
 
-For information on the supported `chartTypes` and required properties for each type, see the [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Chart-Types) wiki page.
+For information on the supported `chartTypes` and required properties for each type, see the [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types) wiki page.
 
-If you would like to add parameters see the [Params](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Params) wiki page.
+If you would like to add parameters see the [Params](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Params) wiki page.
 
-If you would like one of your api endpoint parameters to be configured by the user see the [UI Params](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-UI-Params) wiki page. 
+If you would like one of your api endpoint parameters to be configured by the user see the [UI Params](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-UI-Params) wiki page. 
