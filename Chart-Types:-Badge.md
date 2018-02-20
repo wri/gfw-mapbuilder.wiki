@@ -29,3 +29,25 @@ Your api response looks like this:
 ```
 
 The `value` is what you would like to display to the user so your `valueAttribute` would be `'data.attributes.value'`
+
+### `label` [Object][String]
+The label object here has the same format as all of the other label properties in the app configuration.
+
+```js
+  label: {
+    en: 'Active Fires',
+    es: 'Incendios activos',
+    fr: 'Feux actifs',
+    ...
+  }
+```
+At a minimum you must configure a label for the application's active language.
+
+## Optional Properties
+### `color` [String]
+
+A valid css color value. This controls the color of the border and the value.
+
+```
+  color: '#000000'
+```
