@@ -47,13 +47,13 @@ The maximum selectable date for the calendar. This property only applies to the 
 _**Note:** This must be in the format `YYYY-MM-DD`_
 
 ### `defaultStartDate` [String]
-The default selected date. If a `minDate` is set, this date must be greater than the `minDate`. This property only applies to the 'start' calendar if [`multi`](#multi-bool) is set to 'true'.
+The default selected date. If a `minDate` is set, this date must be after the `minDate`. This property only applies to the 'start' calendar if [`multi`](#multi-bool) is set to 'true'.
 
 _**Note:** This must be in the format `YYYY-MM-DD`_
 
 ### `defaultEndDate` [String]
 _(Do not include this property if [`multi`](#multi-bool) is set to `false`)_
 
-The default selected 'end' date. This property applies to the end calendar.
+The default selected 'end' date. If a `maxDate` is set, this date must be before the `maxDate`. This property applies to the end calendar.
 
 _**Note:** This must be in the format `YYYY-MM-DD`_
