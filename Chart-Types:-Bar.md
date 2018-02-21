@@ -1,6 +1,6 @@
 ## What it looks like
 
-![badge](https://github.com/wri/gfw-mapbuilder/blob/custom_analysis/wiki-images/bar.png)
+![bar](https://github.com/wri/gfw-mapbuilder/blob/custom_analysis/wiki-images/bar.png)
 
 ## How to use this chart type
 
