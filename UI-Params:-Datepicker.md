@@ -36,9 +36,6 @@ Set this option to `true` if you would like to include a second datepicker
 
 ## Optional Properties
 
-### `step` [Number]
-The distance between slider values
-
 ### `minDate` [String]
 The minimum selectable date for the calendar. This property only applies to the 'start' calendar if [`multi`](#multi-bool) is set to `true`.
 
