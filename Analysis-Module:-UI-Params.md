@@ -1,5 +1,13 @@
 ## UI Params
 
+You may optionally choose to allow a user to select param values before running the analysis.
+
+Note: This is not required. If you don't need/want to use this you will need to add
+```
+uiParams: 'none'
+```
+to your analysis module config. If you do use this, see the following:
+
 ## Required Properties
 
 ### `label` [Object][String]
