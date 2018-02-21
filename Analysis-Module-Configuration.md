@@ -17,7 +17,6 @@ analysisModules = [
     badgeLabel: {
       en: 'Total Loss'
     },
-    chartBounds: [2001, 2016],
     uiParams: 'none'
   }
 ]
