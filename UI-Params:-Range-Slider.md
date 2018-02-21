@@ -16,6 +16,7 @@ This is the parameter name for the 'start' slider value.
 
 ### `endParamName` [String]
 _(not required if [`combineParams`](#combineparams-bool) is set to `true`)_
+
 This is the parameter name for the 'end' slider value.
 
 ### `combineParams` [Bool]
