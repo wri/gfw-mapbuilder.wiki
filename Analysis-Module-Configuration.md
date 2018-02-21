@@ -12,11 +12,11 @@ analysisModules = [
       en: 'New Analysis Module'
     },
     analysisUrl: 'https://production-api.globalforestwatch.org/v1/umd-loss-gain',
-    valueAttribute: 'data.attributes.loss'
+    valueAttribute: 'data.attributes.loss',
     chartType: 'badge',
     badgeLabel: {
       en: 'Total Loss'
-    }
+    },
     chartBounds: [2001, 2016],
     uiParams: 'none'
   }
