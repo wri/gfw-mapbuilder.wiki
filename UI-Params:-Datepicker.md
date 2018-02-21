@@ -4,6 +4,8 @@ This UI Element allows the user to select dates.
 
 ![datepicker](https://github.com/wri/gfw-mapbuilder/blob/custom_analysis/wiki-images/datepicker.png)
 
+Open:
+
 ![datepicker-open](https://github.com/wri/gfw-mapbuilder/blob/custom_analysis/wiki-images/datepicker-open.png)
 
 ## How to use this UI Element
