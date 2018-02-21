@@ -4,7 +4,7 @@ Welcome to the analysis module config page. Here you can learn about how to add 
 ## Module example
 
 ```js
-customAnalysisModules = [
+analysisModules = [
   ...,
   {
     analysisId: 'NEW_ANALYSIS_MODULE',
