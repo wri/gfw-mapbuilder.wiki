@@ -11,6 +11,10 @@ This UI Element allows the user to select between a range of values.
 
 ## Required Properties
 
+### `bounds` [Array(2)]
+The slider bounds
+Ex: `[2001, 2016]`
+
 ### `startParamName` [String]
 This is the parameter name for the 'start' slider value.
 
@@ -20,4 +24,24 @@ _(not required if [`combineParams`](#combineparams-bool) is set to `true`)_
 This is the parameter name for the 'end' slider value.
 
 ### `combineParams` [Bool]
+Set this to true if both slider bounds should be included in one param name.
 
+### `valueSeparator` [String]
+_(not required if [`combineParams`](#combineparams-bool) is set to `false`)_
+
+The character that should separate the slider bounds if using `combineParams`.
+Ex:
+`valueSeparator: ','` would create a query param that looks like `yearRange=2001,2008`
+
+## Optional Properties
+
+### `step` [Number]
+The distance between slider values
+
+### `valueType` [String] - one of: `date`
+_(currently this only supports `'date'`)_
+
+Only use this property if your slider values are four digit year values (2001). This will convert the slider values to dates:
+
+Ex Start Value: `2001-01-01`
+Ex End Value: `2008-12-31`
