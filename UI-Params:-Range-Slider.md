@@ -41,7 +41,7 @@ The distance between slider values
 ### `valueType` [String] - one of: `date`
 _(currently this only supports `'date'`)_
 
-Only use this property if your slider values are four digit year values (2001) *AND* your api expects a date. This will convert the slider values to dates:
+Only use this property if your slider values are four digit year values (2001) *AND* your api expects a date. This will convert the slider values to dates that include the full years:
 
 Ex Start Value: `2001-01-01`
 Ex End Value: `2008-12-31`
