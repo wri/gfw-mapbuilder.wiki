@@ -15,5 +15,5 @@ The label object here has the same format as all of the other label properties i
 ```
 At a minimum, you must configure a label for the application's active language.
 
-### 'name' [String]
+### `name` [String]
 This is the TCD parameter name
