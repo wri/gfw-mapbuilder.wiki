@@ -25,8 +25,6 @@ This is the range of the chart's y-axis. It should be an array of 2 (two) values
 
 `chartBounds: [2001, 2016]`
 
-The `value` is what you would like to display to the user so your `valueAttribute` would be `'data.attributes.value'`
-
 ## Optional Properties
 ### `valueAttribute` [String]
 The application expects your api to return an array, but you can also return an object where your return array is a property nested in that object. You must use the `valueAttribute` property to tell the app where to look for the correct property.
