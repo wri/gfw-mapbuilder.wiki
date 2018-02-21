@@ -14,7 +14,8 @@ This UI Element allows the user to select between a range of values.
 ### `startParamName` [String]
 This is the parameter name for the 'start' slider value.
 
-### `endParamName` [String] (NOT required IF [`combineParams`](#combineParams-Bool) is set to `true`)
+### `endParamName` [String]
+_(not required if [`combineParams`](#combineparams-bool) is set to `true`)_
 This is the parameter name for the 'end' slider value.
 
 ### `combineParams` [Bool]
