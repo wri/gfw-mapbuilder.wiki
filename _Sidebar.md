@@ -1,4 +1,5 @@
 [Home](https://github.com/wri/gfw-mapbuilder/wiki)
+
 [Analysis Module Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
   * [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types)
     * [Badge](https://github.com/wri/gfw-mapbuilder/wiki/Chart-Types:-Badge)
