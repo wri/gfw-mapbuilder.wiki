@@ -1,5 +1,4 @@
-1. Download the [Layout Template MXD](http://wri-sites.s3.amazonaws.com/forest-atlas.org/assets.forest-
-atlas.org/shared/help/GFW_Mapbuilder_Landscape.mxd), modify as needed and save it in an empty folder on your server.
+1. Download the [Layout Template MXD](http://wri-sites.s3.amazonaws.com/forest-atlas.org/assets.forest-atlas.org/shared/help/GFW_Mapbuilder_Landscape.mxd), modify as needed and save it in an empty folder on your server.
 
 2. Run the Export Web Map tool from the Server ToolBox
 
@@ -11,7 +10,7 @@ atlas.org/shared/help/GFW_Mapbuilder_Landscape.mxd), modify as needed and save i
 
 4. Open the result window and share the Export Web Map tool as geoprocessing service
 
-[http://wri-sites.s3.amazonaws.com/forest-atlas.org/assets.forest-atlas.org/shared/help/export_webmap_results.png](Export webmap results)
+![Export webmap results](http://wri-sites.s3.amazonaws.com/forest-atlas.org/assets.forest-atlas.org/shared/help/export_webmap_results.png)
 
 5. Make sure your service executes asynchronous
 
