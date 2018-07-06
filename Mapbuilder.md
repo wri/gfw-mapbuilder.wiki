@@ -56,9 +56,9 @@ Each mapbuilder application includes configurable attributes which a user can de
 **iso** ||*text*|
 **viirsFires** |If true then the viirsFires layer from NASA will be included in the map|*boolean*|`"viirsFires":true,`
 **modisFires** |If true then the modisFires layer from NASA will be included in the map|*boolean*|`"modisFires":true,`
-**intactForests** |If true then the Intact forests layer which identifies the world’s last remaining unfragmented forest landscapes, will be included in the |*boolean*|`"intactForests":true,`
+**intactForests** |If true then the Intact forests layer which identifies the world’s last remaining unfragmented forest landscapes, will be included in the map|*boolean*|`"intactForests":true,`
 **aboveGroundBiomass** |If true then the above ground biomass layer which shows carbon density values of aboveground live woody biomass across the tropics will be included in the map|*boolean*|`"aboveGroundBiomass":true,`
-**landcover** ||*boolean*|
+**landcover** |If true then the global land cover layer will be included in the map|*boolean*|`"landcover":true,`
 **mangroves** ||*boolean*|
 **sadAlerts** ||*boolean*|
 **gladAlerts** ||*boolean*|
