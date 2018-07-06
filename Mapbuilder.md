@@ -63,3 +63,10 @@ Each mapbuilder application includes configurable attributes which a user can de
 **gladAlerts** ||*boolean*|
 **terraIAlerts** ||*boolean*|
 **webmapMenuName** ||*boolean*|
+
+## Analysis Moduale
+
+The Analysis module provides users with the opportunity to define additional custom analysis modules. These modules are dependent on the gfw widgets registered to the GFW API so users who would like to define a custom module must firest create and register and widget.   
+
+## Layer Groups
+
