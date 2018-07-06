@@ -64,9 +64,9 @@ Each mapbuilder application includes configurable attributes which a user can de
 **terraIAlerts** ||*boolean*|
 **webmapMenuName** ||*boolean*|
 
-###Example Code
-***json
-{
+### Example Code
+
+***json{
   "webmap": "627f5acea77342048f96b470abbdfa4b",
   "title": "French Title",
   "subtitle": "French Subtitle",
@@ -104,8 +104,7 @@ Each mapbuilder application includes configurable attributes which a user can de
   "webmapMenuName": "French Menu title",
   "sharinghost": "https://www.arcgis.com",
   "analyticsCode": "",
-}
-***
+}***
 ## Analysis Moduale
 
 The Analysis module provides users with the opportunity to define additional custom analysis modules. These modules are dependent on the gfw widgets registered to the GFW API so users who would like to define a custom module must firest create and register and widget.   
