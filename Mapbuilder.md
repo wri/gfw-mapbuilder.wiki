@@ -59,10 +59,10 @@ Each mapbuilder application includes configurable attributes which a user can de
 **intactForests** |If true then the Intact forests layer which identifies the world’s last remaining unfragmented forest landscapes, will be included in the map|*boolean*|`"intactForests":true,`
 **aboveGroundBiomass** |If true then the above ground biomass layer which shows carbon density values of aboveground live woody biomass across the tropics will be included in the map|*boolean*|`"aboveGroundBiomass":true,`
 **landcover** |If true then the global land cover layer will be included in the map|*boolean*|`"landcover":true,`
-**mangroves** ||*boolean*|
-**sadAlerts** ||*boolean*|
-**gladAlerts** ||*boolean*|
-**terraIAlerts** ||*boolean*|
+**mangroves** |If true then the global mangrove forest layer will be included in the map|*boolean*|`"mangroves":true,`
+**sadAlerts** |If true then the sad alerts layer will be included in the map|*boolean*|`"sadAlerts":true,`
+**gladAlerts** |If true then the glad alerts layer will be included in the map|*boolean*|`"gladAlerts":true,`
+**terraIAlerts** |If true then the terraIAlerts alerts layer will be included in the map|*boolean*|`"terraIAlerts":true,`
 **webmapMenuName** ||*boolean*|
 
 ### Example Code
