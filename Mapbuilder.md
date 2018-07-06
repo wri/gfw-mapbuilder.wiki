@@ -29,4 +29,6 @@ Each mapbuilder application includes configurable attributes which a user can de
 **alternativeLanguage** ||*text*|
 **alternativeLanguageTitle** ||*text*|
 **alternativeLanguageSubTitle** ||*text*|
-**alternativeLanguageSubTitle** ||*text*|
+**alternativeMapThemes** ||*text*|
+**alternativeNarrative** ||*text*|
+**alternativeWebmapMenuName** ||*text*|
