@@ -8,5 +8,12 @@ Each mapbuilder application includes several configurable attributes which a use
 
 *Property* | *Explanation* | *Data type*
 --- | --- | ---
-**title** ||
-
+**title** ||*string*
+**subtitle** ||*string*
+**logoUrl** ||*string*
+**logolinkUrl** ||*string*
+**aboutLinkUrl** ||*string*
+**downloadLinkUrl** ||*string*
+**printServiceUrl** ||*string*
+**maskServiceUrl** ||*string*
+**mapThemeIds** ||*string*
