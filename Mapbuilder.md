@@ -1,10 +1,12 @@
-### Overview
+## Overview
 
 Map Builder is a configurable application which allows users to build their own mapping portal, by combining national data-sets with global GFW data. The application includes powerful analytical tools and customizable analysis and visualization options. Custom data layers are typically hosted on ArcGIS Online or an ARCGIS Enterprise Server as services and web maps which are then brought into the application. Map builder users a json. file and users with basic programming skills are able to customize the application by editing the value-attribute pairs in the json.   
 
-###  Main Properties
+## Main Properties
 
 Each mapbuilder application includes configurable attributes which a user can define by editing the attribute-value pairs in the json file. The table below lists the main attributes which a user can configure. 
+
+### General Settings
 
 *Property* | *Explanation* | *Data type*|*example*
 --- | --- | ---| ---
