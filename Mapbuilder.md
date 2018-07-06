@@ -8,9 +8,9 @@ Each mapbuilder application includes configurable attributes which a user can de
 
 ### General Settings
 
-*Property* | *Explanation* | *Data type*|*example*
+*Property* | *Explanation* | *Data type*|*example*`
 --- | --- | ---| ---
-**webmap**||*string*|
+**webmap**|ID for web map to use in the mapbuilder application |*string*|`"webmap": "627f5acea77342048f96b470abbdfa4b",`
 **title** ||*string*|
 **subtitle** ||*string*|
 **logoUrl** ||*string*|
