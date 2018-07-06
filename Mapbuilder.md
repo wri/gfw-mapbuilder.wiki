@@ -25,6 +25,7 @@ Each mapbuilder application includes configurable attributes which a user can de
 **hideFooter** ||*boolean*|
 **includeMyGFWLogin** ||*boolean*|
 **navLinksInNewTab** ||*boolean*|
+**sharinghost** ||*text*|
 
 ### Language Settings
 
