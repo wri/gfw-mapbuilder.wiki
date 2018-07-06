@@ -49,6 +49,8 @@ Each mapbuilder application includes configurable attributes which a user can de
 
 ### Layer / Analysis Settings
 
+*Property* | *Explanation* | *Data type*|*example*
+--- | --- | ---| ---
 **iso** ||*text*|
 ** viirsFires** ||*boolean*|
 **modisFires** ||*boolean*|
