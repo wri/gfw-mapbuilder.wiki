@@ -6,24 +6,27 @@ Map Builder is a configurable application which allows users to build their own 
 
 Each mapbuilder application includes configurable attributes which a user can define by editing the attribute-value pairs in the json file. The table below lists the main attributes which a user can configure. 
 
-*Property* | *Explanation* | *Data type*
---- | --- | ---
-**title** ||*string*
-**subtitle** ||*string*
-**logoUrl** ||*string*
-**logolinkUrl** ||*string*
-**aboutLinkUrl** ||*string*
-**downloadLinkUrl** ||*string*
-**printServiceUrl** ||*string*
-**maskServiceUrl** ||*string*
-**mapThemeIds** ||*string*
-**mapThemes** ||*string*
-**narrative** ||*string*
-**hideHeader** ||*boolean*
-**hideFooter** ||*boolean*
-**includeMyGFWLogin** ||*boolean*
-**navLinksInNewTab** ||*boolean*
-**language** ||*text*
-**useAlternativeLanguage** ||*boolean*
-**alternativeWebmap** ||*text*
-**alternativeLanguage** ||*text*
+*Property* | *Explanation* | *Data type*|*example*
+--- | --- | ---| ---
+**title** ||*string*|
+**subtitle** ||*string*|
+**logoUrl** ||*string*|
+**logolinkUrl** ||*string*|
+**aboutLinkUrl** ||*string*|
+**downloadLinkUrl** ||*string*|
+**printServiceUrl** ||*string*|
+**maskServiceUrl** ||*string*|
+**mapThemeIds** ||*string*|
+**mapThemes** ||*string*|
+**narrative** ||*string*|
+**hideHeader** ||*boolean*|
+**hideFooter** ||*boolean*|
+**includeMyGFWLogin** ||*boolean*|
+**navLinksInNewTab** ||*boolean*|
+**language** ||*text*|
+**useAlternativeLanguage** ||*boolean*|
+**alternativeWebmap** ||*text*|
+**alternativeLanguage** ||*text*|
+**alternativeLanguageTitle** ||*text*|
+**alternativeLanguageSubTitle** ||*text*|
+**alternativeLanguageSubTitle** ||*text*|
