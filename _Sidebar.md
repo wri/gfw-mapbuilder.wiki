@@ -1,5 +1,7 @@
 [Map Builder Overview](https://github.com/wri/gfw-mapbuilder/wiki/Mapbuilder)
 
+[Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
+
 [Home](https://github.com/wri/gfw-mapbuilder/wiki)
 
 [Analysis Module Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
