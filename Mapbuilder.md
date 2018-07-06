@@ -46,8 +46,8 @@ Each mapbuilder application includes configurable attributes which a user can de
 
 *Property* | *Explanation* | *Data type*|*example*
 --- | --- | ---| ---
-**includeDocumentsTab** ||*boolean*|
-**includeMeasurementTab** ||*boolean*|
+**includeDocumentsTab** |Include documents tab in application|*boolean*|`"includeDocumentsTab":true,`
+**includeMeasurementTab** |Include the measurement tab in application|*boolean*|`"includeMeasurementTab":true,`
 
 ### Layer / Analysis Settings
 
