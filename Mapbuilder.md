@@ -66,7 +66,8 @@ Each mapbuilder application includes configurable attributes which a user can de
 
 ### Example Code
 
-```json{
+```json
+{
   "webmap": "627f5acea77342048f96b470abbdfa4b",
   "title": "French Title",
   "subtitle": "French Subtitle",
