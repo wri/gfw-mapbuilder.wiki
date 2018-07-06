@@ -14,7 +14,7 @@ Each mapbuilder application includes configurable attributes which a user can de
 **title** |Title for the mapbuilder application|*string*|`"title":My mapbuilder application,`
 **subtitle** |Subtitle for mapbuilder application |*string*|
 **logoUrl** |Url for an image of your organization's logo|*string*|`logoUrl: https://my.gfw-mapbuilder.org/img/gfw-logo.png,`
-**logolinkUrl** |Url for the website your application will link to when users click on your organization logo|*string*|`"logoLinkUrl": "https://www.gfw-mapbuilder.org/"`
+**logolinkUrl** |Url for the website your application will link to when users click on your organization logo|*string*|`"logoLinkUrl": "https://www.gfw-mapbuilder.org/",`
 **aboutLinkUrl** ||*string*|
 **downloadLinkUrl** ||*string*|
 **printServiceUrl** ||*string*|
