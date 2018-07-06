@@ -1,6 +1,6 @@
 ## Overview
 
-Map Builder is a configurable application which allows users to build their own mapping portal, by combining national data-sets with global GFW data. The application includes powerful analytical tools and customizable analysis and visualization options. Custom data layers are typically hosted on ArcGIS Online or an ARCGIS Enterprise Server as services and web maps which are then brought into the application. Map builder users a json. file and users with basic programming skills are able to customize the application by editing the value-attribute pairs in the json.   
+Map Builder is a configurable application which allows users to build their own mapping application, by combining national data-sets with global GFW data. The application includes powerful forest and land cover analysis tools and customizable analysis and visualization options. Custom data layers are typically hosted on ArcGIS Online or an ARCGIS Enterprise Server as services and web maps which are then brought into the application. Map builder uses a json. file and users with basic programming skills are able to customize the application by editing the value-attribute pairs in the json.   
 
 ## Main Properties
 
@@ -63,7 +63,7 @@ Each mapbuilder application includes configurable attributes which a user can de
 **sadAlerts** |If true then the sad alerts layer will be included in the map|*boolean*|`"sadAlerts":true,`
 **gladAlerts** |If true then the glad alerts layer will be included in the map|*boolean*|`"gladAlerts":true,`
 **terraIAlerts** |If true then the terraIAlerts alerts layer will be included in the map|*boolean*|`"terraIAlerts":true,`
-**webmapMenuName** |Heading in menu for user defined group of layers|*text*|
+**webmapMenuName** |Heading in menu for user defined group of layers|*text*|`"webmapMenuName":true,`
 
 ### Example Code
 
