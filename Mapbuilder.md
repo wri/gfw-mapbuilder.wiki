@@ -8,5 +8,5 @@ Each mapbuilder application includes several configurable attributes which a use
 
 *Property* | *Explanation* | *Data type*
 --- | --- | ---
-*title* ||
+**title** ||
 
