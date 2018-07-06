@@ -10,6 +10,7 @@ Each mapbuilder application includes configurable attributes which a user can de
 
 *Property* | *Explanation* | *Data type*|*example*
 --- | --- | ---| ---
+**webmap**||*string*|
 **title** ||*string*|
 **subtitle** ||*string*|
 **logoUrl** ||*string*|
