@@ -104,7 +104,8 @@ Each mapbuilder application includes configurable attributes which a user can de
   "webmapMenuName": "French Menu title",
   "sharinghost": "https://www.arcgis.com",
   "analyticsCode": "",
-}```
+}
+```
 
 
 ## Analysis Moduale
