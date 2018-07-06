@@ -64,6 +64,48 @@ Each mapbuilder application includes configurable attributes which a user can de
 **terraIAlerts** ||*boolean*|
 **webmapMenuName** ||*boolean*|
 
+###Example Code
+***json
+{
+  "webmap": "627f5acea77342048f96b470abbdfa4b",
+  "title": "French Title",
+  "subtitle": "French Subtitle",
+  "logoUrl": "./css/images/gfw-logo.png",
+  "logoLinkUrl": "https://www.gfw-mapbuilder.org/",
+  "aboutLinkUrl": "",
+  "downloadLinkUrl": "",
+  "printServiceUrl": "https://gis.forest-atlas.org/server/rest/services/print/ExportWebMap/GPServer/Export%20Web%20Map",
+  "maskServiceUrl": "",
+  "mapThemeIds": "",
+  "mapThemes": "",
+  "narrative": "French narrative",
+  "includeSubscribeButton": true,
+  "includeMyGFWLogin": true,
+  "navLinksInNewTab": false,
+  "language": "fr",
+  "useAlternativeLanguage": true,
+  "alternativeWebmap": "6d8d979c2cb54083ba8569b96b6b0f6f",
+  "alternativeLanguage": "en",
+  "alternativeLanguageTitle": "English Title",
+  "alternativeLanguageSubtitle": "English Subtitle",
+  "alternativeMapThemes": "",
+  "alternativeNarrative": "English Narrative",
+  "alternativeWebmapMenuName": "English Menu Title",
+  "includeDocumentsTab": true,
+  "iso": "COD",
+  "activeFires": true,
+  "intactForests": true,
+  "aboveGroundBiomass": true,
+  "landCover": true,
+  "mangroves": true,
+  "sadAlerts": true,
+  "gladAlerts": true,
+  "terraIAlerts": true,
+  "webmapMenuName": "French Menu title",
+  "sharinghost": "https://www.arcgis.com",
+  "analyticsCode": "",
+}
+***
 ## Analysis Moduale
 
 The Analysis module provides users with the opportunity to define additional custom analysis modules. These modules are dependent on the gfw widgets registered to the GFW API so users who would like to define a custom module must firest create and register and widget.   
