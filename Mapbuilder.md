@@ -63,7 +63,7 @@ Each mapbuilder application includes configurable attributes which a user can de
 **sadAlerts** |If true then the sad alerts layer will be included in the map|*boolean*|`"sadAlerts":true,`
 **gladAlerts** |If true then the glad alerts layer will be included in the map|*boolean*|`"gladAlerts":true,`
 **terraIAlerts** |If true then the terraIAlerts alerts layer will be included in the map|*boolean*|`"terraIAlerts":true,`
-**webmapMenuName** ||*boolean*|
+**webmapMenuName** |Heading in menu for user defined group of layers|*text*|
 
 ### Example Code
 
