@@ -53,7 +53,7 @@ Each mapbuilder application includes configurable attributes which a user can de
 *Property* | *Explanation* | *Data type*|*example*
 --- | --- | ---| ---
 **iso** ||*text*|
-** viirsFires** ||*boolean*|
+**viirsFires** ||*boolean*|
 **modisFires** ||*boolean*|
 **intactForests** ||*boolean*|
 **aboveGroundBiomass** ||*boolean*|
