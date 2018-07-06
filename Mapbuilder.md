@@ -47,3 +47,16 @@ Each mapbuilder application includes configurable attributes which a user can de
 **includeDocumentsTab** ||*boolean*|
 **includeMeasurementTab** ||*boolean*|
 
+### Layer / Analysis Settings
+
+**iso** ||*text*|
+** viirsFires** ||*boolean*|
+**modisFires** ||*boolean*|
+**intactForests** ||*boolean*|
+**aboveGroundBiomass** ||*boolean*|
+**landcover** ||*boolean*|
+**mangroves** ||*boolean*|
+**sadAlerts** ||*boolean*|
+**gladAlerts** ||*boolean*|
+**terraIAlerts** ||*boolean*|
+**webmapMenuName** ||*boolean*|
