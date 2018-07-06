@@ -39,3 +39,11 @@ Each mapbuilder application includes configurable attributes which a user can de
 **alternativeMapThemes** ||*text*|
 **alternativeNarrative** ||*text*|
 **alternativeWebmapMenuName** ||*text*|
+
+### Tab Settings
+
+*Property* | *Explanation* | *Data type*|*example*
+--- | --- | ---| ---
+**includeDocumentsTab** ||*boolean*|
+**includeMeasurementTab** ||*boolean*|
+
