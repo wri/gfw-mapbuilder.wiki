@@ -13,8 +13,8 @@ Each mapbuilder application includes configurable attributes which a user can de
 **webmap**|ID for web map to use in the mapbuilder application |*string*|`"webmap": "627f5acea77342048f96b470abbdfa4b",`
 **title** |Title for the mapbuilder application|*string*|"title":`My mapbuilder application,`
 **subtitle** |Subtitle for mapbuilder application |*string*|
-**logoUrl** |Url for an image of your organization's logo|*string*|
-**logolinkUrl** ||*string*|`logolinkUrl: https://my.gfw-mapbuilder.org/img/gfw-logo.png,`
+**logoUrl** |Url for an image of your organization's logo|*string*|`logoUrl: https://my.gfw-mapbuilder.org/img/gfw-logo.png,`
+**logolinkUrl** |Url for the website your application will link to when users click on your organization logo|*string*|`logolinkUrl:"logoLinkUrl": "https://www.gfw-mapbuilder.org/"`
 **aboutLinkUrl** ||*string*|
 **downloadLinkUrl** ||*string*|
 **printServiceUrl** ||*string*|
