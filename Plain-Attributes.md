@@ -31,7 +31,7 @@ Language settings allow users to specify the primary language for the applicatio
 
 *Property* | *Explanation* | *Data type*|*example*
 --- | --- | ---| ---
-**language** ||*text*|
+**language** |Identifies the language for the application. Currently, the available languages are English (en), French (Fr), Spanish (es),Portugese (pt),Indonesian (id),Chinese (zh), or Georgian (ka)   |*text*|"language": "fr",
 **useAlternativeLanguage** ||*boolean*|
 **alternativeWebmap** ||*text*|
 **alternativeLanguage** ||*text*|
