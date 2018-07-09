@@ -4,12 +4,14 @@ The layer panel is used to configure the layers groups, layers, and labels objec
 
 ## Layer Group
 
-A layer group refers to a group of layers which are sorted together based on a similar topic or theme. For instance, the default application configuration includes the land cover and land cover dynamics which contain data from the Global GFW application. Users have the ability to customize existing layer groups or add custom layers groups containing their own data. Custom groups are object defined based on a unique key. The layer group configuration parameters are listed below:
+A layer group refers to a group of layers which are sorted together based on a similar topic or theme. For instance, the default application configuration includes the land cover and land cover dynamics layer groups which contain data from the Global GFW application. Users have the ability to customize existing layer groups or add custom layers groups containing their own data. Custom groups are object defined based on a unique key. The layer group configuration parameters are listed below:
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
 GroupType|Specifies the type of layer group: <ul><li>checkbox</li><li>radio</li><li>nested</li></ul>See detailed description below table |*string*|`"groupType": "checkbox",`
 order|Specifies the order or the layer group in the layer tab|*Numeric*|`"order": 4`
+label|Contains a list of label objects|Label Object|
+layers| Contains a list of layers|
 
 There are currently three types of layers to choose from:
 
