@@ -1,4 +1,4 @@
-The tables below provide a list of the plain attributes which a user can edit in the json file. There are four main types of settings: General Settings, Tab Settings, and Analysis / Layer Settings. An example json list of the plain attributes is also provided. 
+The tables below provide a list of the plain attribute settings which a user can edit in the json file. There are four main types of settings: General Settings, Tab Settings, and Analysis / Layer Settings. An example json list of the plain attributes is also provided. 
 
 
 ### General Settings
