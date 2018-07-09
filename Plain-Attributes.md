@@ -42,15 +42,15 @@ The available languages are:
 
 *Property* | *Explanation* | *Data type*|*example*|
 |---|---|---|---|
-**language** |Identifies the language for the application.  |*text*|`"language": "fr",`|
+**language** |Identifies the language for the application.  |*string*|`"language": "fr",`|
 **useAlternativeLanguage** *(optional)* |If true then application will be translated into another language|*boolean*|`"useAlternativeLanguage": true,`
 **alternativeWebmap** *(optional)* |ID from ArcGIS Online or Server for web map to use in alternative language|*text*|`"alternativeWebmap": "6d8d979c2cb54083ba8569b96b6b0f6f",`
 **alternativeLanguage** *(optional)* |Identifies alternative language for the application|*text*|`"alternativeLanguage": "en",`
 **alternativeLanguageTitle** *(optional)* |Title for the mapbuilder application in alternative language|*text*|`"alternativeLanguageTitle": "English Title",`
-**alternativeLanguageSubTitle** *(optional)* |Subtitle for mapbuilder application in alternative language|*text*|`  "alternativeLanguageSubtitle": "English Subtitle",`
-**alternativeMapThemes** *(optional)* ||*text*|
-**alternativeNarrative** *(optional)* ||*text*|
-**alternativeWebmapMenuName** *(optional)* ||*text*|
+**alternativeLanguageSubTitle** *(optional)* |Subtitle for mapbuilder application in alternative language|*string*|`  "alternativeLanguageSubtitle": "English Subtitle",`
+**alternativeMapThemes** *(optional)* ||*string*|
+**alternativeNarrative** *(optional)* ||*string*|
+**alternativeWebmapMenuName** *(optional)* ||*string*|
 
 ### Tab Settings
 
@@ -67,13 +67,13 @@ The available languages are:
 **viirsFires** |If true then the viirsFires layer from NASA will be included in the map|*boolean*|`"viirsFires":true,`
 **modisFires** |If true then the modisFires layer from NASA will be included in the map|*boolean*|`"modisFires":true,`
 **intactForests** |If true then the Intact forests layer which identifies the world’s last remaining unfragmented forest landscapes, will be included in the map|*boolean*|`"intactForests":true,`
-**aboveGroundBiomass** |If true then the above ground biomass layer which shows carbon density values of aboveground live woody biomass across the tropics will be included in the map|*boolean*|`"aboveGroundBiomass":true,`
+**aboveGroundBiomass** |If true then the above ground biomass layer which shows carbon density values of above-ground live woody biomass across the tropics will be included in the map|*boolean*|`"aboveGroundBiomass":true,`
 **landcover** |If true then the global land cover layer will be included in the map|*boolean*|`"landcover":true,`
 **mangroves** |If true then the global mangrove forest layer will be included in the map|*boolean*|`"mangroves":true,`
 **sadAlerts** |If true then the sad alerts layer will be included in the map|*boolean*|`"sadAlerts":true,`
 **gladAlerts** |If true then the glad alerts layer will be included in the map|*boolean*|`"gladAlerts":true,`
 **terraIAlerts** |If true then the terraIAlerts alerts layer will be included in the map|*boolean*|`"terraIAlerts":true,`
-**webmapMenuName** |Heading in menu for user defined group of layers|*text*|`"webmapMenuName":true,`
+**webmapMenuName** |Heading in menu for user defined group of layers|*string*|`"webmapMenuName":true,`
 
 ### Example Code
 
