@@ -17,4 +17,4 @@ There are currently three types of layers to choose from:
 
 * **radio** - This group contains raio buttons instead of checkboxes for the layer toggles. Only one layer may be on at a time within the same group. You may optionally choose to turn this group off when any other radio group is selected
 
-* **nested** - This group allows for layers to be grouped further within a layer panel
+* **nested** - This group allows for layers to be grouped further within a layer panel within an existing layer group.
