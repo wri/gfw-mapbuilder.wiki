@@ -27,20 +27,21 @@ The general settings allow users to customize items such as the application text
 
 ### Language Settings
 
-Language settings allow users to specify the primary language for the application, and also specify an alternative language including links to a webmap in the alternative language, and translations of text such as the map title, map sub-title, and menu name.   
+Language settings allow users to specify the primary language for the application, and also specify an alternative language including links to a webmap in the alternative language, and translations of text such as the map title, map sub-title, and menu name.The available languages are:
+
+* English (en), 
+* French (Fr), 
+* Spanish (es),
+* Portuguese (pt),
+* Indonesian (id),
+* Chinese (zh),
+* Georgian (ka)  
+   
 
 *Property* | *Explanation* | *Data type*|*example*|
-:--- | :---: | :---:| :---|
-**language** |Identifies the language for the application. The available languages are: |*text*|"language": "fr",|
-||English (en), |
-French (Fr), 
-Spanish (es),
-Portuguese (pt),
-Indonesian (id),
-Chinese (zh),
-Georgian (ka)  
-----|----|----|----|
-**useAlternativeLanguage** ||*boolean*|
+|---|---|---|---|
+**language** |Identifies the language for the application.  |*text*|`"language": "fr",`|
+**useAlternativeLanguage** |If true then application will be translated into another language|*boolean*|`"useAlternativeLanguage": true,`
 **alternativeWebmap** ||*text*|
 **alternativeLanguage** ||*text*|
 **alternativeLanguageTitle** ||*text*|
