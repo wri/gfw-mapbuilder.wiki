@@ -44,7 +44,7 @@ The available languages are:
 |---|---|---|---|
 **language** |Identifies the language for the application.  |*text*|`"language": "fr",`|
 **useAlternativeLanguage** |If true then application will be translated into another language|*boolean*|`"useAlternativeLanguage": true,`
-**alternativeWebmap** ||*text*|
+**alternativeWebmap** |ID from ArcGIS Online or Server for web map to use in alternative language|*text*|
 **alternativeLanguage** ||*text*|
 **alternativeLanguageTitle** ||*text*|
 **alternativeLanguageSubTitle** ||*text*|
