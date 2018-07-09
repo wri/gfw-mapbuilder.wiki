@@ -6,12 +6,14 @@ The layer panel is used to configure the layers groups, layers, and labels objec
 
 A layer group refers to a group of layer which are sorted together based on a similar topic in theme. For instance, the default application configuration includes the land cover, land cover dynamics, and basemap group layers which contain data from the Global GFW application. Users have the ability to customize these layer groups or add additional layers groups containing their own data. The layer group options are listed below:
 
-+---------------+---------------+--------------------+
-| Fruit         | Price         | Advantages         |
-+===============+===============+====================+
-| Bananas       | $1.34         | - built-in wrapper |
-|               |               | - bright color     |
-+---------------+---------------+--------------------+
-| Oranges       | $2.10         | - cures scurvy     |
-|               |               | - tasty            |
-+---------------+---------------+--------------------+  
+-------------------------------------------------------------
+ Centered   Default           Right Left
+  Header    Aligned         Aligned Aligned
+----------- ------- --------------- -------------------------
+   First    row                12.0 Example of a row that
+                                    spans multiple lines.
+
+  Second    row                 5.0 Here's another one. Note
+                                    the blank line between
+                                    rows.
+-------------------------------------------------------------
