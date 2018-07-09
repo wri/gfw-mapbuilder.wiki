@@ -23,7 +23,7 @@ The general settings allow users to customize items such as the application text
 **hideFooter** ||*boolean*|
 **includeMyGFWLogin** ||*boolean*|
 **navLinksInNewTab** ||*boolean*|
-**sharinghost** ||*text*|
+**sharinghost** ||*string*|
 
 ### Language Settings
 
