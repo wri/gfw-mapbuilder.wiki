@@ -6,7 +6,7 @@ The tables below provide a list of the plain attribute settings which a user can
 The general settings allow users to customize items such as the application text, logos, hyperlinks, the sharing host, and webmap ID. 
 
 *Property* | *Explanation* | *Data type*|*Example*
---- | --- | ---| ---
+--- | ------- | ---| ---
 **webmap**|ID from ArcGIS Online or Server for web map to use in the mapbuilder application |*string*|`"webmap": "627f5acea77342048f96b470abbdfa4b",`
 **title** |Title for the mapbuilder application|*string*|`"title":"My mapbuilder application",`
 **subtitle** |Subtitle for mapbuilder application |*string*|`"subtitle":"Make amazing maps",`
