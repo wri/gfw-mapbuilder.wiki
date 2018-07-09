@@ -39,6 +39,7 @@ Portuguese (pt),
 Indonesian (id),
 Chinese (zh),
 Georgian (ka)   |*text*|"language": "fr",
+----
 **useAlternativeLanguage** ||*boolean*|
 **alternativeWebmap** ||*text*|
 **alternativeLanguage** ||*text*|
