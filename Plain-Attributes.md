@@ -43,14 +43,14 @@ The available languages are:
 *Property* | *Explanation* | *Data type*|*example*|
 |---|---|---|---|
 **language** |Identifies the language for the application.  |*text*|`"language": "fr",`|
-**useAlternativeLanguage** |If true then application will be translated into another language|*boolean*|`"useAlternativeLanguage": true,`
-**alternativeWebmap** |ID from ArcGIS Online or Server for web map to use in alternative language|*text*|`"alternativeWebmap": "6d8d979c2cb54083ba8569b96b6b0f6f",`
-**alternativeLanguage** |Identifies alternative language for the application *(optional)*|*text*|`"alternativeLanguage": "en",`
-**alternativeLanguageTitle** |Title for the mapbuilder application in alternative language *(optional)*|*text*|`"alternativeLanguageTitle": "English Title",`
-**alternativeLanguageSubTitle** |Subtitle for mapbuilder application in alternative language *(optional)*|*text*|`  "alternativeLanguageSubtitle": "English Subtitle",`
-**alternativeMapThemes** ||*text*|
-**alternativeNarrative** ||*text*|
-**alternativeWebmapMenuName** ||*text*|
+**useAlternativeLanguage** *(optional)* |If true then application will be translated into another language|*boolean*|`"useAlternativeLanguage": true,`
+**alternativeWebmap** *(optional)* |ID from ArcGIS Online or Server for web map to use in alternative language|*text*|`"alternativeWebmap": "6d8d979c2cb54083ba8569b96b6b0f6f",`
+**alternativeLanguage** *(optional)* |Identifies alternative language for the application|*text*|`"alternativeLanguage": "en",`
+**alternativeLanguageTitle** *(optional)* |Title for the mapbuilder application in alternative language *(optional)*|*text*|`"alternativeLanguageTitle": "English Title",`
+**alternativeLanguageSubTitle** *(optional)* |Subtitle for mapbuilder application in alternative language *(optional)*|*text*|`  "alternativeLanguageSubtitle": "English Subtitle",`
+**alternativeMapThemes** *(optional)* ||*text*|
+**alternativeNarrative** *(optional)* ||*text*|
+**alternativeWebmapMenuName** *(optional)* ||*text*|
 
 ### Tab Settings
 
