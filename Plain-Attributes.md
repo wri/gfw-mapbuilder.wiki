@@ -10,7 +10,7 @@ The general settings allow users to customize items such as the application text
 **webmap**|ID from ArcGIS Online or Server for web map to use in the mapbuilder application |*string*|`"webmap": "627f5acea77342048f96b470abbdfa4b",`
 **title** |Title for the mapbuilder application|*string*|`"title":"My mapbuilder application",`
 **subtitle** |Subtitle for mapbuilder application |*string*|`"subtitle":"Make amazing maps",`
-**logoUrl** |Url for an image of your organization's logo|*string*|`logoUrl: https://my.gfw-mapbuilder.org/img/gfw-logo.png,`
+**logoUrl** |Url for an image of your organization logo|*string*|`logoUrl: https://my.gfw-mapbuilder.org/img/gfw-logo.png,`
 **logolinkUrl** |Url for the website your application will link to when users click on your organization logo|*string*|`"logoLinkUrl": "https://www.gfw-mapbuilder.org/",`
 **aboutLinkUrl** ||*string*|
 **downloadLinkUrl** ||*string*|
@@ -44,10 +44,10 @@ The available languages are:
 |---|---|---|---|
 **language** |Identifies the language for the application.  |*text*|`"language": "fr",`|
 **useAlternativeLanguage** |If true then application will be translated into another language|*boolean*|`"useAlternativeLanguage": true,`
-**alternativeWebmap** |ID from ArcGIS Online or Server for web map to use in alternative language|*text*|
-**alternativeLanguage** ||*text*|
-**alternativeLanguageTitle** ||*text*|
-**alternativeLanguageSubTitle** ||*text*|
+**alternativeWebmap** |ID from ArcGIS Online or Server for web map to use in alternative language|*text*|`"alternativeWebmap": "6d8d979c2cb54083ba8569b96b6b0f6f",`
+**alternativeLanguage** |Identifies alternative language for the application *(optional)*|*text*|`"alternativeLanguage": "en",`
+**alternativeLanguageTitle** |Title for the mapbuilder application in alternative language *(optional)*|*text*|`"alternativeLanguageTitle": "English Title",`
+**alternativeLanguageSubTitle** |Subtitle for mapbuilder application in alternative language *(optional)*|*text*|`  "alternativeLanguageSubtitle": "English Subtitle",`
 **alternativeMapThemes** ||*text*|
 **alternativeNarrative** ||*text*|
 **alternativeWebmapMenuName** ||*text*|
