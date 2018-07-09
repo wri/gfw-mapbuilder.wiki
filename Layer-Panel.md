@@ -1,13 +1,20 @@
 ## Introduction
 
-The layer panel is used to configure the layers groups, layers, and labels objects for layers. A layer groups contains multiple layers, and there are different types of layer group and layer types which a user can select from depending on the needs of the application.
+The layer panel is used to configure the layers groups, layers, and labels objects for layers. A layer groups contains multiple layers, and there are different types of layer group and layer types which a user can select from depending on the needs of the application. 
 
 ## Layer Group
 
-A layer group refers to a group of layers which are sorted together based on a similar topic in theme. For instance, the default application configuration includes the land cover, land cover dynamics which contain data from the Global GFW application. Users have the ability to customize these layer groups or add additional layers groups containing their own data. The layer group configuration options are listed below:
-
+A layer group refers to a group of layers which are sorted together based on a similar topic in theme. For instance, the default application configuration includes the land cover, land cover dynamics which contain data from the Global GFW application. Users have the ability to customize existing layer groups or add custom layers groups containing their own data. Custom groups are object defined based on a unique key. The layer group configuration parameters are listed below:
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-GroupType|Specifies the type of layer group: <ul><li>checkbox</li><li>radio</li><li>nested</li></ul>See detailed description below |*string*|`"groupType": "checkbox",`
+GroupType|Specifies the type of layer group: <ul><li>checkbox</li><li>radio</li><li>nested</li></ul>See detailed description below table |*string*|`"groupType": "checkbox",`
 order|Specifies the order or the layer group in the layer tab|*Numeric*|`"order": 4`
+
+There are currently three types of layers to choose from:
+
+* **checkbox** - This is a standard group type with checkboxes to turn layers on and off. With this group type, more than one layer may be on at a time
+
+* **radio **- This group contains raio buttons instead of checkboxes for the layer toggles. Only one layer may be on at a time within the same group. You may optionally choose to turn this group off when any other radio group is selected
+
+* **nested** - This group allows for layers to be grouped further within a layer panel
