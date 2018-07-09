@@ -46,8 +46,8 @@ The available languages are:
 **useAlternativeLanguage** *(optional)* |If true then application will be translated into another language|*boolean*|`"useAlternativeLanguage": true,`
 **alternativeWebmap** *(optional)* |ID from ArcGIS Online or Server for web map to use in alternative language|*text*|`"alternativeWebmap": "6d8d979c2cb54083ba8569b96b6b0f6f",`
 **alternativeLanguage** *(optional)* |Identifies alternative language for the application|*text*|`"alternativeLanguage": "en",`
-**alternativeLanguageTitle** *(optional)* |Title for the mapbuilder application in alternative language *(optional)*|*text*|`"alternativeLanguageTitle": "English Title",`
-**alternativeLanguageSubTitle** *(optional)* |Subtitle for mapbuilder application in alternative language *(optional)*|*text*|`  "alternativeLanguageSubtitle": "English Subtitle",`
+**alternativeLanguageTitle** *(optional)* |Title for the mapbuilder application in alternative language|*text*|`"alternativeLanguageTitle": "English Title",`
+**alternativeLanguageSubTitle** *(optional)* |Subtitle for mapbuilder application in alternative language|*text*|`  "alternativeLanguageSubtitle": "English Subtitle",`
 **alternativeMapThemes** *(optional)* ||*text*|
 **alternativeNarrative** *(optional)* ||*text*|
 **alternativeWebmapMenuName** *(optional)* ||*text*|
