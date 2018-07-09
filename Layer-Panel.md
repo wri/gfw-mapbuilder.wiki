@@ -9,4 +9,4 @@ A layer group refers to a group of layer which are sorted together based on a si
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-Group-type|Specifies the type of layer group: <ul><li>checkbox</li><li>radio</li><li>nested</li></ul> |*string*|`"groupType": "checkbox",`
+GroupType|Specifies the type of layer group: <ul><li>checkbox</li><li>radio</li><li>nested</li></ul> |*string*|`"groupType": "checkbox",`
