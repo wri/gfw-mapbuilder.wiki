@@ -30,6 +30,7 @@ The code below provides an example of a layer group, with "GROUP_PA" as the uniq
 			"fr": "Zones protégées",
 			"sp": "Áreas protegidas"
 		},
+		"Layers":[...]
 ``` 
 
 The layer group contains layers. For information on layer configuration click here.
