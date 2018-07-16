@@ -27,12 +27,12 @@ The code below provides an example of a layer group
 
 ```json.
 "GROUP_PA": {
-			"order": 3,
-			"groupType": "radio",
-			"label": {
-				"en": "Protected Areas",
-				"fr": "Zones protégées"
-			},
+		"order": 3,
+		"groupType": "radio",
+		"label": {
+			"en": "Protected Areas",
+			"fr": "Zones protégées"
+		},
 ``` 
 
 The layer group contains layers. For information on layer configuration click here.
