@@ -10,7 +10,7 @@ A layer group refers to a group of layers which are sorted together based on a s
 -------:|------|----------|----------
 GroupType|Specifies the type of layer group: <ul><li>checkbox</li><li>radio</li><li>nested</li></ul>See detailed description below table |*string*|`"groupType": "checkbox",`
 order|Specifies the order or the layer group in the layer tab|*Numeric*|`"order": 4`
-label|Contains a list of label objects|Label Objects|"label": {"en": ```*json"Protected Areas",<br>"fr": "Zones protégées",<br>"sp": "Áreas protegidas"},```
+label|Contains a list of label objects|Label Objects|```*json "label": {"en": "Protected Areas",<br>"fr": "Zones protégées",<br>"sp": "Áreas protegidas"},```
 layers| Contains a list of layers contained inside the layer group|Layer list|
 
 There are currently three types of layers to choose from. If you do not specify a type then the application will default to checkbox.
