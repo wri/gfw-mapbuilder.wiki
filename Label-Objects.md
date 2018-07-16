@@ -15,14 +15,13 @@ The label objects specify the name of the layer or group layer. The label object
 
 ```json.
 "label": {
-				"en": "Land Cover Dynamics",
-				"fr": "Evolution de la couverture des sols",
-				"es": "Dinámica de la cobertura terrestre",
-				"pt": "Dinâmica da Cobertura da Terra",
-				"id": "Dinamika Tutupan Lahan",
-				"zh":  "土地覆蓋動態"
-				"ka": "მიწის საფარის დინამიკა"
-				
-			},
+	"en": "Land Cover Dynamics",
+	"fr": "Evolution de la couverture des sols",
+	"es": "Dinámica de la cobertura terrestre",
+	"pt": "Dinâmica da Cobertura da Terra",
+	"id": "Dinamika Tutupan Lahan",
+	"zh":  "土地覆蓋動態"
+	"ka": "მიწის საფარის დინამიკა"	
+	},
 ```
 
