@@ -14,6 +14,20 @@ The label objects specify the name of the layer or group layer. The label object
 ### Sample code for label objects:
 
 ```json.
+"label": {
+	"en": "Land Cover Dynamics",
+	"fr": "Evolution de la couverture des sols",
+	"es": "Dinámica de la cobertura terrestre",
+	"pt": "Dinâmica da Cobertura da Terra",
+	"id": "Dinamika Tutupan Lahan",
+	"zh":  "土地覆蓋動態"
+	"ka": "მიწის საფარის დინამიკა"	
+	}
+```
+
+### Sample code for label objects for group layers
+
+```json.
 
 "GROUP_LCD": {
 "order": 1,
@@ -29,5 +43,3 @@ The label objects specify the name of the layer or group layer. The label object
 "Layers":[...]
 }
 ```
-
-### Sample code for label objects for group layers
