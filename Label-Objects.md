@@ -1,7 +1,7 @@
 ## Label Objects
 
 
-The label objects specify the name of the layer or group layer. The label object is configured as a list of labels to allow the user to define labels in multiple languages. Currently, the following languages are supported by the map-builder application.
+The label objects specify the name of the layer or group layer. The label object is configured as a list of labels, and a value (the label) is specified for each property (the language). The property is specified using the two letter language ISO codes. Currently, the following languages are supported by the mapbuilder application.
 
 1. English (en)
 2. French (fr)
