@@ -27,6 +27,7 @@ The label objects specify the name of the layer or group layer. The label object
 	"ka": "მიწის საფარის დინამიკა"	
 	},
 "Layers":[...]
+}
 ```
 
 ### Sample code for label objects for group layers
