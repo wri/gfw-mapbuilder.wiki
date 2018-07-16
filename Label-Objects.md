@@ -11,7 +11,7 @@ The label objects specify the name of the layer or group layer. The label object
 6. Chinese (zh)
 7. Georgian (ka)
 
-## Sample code for layer group label objects:
+### Sample code for layer group label objects:
 
 ```json.
 "label": {
