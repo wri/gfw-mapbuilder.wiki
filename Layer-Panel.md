@@ -30,7 +30,7 @@ The code below provides an example of a layer group
 			"order": 3,
 			"label": {
 				"en": "Protected Areas",
-				"ka": "დაცული ტერიტორიები"
+				"fr": "Zones protégées"
 			},
 ``` 
 
