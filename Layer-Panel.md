@@ -23,7 +23,7 @@ There are currently three types of layers to choose from. If you do not specify 
 
 ## Sample json.
 
-The code below provides an example of a layer group
+The code below provides an example of a layer group. This layer group will appear third in the layer panel, and the type is radio. Label names are included in French, English, and Spanish.
 
 ```json.
 "GROUP_PA": {
@@ -32,6 +32,7 @@ The code below provides an example of a layer group
 		"label": {
 			"en": "Protected Areas",
 			"fr": "Zones protégées"
+			"sp": "Áreas protegidas"
 		},
 ``` 
 
