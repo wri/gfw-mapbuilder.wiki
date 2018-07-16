@@ -13,7 +13,7 @@ order|Specifies the order or the layer group in the layer tab|*Numeric*|`"order"
 label|Contains a list of label objects|Label Object|
 layers| Contains a list of layers contained inside the layer group|Layer list|
 
-There are currently three types of layers to choose from:
+There are currently three types of layers to choose from. If you do not specify a type then the application will default to checkbox.
 
 * **checkbox** - This is a standard group type with checkboxes to turn layers on and off. With this group type, more than one layer may be on at a time
 
