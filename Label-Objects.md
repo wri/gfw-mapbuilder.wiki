@@ -43,3 +43,33 @@ The label objects specify the name of the layer or group layer. The label object
 "Layers":[...]
 }
 ```
+
+### Sub-labels
+
+For layers, application users have the option to configure a sublabel in addition to a label. The sub-label will appear in smaller grey text under the label. The syntax for the sub-labels is the same as a label except that the sublabel is used at the value instead of label.
+
+### Example json code for a label and sub-label for a layer.
+
+```json
+"label": {
+						"en": "Tree cover gain",
+						"fr": "Gain en couvert arboré",
+						"es": "Aumento de la cobertura arbórea",
+						"pt": "Ganho de cobertura arbórea",
+						"id": "Tree cover gain",
+						"zh": "森林覆盖增加",
+						"ka": "ხის ვარჯის ნამატი"
+					},
+					"sublabel": {
+						"en": "(12 years, 30m, global, Hansen/UMD/Google/USGS/NASA)",
+						"fr": "(12 ans, 30m, global, Hansen/UMD/Google/USGS/NASA)",
+						"es": "(12 años, 30m, global, Hansen/UMD/Google/USGS/NASA)",
+						"pt": "(12 anos, 30m, global, Hansen/UMD/Google/USGS/NASA)",
+						"id": "(12 years, 30m, global, Hansen/UMD/Google/USGS/NASA)",
+						"zh": "(12 年, 30米, 全球覆盖, 汉森/马里兰大学/谷歌/美国地质测量局(USGS)/美国宇航局(NASA))",
+						"ka": "(12 წელიწადი, 30მ, გლობალური, Hansen/UMD/Google/USGS/NASA)"
+					}
+				},
+```
+
+
