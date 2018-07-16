@@ -25,7 +25,7 @@ The label objects specify the name of the layer or group layer. The label object
 	}
 ```
 
-### Sample code for label objects for group layers
+### Sample code for label objects for group layers:
 
 ```json.
 
