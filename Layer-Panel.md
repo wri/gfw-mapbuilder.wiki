@@ -1,6 +1,6 @@
 ## Introduction
 
-The layer panel is used to configure the layer groups, layers, and labels objects for layers. A layer groups contains multiple layers, and there are different types of layer group and layer types which a user can select from depending on the needs of the application. 
+The layer panel is used to configure the layer groups, layers, and labels objects for layers. A layer groups contains multiple layers, and there are different types of layer groups and layer types which a user can select from depending on the needs of the application. 
 
 ## Layer Group
 
