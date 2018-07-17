@@ -24,13 +24,37 @@ label|Contains a list of label objects|*[Label Objects](https://github.com/wri/g
 
 For some layer types the user has the option to specify additional parameters in order to further customize the application. These parameters are specified below:
 
-### Loss
+### Loss Layer Type
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
 MinYear| | *Numeric* |`"minYear": 1,`
 MaxYear| | *Numeric* |`"maxYear": 17,`
 
+### Webtiled Layer type
+
+*Property* | *Explanation* | *Data type*|*Example*
+-------:|------|----------|----------
+rasterId| | *string* |`"$568",`
+bounds| | *List* |`"bounds": [1,16],`
+subDomains| *List* |`"subDomains": [0,1,2,3],`
+classes|Classes| *Class List* |  {
+					"en": ["Irrigated croplands",
+					"Rainfed croplands",
+					"Cropland forest mosaic",
+					"Broadleaved evergreen or semi-deciduous forest",
+					"Broadleaved deciduous forest",
+					"Needleleaved evergreen or deciduous forest",
+					"Mixed broadleaved and needleleaved forest",
+					"Mosaic of forest, shrubland and grassland",
+					"Shrubland",
+					"Grassland",
+					"Sparse vegetation",
+					"Flooded broadleaved forest",
+					"Flooded vegetation",
+					"Artificial areas",
+					"Bare areas",
+					"Permanent snow and ice"],
 
 ## Layer Metadata:
 
