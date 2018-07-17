@@ -8,7 +8,6 @@ GroupType|Specifies the type of layer group: <ul><li>checkbox</li><li>radio</li>
 order|Specifies the order or the layer group in the layer tab|*Numeric*|`"order": 4,`
 label|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
 layers| Contains a list of layers contained inside the layer group|Layer list|
-label|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
 
 There are currently three types of layers to choose from. If you do not specify a type then the application will default to checkbox.
 
