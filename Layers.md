@@ -8,6 +8,7 @@ The table below outlines the value attribute pairs which can be defined for laye
 -------:|------|----------|----------
 id| Unique layer id | *string* |`"id": "GLAD",`
 order| Controls the ordering othe  | *string* |`"order": 2,`
+opacity|specifies the transparency of the layer upon load,value may range range from 0 to 1. If this attribute is not specified then the default is *(optional)* 
 type| Type of layer <p>The following layer types are currently supported<li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>graphic</li><li>glad</li><li>terra</li></ul></p>     |*string* |`"type": "dynamic",`
 Url| Url for the service  | *string* |`"url": "https://gis-gfw.wri.org/arcgis/rest/services/forest_change/MapServer",`
 LayerIDs|List of layers from service to include in layer in map| List |`"layerIds": [2],`
@@ -31,7 +32,7 @@ For some layer types the user has the option to specify additional parameters in
 MinYear| | *Numeric* |`"minYear": 1,`
 MaxYear| | *Numeric* |`"maxYear": 17,`
 
-### Webtiled Layer type
+### Webtiled Layer Type
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
@@ -39,6 +40,8 @@ rasterId| | *string* |`"$568",`
 bounds| | *List* |`"bounds": [1,16],`
 subDomains| |*List* |`"subDomains": [0,1,2,3],`
 classes|| *Class List* |  {"en": ["Irrigated croplands","Rainfed croplands","Cropland forest mosaic","Broadleaved evergreen or semi-deciduous forest","Broadleaved deciduous forest","Needleleaved evergreen or deciduous forest","Mixed broadleaved and needleleaved forest","Mosaic of forest, shrubland and grassland","Shrubland","Grassland","Sparse vegetation","Flooded broadleaved forest","Flooded vegetation","Artificial areas","Bare areas","Permanent snow and ice"],
+
+### Feature Layer Type
 
 ## Layer Metadata:
 
