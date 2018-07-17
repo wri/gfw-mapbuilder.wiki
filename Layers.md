@@ -3,7 +3,7 @@ A layer group contains a list of layers. Each layer group must include at least 
 The table below outlined the available value attribute pairs for layers.
 
 *Property* | *Explanation* | *Data type*|*Example*
-------------- |-------------| -----|
+-------:|------|----------|----------
 id| Unique layer id | *string* |`"id": "GLAD",`
 
 
