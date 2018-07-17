@@ -5,7 +5,7 @@ A layer group contains a list of layers. Each layer group must include at least 
 The table below outlines the value attribute pairs which can be defined for layers.
 
 *Property* | *Explanation* | *Data type*|*Example*
--------:|------|----------|----------
+-------:|-----------------------------|----------|----------
 id| Unique layer id | *string* |`"id": "GLAD",`
 order| Controls the ordering othe  | *string* |`"order": 2,`
 opacity|specifies the transparency of the layer upon load,value may range range from 0 to 1. If this attribute is not specified then the default is *(optional)* 
