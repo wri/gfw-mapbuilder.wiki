@@ -2,8 +2,7 @@ A layer group contains a list of layers. Each layer group must include at least 
 
 The table below outlined the available value attribute pairs for layers.
 
-| Tables        | Are           | Cool  |
+*Property* | *Explanation* | *Data type*|*Example*
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 | 
+| "id":| Unique layer id | *string* |`"id": "GLAD",`
+| "type":| Type of layer. Currently, the following layer types are supported<ul><li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>graphic</li><li>glad</li><li>terra</li></ul>     |*string* |`"type": "dynamic",`
