@@ -6,4 +6,4 @@ The table below outlined the available value attribute pairs for layers.
 -------:|------|----------|----------
 id| Unique layer id | *string* |`"id": "GLAD",`
 type| Type of layer <p>The following layer types are currently supported<li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>graphic</li><li>glad</li><li>terra</li></ul></p>     |*string* |`"type": "dynamic",`
-
+Url| Url for the service  | *string* |`"url": "https://gis-gfw.wri.org/arcgis/rest/services/forest_change/MapServer",`
