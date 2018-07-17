@@ -18,6 +18,8 @@ label|Contains a list of label objects|*[Label Objects](https://github.com/wri/g
 
 ### Layer Types
 
+<li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>graphic</li><li>glad</li><li>terra</li></ul>
+
 ### Additional Parameters for specific layer types
 
 For some layer types the user has the option to specify additional parameters in order to further customize the application.
