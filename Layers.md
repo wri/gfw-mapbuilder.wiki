@@ -1,3 +1,5 @@
+### Layers
+
 A layer group contains a list of layers. Each layer group must include at least one layer, and the order at the layer level specifies how layers are organized within their group. Each layer must include a unique layer ID.
 
 The table below outlines the value attribute pairs which can be defined for layers.
@@ -13,4 +15,8 @@ Technical Name| Technical name for the GFW Metadata API *(optional)* | *string* 
 LegendLayer| Layer id for an extra legend *(optional)* | List |`"legendLayer": [0],`
 label|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
 
-## Layer Metadata:
+### 
+
+### Layer Metadata:
+
+If the Technical name is specified 
