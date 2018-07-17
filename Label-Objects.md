@@ -46,7 +46,7 @@ The label objects specify the name of the layer or group layer. The label object
 
 ### Sublabels
 
-For layers, application users have the option to configure a sublabel in addition to a label. The sub-label will appear in smaller grey text under the label. The syntax for the sub-labels is the same as a label except that the sublabel is used at the value instead of label.
+For layers, application users have the option to configure a sublabel in addition to a label. The sub-label will appear in smaller grey text under the label. The syntax for the sublabels is the same as a label except that the sublabel is used at the value instead of label.
 
 ### Example json code for a label and sub-label for a layer.
 
