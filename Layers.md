@@ -12,10 +12,15 @@ type| Type of layer <p>The following layer types are currently supported<li>tile
 Url| Url for the service  | *string* |`"url": "https://gis-gfw.wri.org/arcgis/rest/services/forest_change/MapServer",`
 LayerIDs|List of layers from service to include in layer in map| List |`"layerIds": [2],`
 Technical Name| Technical name for the GFW Metadata API *(optional)* | *string* |`"id": "GLAD",`
+Visible| Indicates if layer is visible when application opens, if the value is not specified the default is false *(optional)* |boolean |`"visible": true,`
 LegendLayer| Layer id for an extra legend *(optional)* | List |`"legendLayer": [0],`
 label|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
 
-### 
+### Layer Types
+
+### Additional Parameters for specific layer types
+
+For some layer types the user has the option to specify additional parameters in order to further customize the application.
 
 ### Layer Metadata:
 
