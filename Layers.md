@@ -1,4 +1,4 @@
-### Layers
+## Layers
 
 A layer group contains a list of layers. Each layer group must include at least one layer, and the order at the layer level specifies how layers are organized within their group. Each layer must include a unique layer ID.
 
@@ -16,14 +16,17 @@ Visible| Indicates if layer is visible when application opens, if the value is n
 LegendLayer| Layer id for an extra legend *(optional)* | List |`"legendLayer": [0],`
 label|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
 
-### Layer Types
+## Layer Types
 
 <li>Tiled</li><li>Webtiled</li><li>Image</li><li>Dynamic</li><li>Feature</li><li>Graphic</li><li>Glad</li><li>Terra</li></ul>
 
-### Additional Parameters for specific layer types
+## Additional Parameters for specific layer types
 
-For some layer types the user has the option to specify additional parameters in order to further customize the application.
+For some layer types the user has the option to specify additional parameters in order to further customize the application. These parameters are specified below:
 
-### Layer Metadata:
+### Loss
+
+
+## Layer Metadata:
 
 If the Technical name is specified 
