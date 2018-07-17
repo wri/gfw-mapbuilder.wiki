@@ -28,8 +28,8 @@ For some layer types the user has the option to specify additional parameters in
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-MinYear| | Numeric |`"minYear": 1,`
-MaxYear| | Numeric |`"maxYear": 17,`
+MinYear| | *Numeric* |`"minYear": 1,`
+MaxYear| | *Numeric* |`"maxYear": 17,`
 
 
 ## Layer Metadata:
