@@ -12,7 +12,7 @@ Content|List of popup content in different languages|*Content List*|`See below`
 
 ## Popoup content
 
-The popup contains a list of popup content in different languages. Popups can be configured for all the mapbuilder languages. The content for each language includes a list of fields which should appear in a pop-up. F Each attribute which appears in the popup must have a specified label and FieldExpression. The label specifies the popup label and the FieldExpression indicates the name of the field in the attribute table. Forrepresents the name of the field. For example, the json syntax below shows how to configure an English pop-up for the active fire layer.
+The popup contains a list of popup content in different languages. Popups can be configured for all the mapbuilder languages. The content for each language includes a list of attributes which should appear in a popup. Each attribute which appears in the popup must have a specified label and FieldExpression. The label specifies the popup label (typically the field alias) and the FieldExpression indicates the name of the field in the attribute table. The json syntax below shows how to configure an English pop-up for the active fire layer.
 
 ```.json
 "popup": {
