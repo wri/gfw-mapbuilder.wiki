@@ -8,3 +8,4 @@ The following attributes are configured for a pop-up:
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
 Titile|List of popup titiles in different languages|*Titile List*|`"title": {"en": "Active Fires","fr": "Feux actifs","sp": "Incendios activos"},`
+Content|List of popup content in different languages|*Content List*|`See below`
