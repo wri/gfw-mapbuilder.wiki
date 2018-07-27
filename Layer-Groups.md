@@ -1,6 +1,6 @@
 ## Layer Group
 
-A layer group refers to a group of layers which are sorted together based on a similar topic or theme. For instance, the base application configuration includes the land cover and land cover dynamics layer groups which contain the global GFW data layers. Users have the ability to customize existing layer groups or add custom layers groups containing user defined data. For instance, a user may wish to add a layer group with national data on Land Use or Biodiversity. Custom groups are object defined based on a unique key. The layer group configuration parameters are listed below:
+A layer group refers to a group of layers which are sorted together based on a similar topic or theme. For instance, the base application configuration includes the land cover and land cover dynamics layer groups which contain global GFW data layers. Users have the ability to customize existing layer groups or add custom layers groups containing user defined data. For instance, a user may wish to add a layer group with national data on Land Use or Biodiversity. Custom groups are object defined based on a unique key. The layer group configuration parameters are listed below:
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
@@ -17,9 +17,9 @@ There are currently three types of layers to choose from. If you do not specify 
 
 * **nested** - This group allows for layers to be grouped further within a layer panel within an existing layer group.
 
-### Sample code  
+### Sample .json  
 
-The code below provides an example of a layer group, with "GROUP_PA" as the unique layer object key. In this case, Group_PA is a unique layer object key to refer to a group which contains layers about protected areas. This layer group will appear third in the layer panel, and the type is radio. Label names are included in French, English, and Spanish.
+The .json snytax below provides an example of a layer group, with "GROUP_PA" as the unique layer object key. In this case, Group_PA is a unique layer object key to refer to a group which contains layers about protected areas. This layer group will appear third in the layer panel, and the type is radio. Label names are included in French, English, and Spanish.
 
 ```json.
 "GROUP_PA": {
