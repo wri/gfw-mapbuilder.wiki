@@ -19,7 +19,7 @@ label|Contains a list of label objects|*[Label Objects](https://github.com/wri/g
 
 ## Layer Types
 
-<li>Tiled</li><li>Webtiled: Use for layers which are hosted as webtiles, typically hosted on AWS bucket</li><li>Image: Use for layers which are hosted on an Image Server</li><li>Dynamic: Use for layers which are hosted on an Map Server, typically ESRI map image services </li><li>Feature: Use for layers which are hosted as feature services</li><li>Graphic</li><li>Glad</li><li>Terra</li></ul>
+<li>Tiled</li><li>Webtiled: Use for layers which are hosted as webtiles, typically hosted on AWS bucket</li><li>Image: Use for layers which are hosted on an Image Server</li><li>Dynamic: Use for layers which are hosted on an Map Server, typically ESRI map image services </li><li>Feature: Use for layers which are hosted as feature services</li><li>loss</li><li>gain</li><li>Graphic</li><li>Glad</li><li>Terra</li></ul>
 
 ## Additional Parameters for specific layer types
 
