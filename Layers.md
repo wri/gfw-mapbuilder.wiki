@@ -45,7 +45,7 @@ classes|| *Class List* |  {"en": ["Irrigated croplands","Rainfed croplands","Cro
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-Colormap||List|"colormap": `[[1,0,179,0]],`
+Colormap||`List`|"colormap": `[[1,0,179,0]],`
 
 ## Layer Metadata:
 
