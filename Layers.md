@@ -17,7 +17,7 @@ Visible| Indicates if layer is visible when application opens, if the value is n
 LegendLayer| Layer id for an extra legend on GFW server, used to replace standard legends or add legends to layer which do not have one *(optional)*. | List |`"legendLayer": [0],`
 label|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
 LegendLayer| Layer id for an extra legend on GFW server, used to replace standard legends or add legends to layer which do not have one *(optional)*. | List |`"legendLayer": [0],`
-Popup| Specifies the attributes will appear in the data tab when a user clicks on a polygon. *(optional)* Do not include if the layer does not need a popup | Title list and Content list |See popup Page
+Popup| Specifies the attributes will appear in the data tab when a user clicks on a polygon. *(optional)* Do not include if the layer does not need a popup | Title list and Content list |See popup page
 
 ## Layer Types
 
