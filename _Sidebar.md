@@ -6,7 +6,7 @@
     * [Layer Groups](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Groups)
     * [Label Object](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)
     * [Layer](https://github.com/wri/gfw-mapbuilder/wiki/Layers)
-      * [Popups](https://github.com/wri/gfw-mapbuilder/wiki/popups)
+      * [Popup](https://github.com/wri/gfw-mapbuilder/wiki/popup)
   * [Analysis Module Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
     * [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types)
       * [Badge](https://github.com/wri/gfw-mapbuilder/wiki/Chart-Types:-Badge)
