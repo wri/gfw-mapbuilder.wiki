@@ -19,7 +19,7 @@ label|Contains a list of label objects|*[Label Objects](https://github.com/wri/g
 
 ## Layer Types
 
-<li><b>Tiled</b></li><li><b>Webtiled:</b> Use for layers which are hosted as webtiles, typically hosted in an AWS S3 bucket</li><li><b>Image:</b> Use for layers which are hosted on an Image Server</li><li><b>Dynamic:</b> Use for layers which are hosted on an Map Server, typically ESRI map image services </li><li><b>Feature:</b> Use for layers which are hosted as feature services</li><li><b>Loss</b></li><li><b>Gain</b></li><li><b>Graphic</b></li><li><b>Glad</b></li><li><b>Terra</b></li></ul>
+<li><b>Tiled</b></li><li><b>Webtiled:</b> Use for layers which are hosted as webtiles, typically hosted in an AWS S3 bucket</li><li><b>Image:</b> Use for layers which are hosted on an Image Server</li><li><b>Dynamic:</b> Use for layers which are hosted on an Map Server, typically ESRI map image services </li><li><b>Feature:</b> Use for layers which are hosted as feature services</li><li><b>Loss: </b></li><li><b>Gain</b></li><li><b>Graphic</b></li><li><b>Glad</b></li><li><b>Terra</b></li></ul>
 
 ## Additional Parameters for specific layer types
 
@@ -46,6 +46,22 @@ classes|| *Class List* |  {"en": ["Irrigated croplands","Rainfed croplands","Cro
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
 Colormap||`List`|"colormap": `[[1,0,179,0]],`
+
+### GLAD Layer Type
+
+*Property* | *Explanation* | *Data type*|*Example*
+-------:|------|----------|----------
+MinDateValue||`numeric`|"minDateValue": 15e3,
+MaxDateValue||`numeric`|"maxDateValue": 999999,
+confidence||`List`| [0,1],
+
+### Terra Layer Type
+
+*Property* | *Explanation* | *Data type*|*Example*
+-------:|------|----------|----------
+MinDateValue||`numeric`|"minDateValue": 4e3,
+MaxDateValue||`numeric`|"maxDateValue": 2e4,
+MaxZoom||`numeric`| "maxZoom": 10,
 
 ## Layer Metadata:
 
