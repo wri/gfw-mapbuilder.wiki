@@ -7,7 +7,7 @@ A layer group refers to a group of layers which are sorted together based on a s
 GroupType|Specifies the type of layer group: <ul><li>checkbox</li><li>radio</li><li>nested</li></ul>See detailed description below table |*string*|`"groupType": "checkbox",`
 order|Specifies the order of the layer group in the layer tab|*Numeric*|`"order": 4,`
 label|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
-layers| Contains a list of layers contained inside the layer group|[Layer list](https://github.com/wri/gfw-mapbuilder/wiki/Layers)|
+layers| Contains a list of layers contained inside the layer group|*[Layer list](https://github.com/wri/gfw-mapbuilder/wiki/Layers)*|
 
 There are currently three types of layers to choose from. If you do not specify a type then the application will default to checkbox.
 
@@ -33,4 +33,4 @@ The .json snytax below provides an example of a layer group, with "GROUP_PA" as 
 		"Layers":[...]
 ``` 
 
-The layer group contains layers. For information on layer configuration click [here](https://github.com/wri/gfw-mapbuilder/wiki/Layers)|.
+The layer group contains layers. For information on layer configuration click [here](https://github.com/wri/gfw-mapbuilder/wiki/Layers).
