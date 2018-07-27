@@ -48,6 +48,6 @@ The popup contains a list of popup content in different languages. Popups can be
 }
 ```
 
-### Specifying popups in multiple languages. 
+### Configuring popups in multiple languages. 
 
 If your mapbuilder application is configured in multiple languages... 
