@@ -15,25 +15,24 @@ Content|List of popup content in different languages|*Content List*|`See below`
 The popup contains a list of popup content in different languages. Popups can be configured for all the mapbuilder languages. The content for each language includes a list of fields which should appear in a pop-up. F Each attribute which appears in the popup must have a specified label and FieldExpression. The label specifies the popup label and the FieldExpression indicates the name of the field in the attribute table. Forrepresents the name of the field. For example, the json syntax below shows how to configure an English pop-up for the active fire layer.
 
 ```.json
-							"en": [{
-									"label": "Brightness",
-									"fieldExpression": "BRIGHTNESS"
-								}, {
-									"label": "Confidence",
-									"fieldExpression": "CONFIDENCE"
-								}, {
-									"label": "Latitude",
-									"fieldExpression": "LATITUDE"
-								}, {
-									"label": "Longitude",
-									"fieldExpression": "LONGITUDE"
-								}, {
-									"label": "Acquisition Date",
-									"fieldExpression": "ACQ_DATE: DateString(hideTime :true)"
-								},
-								{
-									"label": "Acquisition Time",
-									"fieldExpression": "ACQ_TIME"
-								}
+"content": {
+	"en": [{
+		"label": "Brightness",
+		"fieldExpression": "BRIGHTNESS"
+	},{
+		"label": "Confidence",
+		"fieldExpression": "CONFIDENCE"
+	},{
+		"label": "Latitude",
+		"fieldExpression": "LATITUDE"
+	},{
+		"label": "Longitude",
+		"fieldExpression": "LONGITUDE"
+	},{
+		"label": "Acquisition Date",
+		"fieldExpression": "ACQ_DATE: DateString(hideTime :true)"
+	},{
+		"label": "Acquisition Time",
+		"fieldExpression": "ACQ_TIME"
+	}]
 ```
-
