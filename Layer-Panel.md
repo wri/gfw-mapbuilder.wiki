@@ -5,7 +5,7 @@ The layer panel is used to configure the layers which appear in the layers tab o
 * [Layer Groups](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Groups)
 * [Label Object](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)
 * [Layers](https://github.com/wri/gfw-mapbuilder/wiki/Layers)
-* [Pop-ups]
+   * [Popups](https://github.com/wri/gfw-mapbuilder/wiki/popup)
 
 
 
