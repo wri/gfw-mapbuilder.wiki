@@ -1,6 +1,8 @@
 ## Overview
 
-Map Builder is a configurable application which allows users to build their own mapping application, by combining national data-sets with global GFW data. The application includes powerful forest and land cover analysis tools and customizable analysis and visualization options. National data layers are typically hosted on ArcGIS Online or an ARCGIS Enterprise Server as services and web maps which are then brought into the application using the service or map url. Map builder uses a json. file and users with basic programming skills are able to customize the application by editing the value-attribute pairs in the json.
+Map Builder is a configurable application which provides an easy means for users to build their own custom mapping applications by combining user data with global GFW data. The application includes powerful forest and land cover analysis tools and customizable analysis and visualization options. National data layers are typically hosted on ArcGIS Online or an ARCGIS Enterprise Server as services and web maps which are then brought into the application using the service or map url. However, data can also be hosted in other environments such as Map Server or GeoServer. Users who select this hosting approach can register their services with a free ArcGIS online account. Mapbuilder also supports OGC standards such as WMS and Tile Services. 
+
+Map builder is configured using a json. file and users with basic programming skills can customize the application by editing the value-attribute pairs in the json.
 
 ## [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/plain-attributes)
 
