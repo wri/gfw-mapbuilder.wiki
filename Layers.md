@@ -65,4 +65,5 @@ MaxZoom||`numeric`| "maxZoom": 10,
 
 ## Layer Metadata:
 
-If the Technical name is specified 
+* If the Technical name for a layer is specified then the metadata for the layer will be pulled from the GFW Metdata API
+* If the technical name is not specified and the layer is hosted in ArcGIS Online or a GIS Portal then the  
