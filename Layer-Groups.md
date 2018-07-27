@@ -1,6 +1,6 @@
 ## Layer Group
 
-A layer group refers to a group of layers which are sorted together based on a similar topic or theme. For instance, the default application configuration includes the land cover and land cover dynamics layer groups which contain data from the Global GFW application. Users have the ability to customize existing layer groups or add custom layers groups containing their own data. For instance, a user may wish to add a layer group with national data on Land Use or Biodiversity. Custom groups are object defined based on a unique key. The layer group configuration parameters are listed below:
+A layer group refers to a group of layers which are sorted together based on a similar topic or theme. For instance, the base application configuration includes the land cover and land cover dynamics layer groups which contain the global GFW data layers. Users have the ability to customize existing layer groups or add custom layers groups containing their own data. For instance, a user may wish to add a layer group with national data on Land Use or Biodiversity. Custom groups are object defined based on a unique key. The layer group configuration parameters are listed below:
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
