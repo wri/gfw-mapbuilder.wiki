@@ -23,7 +23,7 @@ The general settings allow users to customize items such as the application text
 **hideFooter** ||*boolean*|
 **includeMyGFWLogin** ||*boolean*|
 **navLinksInNewTab** ||*boolean*|
-**sharinghost** ||*string*|
+**sharinghost** |Url for sharing host where webmap is hosted, this will typically be ArcGIS Online (https://www.arcgis.com), unless you are configuring the application to work with a GIS Portal |*string*| `"sharinghost": "https://www.arcgis.com",`
 
 ### Language Settings
 
