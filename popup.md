@@ -11,7 +11,7 @@ Content|List of popup content in different languages|*Content List*|`See below`
 
 ## Popoup content
 
-The popup contains a list of popup content in different languages. Popups can be configured for all the mapbuilder languages. The content for each language includes a list of attributes which should appear in a popup. Each attribute which appears in the popup must have a specified label and FieldExpression. The label specifies the popup label (typically the field alias) and the FieldExpression indicates the name of the field in the attribute table. The json syntax below shows how to configure an English popup for the active fire layer.
+The popup contains a list of popup content in different languages. Popups can be configured for all the mapbuilder languages. The content for each language includes a list of attributes which should appear in a popup. Each attribute which appears in the popup must have a specified label and FieldExpression. The label specifies the popup label (typically the field alias) and the FieldExpression indicates the name of the field in the attribute table. The json syntax below shows how to configure an English popup for the active fire layer. The pop will include sic fields: Brightness, Confidence, Latitude, Longitude, Acquisition Date, And Acquisition Time.
 
 ```.json
 "popup": {
@@ -49,7 +49,7 @@ The popup contains a list of popup content in different languages. Popups can be
 
 ### Configuring popups in multiple languages
 
-If your mapbuilder application is configured in multiple languages then you will want to configure the popups in multiple languages as well. The syntax shows an example of an active fire layer which is configured to show popups in both English and French. 
+If your mapbuilder application is configured in multiple languages then you will want to configure the popups in multiple languages as well. The syntax shows an example of an active fire layer which is configured to show popups in both English and French. In the French section, the popup labels have been translated into French.
 
 ```json.
 "popup": {
