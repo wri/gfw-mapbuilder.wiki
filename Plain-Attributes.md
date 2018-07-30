@@ -10,18 +10,18 @@ The general settings allow users to customize items such as the application text
 **webmap**|ID from ArcGIS Online or Server for web map to use in the mapbuilder application |*string*|`"webmap": "627f5acea77342048f96b470abbdfa4b",`
 **title** |Title for the mapbuilder application|*string*|`"title":"My mapbuilder application",`
 **subtitle** |Subtitle for mapbuilder application |*string*|`"subtitle":"Make amazing maps",`
-**logoUrl** |Url for an image of your organization logo|*string*|`logoUrl: https://my.gfw-mapbuilder.org/img/gfw-logo.png,`
+**logoUrl** |Url for an image of your organization logo|*string*|`logoUrl: "https://my.gfw-mapbuilder.org/img/gfw-logo.png",`
 **logolinkUrl** |Url for the website your application will link to when users click on your organization logo|*string*|`"logoLinkUrl": "https://www.gfw-mapbuilder.org/",`
-**aboutLinkUrl** |Will add an “about” menu item in the header. Link will point to the given URL|*string*|
-**downloadLinkUrl** |Will add a “download” menu item in the header. Link will point to the given URL|*string*|
-**printServiceUrl** |Webservice which generates the printed map/ PDF. This must be a link to an Export Web Map Geoprocessing Service|*string*|
-**mapThemeIds** |This will create a “theme” menu item in the header. Enter a list of appids (separated by ;) which you want to create links to|*string*|
-**mapThemes** |Aliases for the appids above. List must have same number of element as ids|*string*|
+**aboutLinkUrl** |Will add an “about” menu item in the header. Link will point to the given URL|*string*| `"aboutLinkUrl": "http://www.gfw-mapbuilder.org/"`
+**downloadLinkUrl** |Will add a “download” menu item in the header. Link will point to the given URL|*string*|`"downloadLinkUrl": "http://data.globalforestwatch.org/",`
+**printServiceUrl** |Webservice which generates the printed map/ PDF. This must be a link to an Export Web Map Geoprocessing Service|*string*| `"printServiceUrl": "https://gis.forest-atlas.org/server/rest/services/print/ExportWebMap/GPServer/Export%20Web%20Map",`
+**mapThemeIds** |This will create a “theme” menu item in the header. Enter a list of appids (separated by ;) which you want to create links to|*string*|  `"mapThemeIds": "1c38ba1095fe49e3ba234bf9105c1077;c76d788b7487476bae4d09a4e933be19",`
+**mapThemes** |Aliases for the appids above. List must have same number of element as ids|*string*| `"mapThemes": "Forest Atlas of Cameroon;Forest Atlas of Equatorial Guinea"`
 **narrative** |Text for the narrative which will be visible in the information information tab of the application. Users can use html tags to edit and customize the formatting of this text|*string*|`"<p> These maps represent the dynamics of land and forest use/cover change in the Republic of Georgia. This has been made possible through a partnership between the Ministry of Environment Protection and Agriculture of Georgia (MoEPA), supported by the World Resources Institute (WRI) in the framework of Global Forest Watch Project, funded by UNEP and GEF.</p><p><i> <a href=http://www.moe.gov.ge/en/home target=_blank>MEPA</a>,<a href=https://www.wri.org target=_blank> WRI</a></i></p>",`
-**hideHeader** |Hide the application header (including logo, title and menu)|*boolean*|
-**hideFooter** |Hide the application footer|*boolean*|
-**includeMyGFWLogin** |Include the My GFW login to the menu|*boolean*|
-**navLinksInNewTab** |Force links in the menu to open in a new tab|*boolean*|
+**hideHeader** |Hide the application header (including logo, title and menu)|*boolean*| `"hideHeader": false,`
+**hideFooter** |Hide the application footer|*boolean*| "`hideFooter": false,`
+**includeMyGFWLogin** |Include the My GFW login to the menu|*boolean*|`"includeMyGFWLogin": true,`
+**navLinksInNewTab** |Force links in the menu to open in a new tab|*boolean*|`"navLinksInNewTab": false,`
 **sharinghost** |Url for sharing host where webmap is hosted, this will typically be ArcGIS Online (https://www.arcgis.com), unless you are configuring the application to work with a GIS Portal |*string*| `"sharinghost": "https://www.arcgis.com",`
 
 ### Language Settings
