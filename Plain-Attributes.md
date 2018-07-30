@@ -18,7 +18,7 @@ The general settings allow users to customize items such as the application text
 **maskServiceUrl** ||*string*|
 **mapThemeIds** ||*string*|
 **mapThemes** ||*string*|
-**narrative** ||*string*|
+**narrative** |Text for the narrative which will be visible in the information information tab of the application. Users can use html tags to edit and customize the formatting of this text|*string*|`"<p> These maps represent the dynamics of land and forest use/cover change in the Republic of Georgia. This has been made possible through a partnership between the Ministry of Environment Protection and Agriculture of Georgia (MoEPA), supported by the World Resources Institute (WRI) in the framework of Global Forest Watch Project, funded by UNEP and GEF.</p><p><i> <a href=http://www.moe.gov.ge/en/home target=_blank>MEPA</a>,<a href=https://www.wri.org target=_blank> WRI</a></i></p>",`
 **hideHeader** ||*boolean*|
 **hideFooter** ||*boolean*|
 **includeMyGFWLogin** ||*boolean*|
