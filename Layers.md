@@ -31,39 +31,37 @@ For some layer types the user has the option to specify additional parameters in
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-MinYear| | *Numeric* |`"minYear": 1,`
-MaxYear| | *Numeric* |`"maxYear": 17,`
+MinYear| Defines minimum year on timeslider for loss layer| *Numeric* |`"minYear": 1,`
+MaxYear| Defines maximum year on timeslider for loss layer| *Numeric* |`"maxYear": 17,`
 
 ### Webtiled Layer Type
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-rasterId| | *string* |`"$568",`
 bounds| | *List* |`"bounds": [1,16],`
-subDomains| |*List* |`"subDomains": [0,1,2,3],`
-classes|| *Class List* |  {"en": ["Irrigated croplands","Rainfed croplands","Cropland forest mosaic","Broadleaved evergreen or semi-deciduous forest","Broadleaved deciduous forest","Needleleaved evergreen or deciduous forest","Mixed broadleaved and needleleaved forest","Mosaic of forest, shrubland and grassland","Shrubland","Grassland","Sparse vegetation","Flooded broadleaved forest","Flooded vegetation","Artificial areas","Bare areas","Permanent snow and ice"],
+subDomains|Subdomains webtile URL to load balance requests. Ie https://{subdomain}.url.com/webtiles/{z}/{x}/{y}|*List* |`"subDomains": [0,1,2,3],`
 
 ### Image Layer Type
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-Colormap||`List`|"colormap": `[[1,0,179,0]],`
+Colormap|Overwrites the rendering rule for colormap raster function of an image service |`List`|"colormap": `[[1,0,179,0]],`
 
 ### GLAD Layer Type
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-MinDateValue||`numeric`|"minDateValue": 15e3,
-MaxDateValue||`numeric`|"maxDateValue": 999999,
-confidence||`List`| [0,1],
+MinDateValue|Minimum date for GLAD alerts date picker|`numeric`|"minDateValue": 15e3,
+MaxDateValue|Maximum date for GLAD alerts date picker|`numeric`|"maxDateValue": 999999,
+confidence|Allow to filter GLAD alerts by confidence value|`List`| [0,1],
 
 ### Terra Layer Type
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-MinDateValue||`numeric`|"minDateValue": 4e3,
-MaxDateValue||`numeric`|"maxDateValue": 2e4,
-MaxZoom||`numeric`| "maxZoom": 10,
+MinDateValue|Minimum date for Terra-i alerts date picker|`numeric`|"minDateValue": 4e3,
+MaxDateValue|Maximum date for Terra-i alerts date picker|`numeric`|"maxDateValue": 2e4,
+MaxZoom|Maximum zoom level for alerts|`numeric`| "maxZoom": 10,
 
 ## Layer Metadata:
 
