@@ -6,7 +6,7 @@ The following value-attributes pairs need to be configured for a pop-up:
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-Titile|List of popup titiles in different languages|*Titile List*|`"title": {"en": "Active Fires","fr": "Feux actifs","sp": "Incendios activos"},`
+Title|List of popup titles in different languages|*Title List*|`"title": {"en": "Active Fires","fr": "Feux actifs","sp": "Incendios activos"},`
 Content|List of popup content in different languages|*Content List*|`See below`
 
 ## Popoup content
