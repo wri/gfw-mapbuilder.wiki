@@ -6,6 +6,6 @@ Map Builder is a configurable application which provides an easy means for users
 
 Map builder is configured through a json. file and users with json. formatting skills can customize the application by editing the value-attribute pairs in the json. Alternatively, users can also configure the application through ArcGIS Online by building a customized application using a form like interface. However, editing the .json file directly provides the user with additional options and greater customization.
 
-* [Base Configuration] (https://github.com/wri/gfw-mapbuilder/wiki/Base-Configuration)
+* [Base Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Base-Configuration)
 * [Print Template](Print-Layout-Template)
 * [Analysis Module Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
