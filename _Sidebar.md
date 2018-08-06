@@ -1,6 +1,6 @@
 [Home](https://github.com/wri/gfw-mapbuilder/wiki)
 
-[Base Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Base-Configuration)
+*[Base Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Base-Configuration)
   * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
   * [Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
     * [Layer Groups](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Groups)
