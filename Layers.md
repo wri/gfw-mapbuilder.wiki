@@ -9,13 +9,13 @@ The table below outlines the value attribute pairs which can be defined for laye
 **id**| Unique layer id | *string* |`"id": "GLAD",`
 **order**| Controls the ordering othe  | *string* |`"order": 2,`
 **opacity** *(optional)* |specifies the transparency of the layer upon load,value may range range from 0 to 1. If this value is not specified then the default is |*numeric*|`"opacity":0.5,`
-type| Type of layer <p>The following layer types are currently supported<li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>graphic</li><li>glad</li><li>terra</li><li>loss</li><li>gain</li></ul></p>     |*string* |`"type": "dynamic",`
-Url| Url for the service  | *string* |`"url": "https://gis-gfw.wri.org/arcgis/rest/services/forest_change/MapServer",`
-Technical Name| Technical name for the GFW Metadata API *(optional)* | *string* |`"id": "GLAD",`
-Visible| Indicates if layer is visible when application opens, if the value is not specified the default is false *(optional)* |boolean |`"visible": true,`
-LegendLayer| Layer id for an extra legend on GFW server, used to replace standard legends or add legends to layer which do not have one *(optional)*. | List |`"legendLayer": [0],`
-label|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
-Popup| Specifies the attributes will appear in the data tab when a user clicks on a polygon. *(optional)* Do not include if the layer does not need a popup | Title list and Content list |See [popup](https://github.com/wri/gfw-mapbuilder/wiki/popup) page
+**type**| Type of layer <p>The following layer types are currently supported<li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>graphic</li><li>glad</li><li>terra</li><li>loss</li><li>gain</li></ul></p>     |*string* |`"type": "dynamic",`
+**Url**| Url for the service  | *string* |`"url": "https://gis-gfw.wri.org/arcgis/rest/services/forest_change/MapServer",`
+**Technical Name** *(optional)*| Technical name for the GFW Metadata API| *string* |`"id": "GLAD",`
+**Visible** *(optional)*| Indicates if layer is visible when application opens, if the value is not specified the default is false|boolean |`"visible": true,`
+**LegendLayer** *(optional)*| Layer id for an extra legend on GFW server, used to replace standard legends or add legends to layer which do not have one. | List |`"legendLayer": [0],`
+**label**|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
+**Popup** *(optional)*| Specifies the attributes will appear in the data tab when a user clicks on a polygon. Do not include if the layer does not need a popup | Title list and Content list |See [popup](https://github.com/wri/gfw-mapbuilder/wiki/popup) page
 
 ## Layer Types
 
