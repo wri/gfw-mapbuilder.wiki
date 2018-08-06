@@ -8,7 +8,7 @@ The table below outlines the value attribute pairs which can be defined for laye
 -------:|-----------------------------|----------|----------
 id| Unique layer id | *string* |`"id": "GLAD",`
 order| Controls the ordering othe  | *string* |`"order": 2,`
-opacity|specifies the transparency of the layer upon load,value may range range from 0 to 1. If this value is not specified then the default is *(optional)* |*numeric*|`"opacity":0.5,`
+opacity*(optional)* |specifies the transparency of the layer upon load,value may range range from 0 to 1. If this value is not specified then the default is |*numeric*|`"opacity":0.5,`
 type| Type of layer <p>The following layer types are currently supported<li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>graphic</li><li>glad</li><li>terra</li><li>loss</li><li>gain</li></ul></p>     |*string* |`"type": "dynamic",`
 Url| Url for the service  | *string* |`"url": "https://gis-gfw.wri.org/arcgis/rest/services/forest_change/MapServer",`
 Technical Name| Technical name for the GFW Metadata API *(optional)* | *string* |`"id": "GLAD",`
