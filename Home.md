@@ -13,7 +13,7 @@ Map Builder is configured through a json. file and users with json. formatting s
 
 ## Site Pages
 
-The map Builder base configuration includes three components: Plain Attributes, Layer Panel and Analysis Module. The Plain attributes let users specify 
+The map Builder base configuration includes three components: Plain Attributes, Layer Panel and Analysis Module. Plain attributes let users customize items such as the application text, logos, hyperlinks, the sharing host, webmap, and language options. The layer panel lets users customize the layers which are included in the the application, and the analysis module lets user specify custom analysis.
 
 * [Base Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Base-Configuration)
   * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
