@@ -23,4 +23,4 @@ The map Builder base configuration includes three components: Plain Attributes, 
   * [Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
   * [Analysis Module Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
   
-* [Print Template](Print-Layout-Template)
+###  [Print Template](Print-Layout-Template)
