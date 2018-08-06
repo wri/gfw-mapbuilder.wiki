@@ -9,6 +9,7 @@ Map builder is configured through a json. file and users with json. formatting s
 * [Base Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Base-Configuration)
   * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
   * [Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
+  * [Analysis Module Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
   
 * [Print Template](Print-Layout-Template)
 * [Analysis Module Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
