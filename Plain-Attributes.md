@@ -47,9 +47,9 @@ The available languages are:
 **alternativeLanguage** *(optional)* |Identifies alternative language for the application|*text*|`"alternativeLanguage": "en",`
 **alternativeLanguageTitle** *(optional)* |Title for the mapbuilder application in alternative language|*text*|`"alternativeLanguageTitle": "English Title",`
 **alternativeLanguageSubTitle** *(optional)* |Subtitle for mapbuilder application in alternative language|*string*|`  "alternativeLanguageSubtitle": "English Subtitle",`
-**alternativeMapThemes** *(optional)* ||*string*|
-**alternativeNarrative** *(optional)* ||*string*|
-**alternativeWebmapMenuName** *(optional)* ||*string*|
+**alternativeMapThemes** *(optional)* |Aliases for the appids in alternative language. List must have same number of element as ids|*string*|
+**alternativeNarrative** *(optional)* |Text for the narrative in alternative language, text will be visible in the information tab of the application. Users can use html tags to edit and customize the formatting of this text |*string*|
+**alternativeWebmapMenuName** *(optional)* |Text for the narrative in alternative language, text will be visible in the information tab of the application. Users can use html tags to edit and customize the formatting of this text|*string*|
 
 ### Tab Settings
 
@@ -72,7 +72,7 @@ The available languages are:
 **sadAlerts** |If true then the sad alerts layer will be included in the map|*boolean*|`"sadAlerts":true,`
 **gladAlerts** |If true then the glad alerts layer will be included in the map|*boolean*|`"gladAlerts":true,`
 **terraIAlerts** |If true then the terraIAlerts alerts layer will be included in the map|*boolean*|`"terraIAlerts":true,`
-**webmapMenuName** |Heading in menu for user defined group of layers|*string*|`"webmapMenuName":true,`
+**webmapMenuName** |Heading in menu for user defined group of layers which are pulled from map|*string*|`"webmapMenuName":"Land Use,`
 
 ### Example Code
 
