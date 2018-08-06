@@ -11,11 +11,14 @@ By design, Map Builder integrates well with ArcGIS online and can be used as an 
 
 Map Builder is configured through a json. file and users with json. formatting skills can customize the application by editing the value-attribute pairs in the json. Alternatively, users can also configure the application through ArcGIS Online as an application template using a form like interface. However, editing the .json file directly provides the user with additional options and greater potential for customization.
 
-## Site Pages
+# Site Pages
+
+
+
+##* [Base Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Base-Configuration)
 
 The map Builder base configuration includes three components: Plain Attributes, Layer Panel and Analysis Module. Plain attributes let users customize items such as the application text, logos, hyperlinks, the sharing host, webmap, and language options. The layer panel lets users customize the layers which are included in the the application, and the analysis module lets user specify custom analysis.
 
-* [Base Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Base-Configuration)
   * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
   * [Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
   * [Analysis Module Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
