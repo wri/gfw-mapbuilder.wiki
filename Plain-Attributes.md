@@ -86,7 +86,6 @@ The available languages are:
   "aboutLinkUrl": "",
   "downloadLinkUrl": "",
   "printServiceUrl": "https://gis.forest-atlas.org/server/rest/services/print/ExportWebMap/GPServer/Export%20Web%20Map",
-  "maskServiceUrl": "",
   "mapThemeIds": "",
   "mapThemes": "",
   "narrative": "French narrative",
