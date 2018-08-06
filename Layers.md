@@ -41,13 +41,13 @@ MaxYear| Defines maximum year on timeslider for loss layer| *Numeric* |`"maxYear
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-subDomains|Subdomains webtile URL to load balance requests. Ie https://{subdomain}.url.com/webtiles/{z}/{x}/{y}|*List* |`"subDomains": [0,1,2,3],`
+**subDomains** *(optional)*|Subdomains webtile URL to load balance requests. Ie https://{subdomain}.url.com/webtiles/{z}/{x}/{y}|*List* |`"subDomains": [0,1,2,3],`
 
 ### Image Layer Type
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-Colormap|Overwrites the rendering rule for colormap raster function of an image service |`List`|"colormap": `[[1,0,179,0]],`
+**Colormap** *(optional)*|Overwrites the rendering rule for colormap raster function of an image service |`List`|"colormap": `[[1,0,179,0]],`
 
 ### GLAD Layer Type
 
