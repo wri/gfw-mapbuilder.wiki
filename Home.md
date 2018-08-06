@@ -12,4 +12,3 @@ Map builder is configured through a json. file and users with json. formatting s
   * [Analysis Module Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
   
 * [Print Template](Print-Layout-Template)
-* [Analysis Module Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
