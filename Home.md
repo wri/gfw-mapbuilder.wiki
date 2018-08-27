@@ -10,6 +10,10 @@ By design, Map Builder integrates well with ArcGIS Online and can be used as an 
 
 Map Builder can also be configured through a json. file and users with basic json. formatting skills can customize the application by editing the value-attribute pairs in the json. Alternatively, users can also configure the application through ArcGIS Online as an application template using a form like interface. However, editing the .json file directly provides the user with additional options and greater potential for customization. Applications built using can be also be embedded inside your own website or published as stand alone websites. 
 
+Click below to view a video overview of the tools available through map builder. 
+
+[![https://i.ytimg.com/vi/k3uchlrWF7o/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLAh9CaUCLlxYnvg2y_iBc_GD797HA](https://www.youtube.com/watch?v=k3uchlrWF7o)
+
 # Site Pages
 
 
