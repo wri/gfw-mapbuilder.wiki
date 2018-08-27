@@ -1,5 +1,7 @@
 [Home](https://github.com/wri/gfw-mapbuilder/wiki)
 
+[Deployment](https://github.com/wri/gfw-mapbuilder/wiki/Deployment)
+
 [Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Configuration)
   * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
   * [Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
