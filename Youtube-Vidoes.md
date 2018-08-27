@@ -8,10 +8,10 @@ Mapbuilder configurable application requires an ArcGIS Online webmap. This video
 
 [![Build A Custom Web App in ArcGIS](https://i.ytimg.com/vi/u2CIfBU6RCs/hqdefault.jpg?sqp=-oaymwEYCMQBEG5IVfKriqkDCwgBFQAAiEIYAXAB&rs=AOn4CLA_A4taTmupRbl0VD-gq1_-RUFV5A)](https://www.youtube.com/watch?v=u2CIfBU6RCs "Map Builder Tutorial | Build a Custom Web App in ArcGIS (for public accounts)")
 
-This video will teach you how to register the Global Forest Watch Map Builder Template with your public ArcGIS Online account and create a custom web application.
+This video will teach you how to register the Global Forest Watch Map Builder Template with your public ArcGIS Online account and create a custom map builder web application.
 
 **Configure a Web App (for Organization Account)**
 
 [![Build A Custom Web App in ArcGIS](https://i.ytimg.com/vi/bujCMJwVRvU/hqdefault.jpg?sqp=-oaymwEYCMQBEG5IVfKriqkDCwgBFQAAiEIYAXAB&rs=AOn4CLD1wbXm_02oDIsZgXm-M_yAe6nX_Q)](https://www.youtube.com/watch?v=bujCMJwVRvU "Map Builder Tutorial | Build a Custom Web App in ArcGIS (for organizational accounts)")
 
-This video will teach you how to register the Global Forest Watch Map Builder Template with your organizational account on ArcGIS Online and create a custom web application.
+This video will teach you how to register the Global Forest Watch Map Builder Template with your organizational account on ArcGIS Online and create a custom map builder web application.
