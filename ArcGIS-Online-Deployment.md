@@ -1,5 +1,7 @@
 ## MapBuilder ArcGIS Online Video Tutorials
 
+The youtube videos below provide an overview of how to configure a custom map builder application using ArcGIS Onlnie.
+
 **Create a Web Map in ArcGIS Online**
 
 [![Create a Web Map in ArcGIS Online](https://i.ytimg.com/vi/iUQq0br-Gjc/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLAKp9cUjiGH-j7P4UwzHuH3gPwPgg)](https://www.youtube.com/watch?v=iUQq0br-Gjc "Create a Web Map in ArcGIS Online")
