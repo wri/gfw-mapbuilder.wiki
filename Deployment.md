@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 Map builder can be deployed and configured using several different approaches. Available Options include using registering mapbuilder as a configurable application in ArcGIS Online and configuring the application by preparing your own json file. Users can add html to the json file in order to embed the mapbuilder into your own website.
 
