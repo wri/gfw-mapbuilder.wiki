@@ -4,6 +4,6 @@ Map builder can be deployed and configured using several different approaches. A
 
 ### Configuration through ArcGIS Online
 
-The simplest approach is to configure the application through ArcGIS Online. Users will need to register the Mapbuilder template with your ArcGIS account. The process for registering your account varies between organization and public accounts. GFW has prepared several youtube videos which explain how to register the MapBuilder template and create a web map in ArcGIS Online. Once you have registered the template, users can build a custom web map and then configure the application to use the map and also edit other components of the application. 
+The simplest approach is to configure the application through ArcGIS Online. Users will need to register the Map builder template with their ArcGIS account. The process for registering your account varies between organization and public accounts. GFW has prepared several youtube videos which explain how to register the MapBuilder template and create a web map in ArcGIS Online. Once you have registered the template, users can build a custom web map and then configure the application to use the map and also edit other components of the application. 
 
 ### Embedding Mapbuilder in your own website
