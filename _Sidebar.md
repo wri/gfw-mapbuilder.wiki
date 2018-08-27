@@ -2,6 +2,7 @@
 
 [Deployment](https://github.com/wri/gfw-mapbuilder/wiki/Deployment)
   * [ArcGIS Online](https://github.com/wri/gfw-mapbuilder/wiki/ArcGIS-Online-Deployment)
+
 [Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Configuration)
   * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
   * [Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
