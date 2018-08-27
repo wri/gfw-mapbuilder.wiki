@@ -4,7 +4,7 @@
 
 [![Create a Web Map in ArcGIS Online](https://i.ytimg.com/vi/iUQq0br-Gjc/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLAKp9cUjiGH-j7P4UwzHuH3gPwPgg)](https://www.youtube.com/watch?v=iUQq0br-Gjc "Create a Web Map in ArcGIS Online")
 
-Mapbuilder configurable application requires an ArcGIS Online webmap. This video will teach you how to create a web map using ArcGIS Online and add data from Global Forest Watch. Users can create maps using their own data by uploading data to ArcGIS Online. Please consult [ESRI help](https://www.esri.com/en-us/arcgis/products/arcgis-online/resources) for additional support creating maps and publishing data to ArcGIS online. 
+Mapbuilder configurable application requires an ArcGIS Online Web Map. This video will teach you how to create a web map using ArcGIS Online and add data from Global Forest Watch. Users can create maps using their own data by uploading data to ArcGIS Online. Please consult [ESRI help](https://www.esri.com/en-us/arcgis/products/arcgis-online/resources) for additional support creating maps and publishing data to ArcGIS online. 
 
 **Configure a Web App (for public accounts)**
 
