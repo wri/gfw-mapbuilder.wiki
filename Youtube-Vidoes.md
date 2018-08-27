@@ -1,1 +1,1 @@
-[![IMAGE ALT TEXT](https://img.youtube.com/vi/u2CIfBU6RCs/default.jpg =250x250)](https://www.youtube.com/watch?v=u2CIfBU6RCs "Map Builder Tutorial | Build a Custom Web App in ArcGIS (for public accounts)")
+[![IMAGE ALT TEXT](https://img.youtube.com/vi/u2CIfBU6RCs/default.jpg width=100)](https://www.youtube.com/watch?v=u2CIfBU6RCs "Map Builder Tutorial | Build a Custom Web App in ArcGIS (for public accounts)")
