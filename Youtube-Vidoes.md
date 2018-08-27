@@ -1,1 +1,1 @@
-[![Build A Custom Web App in ArcGIS](<img src="https://img.youtube.com/vi/u2CIfBU6RCs/default.jpg" width=100px>)](https://www.youtube.com/watch?v=u2CIfBU6RCs "Map Builder Tutorial | Build a Custom Web App in ArcGIS (for public accounts)")
+[![Build A Custom Web App in ArcGIS](<img src="https://img.youtube.com/vi/u2CIfBU6RCs/default.jpg" width="100px">)](https://www.youtube.com/watch?v=u2CIfBU6RCs "Map Builder Tutorial | Build a Custom Web App in ArcGIS (for public accounts)")
