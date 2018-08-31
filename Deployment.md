@@ -10,4 +10,8 @@ The simplest way to deploy a map builder is to configure the application through
 
 As an alternative, users can configure mapbuilder by editing a json file. Below is the base configuration for the latest version of map builder (1.2.1). The code will be updated as new versions are released. Users should view the [configuration](https://github.com/wri/gfw-mapbuilder/wiki/Configuration) section of the wiki for additional information on how to configure map builder. 
 
-### Embedding Mapbuilder in your own website
+`ADD CODE`
+
+### Embedding Map builder in your own website
+
+Users can update embed Map builder into their own website by adding some simple HTML code. Click here for an overview of how to add map builder into your own website.
