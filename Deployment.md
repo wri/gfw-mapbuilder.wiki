@@ -14,4 +14,4 @@ As an alternative, users can configure mapbuilder by editing a json file. Below 
 
 ### Embedding Map builder in your own website
 
-Users can embed Map builder into their own website by adding some simple HTML code. Click here for an overview of how to add map builder into your own website.
+Users can embed Map builder into their own website by adding some simple HTML code. Click [here](https://github.com/wri/gfw-mapbuilder/wiki/Embed-Map-builder-in-your-website) for an overview of how to add map builder into your own website.
