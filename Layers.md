@@ -44,9 +44,10 @@ LayerIDs|List of layers from service to include in layer in map| List |`"layerId
 
 ## Sample layer configurations:
 
-### Feature Service
+### Feature Service without a popup
 
-In this example we create a layer called "RSPO Oil Palm Concession" and have specified labels in English and French. The layer will be the first layer in the group. There is no popup configured for this layer. Consult the popup section for additional information on how to configure a popup.
+In this example we create a layer called "RSPO Oil Palm Concession" and have specified labels in English and French. The layer will be the first layer in the group. There is no popup configured for this layer. Consult the popup section for additional information on how to configure a popup to show the layers attributes.
+
 
 ```JSON
 {
@@ -57,53 +58,24 @@ In this example we create a layer called "RSPO Oil Palm Concession" and have spe
 		"label":{
 			"en":"RSPO Oil Palm Concession",
                         "fr":"Concession de palmier à huile RSPO"
-       },
- 		"popup": {}
+       }
 }
 ```
 
 ### Dynamic Service
 
+In this example, we add a layer called Touristic Routes of Protected Areas and the layer is translated into Georgian. The type is dynamic is the layers is hosted on a MapServer. We have specified a layerID of one because the layer is the first layer in the service.
+
 ```JSON
 {
-					"order": 2,
-					"id": "PARoads",
-					"type": "dynamic",
-					"url": "https://gis.mepa.gov.ge/server/rest/services/atlas/protected_areas/MapServer",
-					"layerIds": [1],
-					"label": {
-						"en": "Touristic Routes of Protected Areas",
-						"ka": "ტურისტული ბილიკები"
-					},
-					"popup": {
-						"title": {
-							"en": "Touristic Routes of Protected Areas",
-							"ka": "ტურისტული ბილიკები"
-						},
-						"content": {
-							"ka": [{
-									"label": "დაცული ტერიტორია",
-									"fieldExpression": "დაცული_ტერიტორია"
-								},
-								{
-									"label": "ნომერი",
-									"fieldExpression": "ნომერი"
-								},
-								{
-									"label": "ხანგრძლივობა",
-									"fieldExpression": "ხანგრძლივობა"
-								},
-								{
-									"label": "სირთულე",
-									"fieldExpression": "სირთულე"
-								},
-								{
-									"label": "დასახელება ტიპი",
-									"fieldExpression": "დასახელება_ტიპი"
-								}
-							]
-						}
-					}
+	"order": 2,
+	"id": "PARoads",
+	"type": "dynamic",
+	"url": "https://gis.mepa.gov.ge/server/rest/services/atlas/protected_areas/MapServer",
+	"layerIds": [1],
+	"label": {
+		"en": "Touristic Routes of Protected Areas",
+		"ka": "ტურისტული ბილიკები"}
 				}
 ```
 
