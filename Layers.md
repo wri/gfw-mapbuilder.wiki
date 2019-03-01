@@ -101,7 +101,47 @@ In this example we configure a tiled service for Global wetlands provided by CIF
 
 Below we can see how the layers specified above can be merged into a single layer group called my example layer group.
 
-
+```JSON
+"GROUP_Example": {
+			"order": 1,
+			"label": {
+				"en": "My Example layer group",
+				"fr": "Mon groupe de couches d'exemple"
+			},
+"layers": [{
+	"order": 1,
+	"id": "OilPalm",
+	"type": "feature",
+	"url": "https://services3.arcgis.com/mKcWKyEU5Tl36xeT/arcgis/rest/services/RSPO_Oil_Palm_Concession_(Sept_2018)/FeatureServer/0",
+	"label": {
+		"en": "RSPO Oil Palm Concession",
+		"fr": "Concession de palmier à huile RSPO"
+	}
+},
+{
+	"order": 2,
+	"id": "PARoads",
+	"type": "dynamic",
+	"url": "https://gis.mepa.gov.ge/server/rest/services/atlas/protected_areas/MapServer",
+	"layerIds": [1],
+	"label": {
+		"en": "Touristic Routes of Protected Areas",
+		"fr": "Routes touristiques des aires protégées"
+	}
+},
+{
+	"order": 3,
+	"id": "Globalwetlands",
+	"type": "tiled",
+	"url": "https://tiles.arcgis.com/tiles/P8Cok4qAP1sTVE59/arcgis/rest/services/World_Wetland_2016_CIFOR/MapServer",
+	"layerIds": [0],
+	"label": {
+		"en": "Global Wetlands (CIFOR, 2016)",
+		"fr": "Zones humides globales (CIFOR, 2016)"
+	}
+}]
+}
+```
 ## Layer Metadata:
 
 * If the Technical name for a layer is specified then the metadata for the layer will be pulled from the GFW Metdata API
