@@ -8,7 +8,7 @@ The table below outlines the value attribute pairs which can be defined for laye
 -------:|-----------------------------|----------|----------
 **id**| Unique layer id | *string* |`"id": "GLAD",`
 **order**| Controls the ordering othe  | *string* |`"order": 2,`
-**type**| Type of layer <p>The following layer types are currently supported<li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>wms</li><li>remoteDataLayer</ul></p>     |*string* |`"type": "dynamic",`
+**type**| Type of layer <p>The following layer types are currently supported<li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>wms</li><li>remoteDataLayer</li></ul></p>     |*string* |`"type": "dynamic",`
 **label**|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
 **Url**| Url for the service  | *string* |`"url": "https://gis-gfw.wri.org/arcgis/rest/services/forest_change/MapServer",`
 **opacity** *(optional)* |specifies the transparency of the layer upon load,value may range range from 0 to 1. If this value is not specified then the default is |*numeric*|`"opacity":0.5,`
