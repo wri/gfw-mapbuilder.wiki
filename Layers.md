@@ -66,7 +66,7 @@ In this example we create a layer called "RSPO Oil Palm Concession" and have spe
 
 ### Dynamic Service
 
-In this example, we add a layer called Touristic Routes of Protected Areas and the layer is translated into Georgian. The type is dynamic is the layers is hosted on a MapServer. We have specified a layerID of one because the layer is the first layer in the service.
+In this example, we add a layer called Touristic Routes of Protected Areas. The type is dynamic since the layers is hosted on a MapServer. We have specified a layerID of one because the layer is the first layer in the service.
 
 ```JSON
 {
@@ -77,11 +77,13 @@ In this example, we add a layer called Touristic Routes of Protected Areas and t
 	"layerIds": [1],
 	"label": {
 		"en": "Touristic Routes of Protected Areas",
-		"ka": "ტურისტული ბილიკები"}
+		"fr": "Routes touristiques des aires protégées"}
 				}
 ```
 
 ### Tile
+
+In this example we configure a tiled service for Global wetlands provided by CIFOR.
 
 ```JSON
 {
@@ -91,7 +93,8 @@ In this example, we add a layer called Touristic Routes of Protected Areas and t
         "url": "https://tiles.arcgis.com/tiles/P8Cok4qAP1sTVE59/arcgis/rest/services/World_Wetland_2016_CIFOR/MapServer",
 		"layerIds": [0],
 		"label":{
-			"en":"Global Wetlands (CIFOR, 2016)"
+			"en":"Global Wetlands (CIFOR, 2016)",
+                        "fr":"Zones humides globales (CIFOR, 2016)"
       }}
 ```
 
