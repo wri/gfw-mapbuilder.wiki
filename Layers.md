@@ -55,7 +55,8 @@ LayerIDs|List of layers from service to include in layer in map| List |`"layerId
 		"label":{
 			"en":"RSPO Oil Palm Concession"
        },
- 		"popup": {}}```
+ 		"popup": {}}```JSON
+
 ## Layer Metadata:
 
 * If the Technical name for a layer is specified then the metadata for the layer will be pulled from the GFW Metdata API
