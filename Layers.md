@@ -64,6 +64,49 @@ In this example we create a layer called "RSPO Oil Palm Concession" and have spe
 
 ### Dynamic Service
 
+```JSON
+{
+					"order": 2,
+					"id": "PARoads",
+					"type": "dynamic",
+					"url": "https://gis.mepa.gov.ge/server/rest/services/atlas/protected_areas/MapServer",
+					"layerIds": [1],
+					"label": {
+						"en": "Touristic Routes of Protected Areas",
+						"ka": "ტურისტული ბილიკები"
+					},
+					"popup": {
+						"title": {
+							"en": "Touristic Routes of Protected Areas",
+							"ka": "ტურისტული ბილიკები"
+						},
+						"content": {
+							"ka": [{
+									"label": "დაცული ტერიტორია",
+									"fieldExpression": "დაცული_ტერიტორია"
+								},
+								{
+									"label": "ნომერი",
+									"fieldExpression": "ნომერი"
+								},
+								{
+									"label": "ხანგრძლივობა",
+									"fieldExpression": "ხანგრძლივობა"
+								},
+								{
+									"label": "სირთულე",
+									"fieldExpression": "სირთულე"
+								},
+								{
+									"label": "დასახელება ტიპი",
+									"fieldExpression": "დასახელება_ტიპი"
+								}
+							]
+						}
+					}
+				}
+```
+
 ### Tile
 
 ## Layer Metadata:
