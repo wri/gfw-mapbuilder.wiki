@@ -46,7 +46,7 @@ LayerIDs|List of layers from service to include in layer in map| List |`"layerId
 
 ### Feature Service
 
-In this example we create a layer called "RSPO Oil Palm Concession" and have specified labels in English and French. The layer will be the first layer in the group.
+In this example we create a layer called "RSPO Oil Palm Concession" and have specified labels in English and French. The layer will be the first layer in the group. There is no popup configured for this layer. Consult the popup section for additional information on how to configure a popup.
 
 ```JSON
 {
