@@ -42,9 +42,9 @@ LayerIDs|List of layers from service to include in layer in map| List |`"layerId
 -------:|------|----------|----------
 **Colormap** *(optional)*|Overwrites the rendering rule for colormap raster function of an image service |`List`|"colormap": `[[1,0,179,0]],`
 
-## Sample layer configurations without a popup:
+## Sample layer configurations:
 
-The examples below show how to configure some common layer types. The examples below do not include popups. Consult the popup section for documentation on how to add a popup to your layers. 
+The examples below show how to configure some common layer types. The examples below do not include popups. Consult the popup section for documentation on how to add a popup to your layers. Popup can only be added to vector layers, typically hosted through feature services, dynamic services, or WMS services.
 
 ### Feature Service 
 
@@ -66,7 +66,7 @@ In this example we create a layer called "RSPO Oil Palm Concession" and have spe
 
 ### Dynamic Service
 
-In this example, we add a layer called Touristic Routes of Protected Areas. The type is dynamic since the layers is hosted on a MapServer. We have specified a layerID of one because the layer is the first layer in the service.
+In this example, we add a layer called Touristic Routes of Protected Areas. The type is dynamic since the layers is hosted on a MapServer. We have specified a layerID of one because the layer is the second layer in the service. In ArcGIS MapServices the first layer will have a layerID of 0. The layer is the second layer in the group.
 
 ```JSON
 {
@@ -83,11 +83,11 @@ In this example, we add a layer called Touristic Routes of Protected Areas. The 
 
 ### Tile
 
-In this example we configure a tiled service for Global wetlands provided by CIFOR.
+In this example we configure a tiled service for Global wetlands provided by CIFOR. The layer is the third layer in the group.
 
 ```JSON
 {
-        "order": 1,
+        "order": 3,
 		"id": "Globalwetlands",
         "type": "tiled",
         "url": "https://tiles.arcgis.com/tiles/P8Cok4qAP1sTVE59/arcgis/rest/services/World_Wetland_2016_CIFOR/MapServer",
@@ -97,6 +97,10 @@ In this example we configure a tiled service for Global wetlands provided by CIF
                         "fr":"Zones humides globales (CIFOR, 2016)"
       }}
 ```
+### Creating a layer group. 
+
+Below we can see how the layers specified above can be merged into a single layer group called my example layer group.
+
 
 ## Layer Metadata:
 
