@@ -46,6 +46,8 @@ LayerIDs|List of layers from service to include in layer in map| List |`"layerId
 
 ### Feature Service
 
+In this example we create a layer called "RSPO Oil Palm Concession" and have specified labels in English and French. The layer will be the first layer in the group.
+
 ```JSON
 {
          "order": 1,
@@ -53,11 +55,16 @@ LayerIDs|List of layers from service to include in layer in map| List |`"layerId
       "type": "feature",
       "url": "https://services3.arcgis.com/mKcWKyEU5Tl36xeT/arcgis/rest/services/RSPO_Oil_Palm_Concession_(Sept_2018)/FeatureServer/0",
 		"label":{
-			"en":"RSPO Oil Palm Concession"
+			"en":"RSPO Oil Palm Concession",
+                        "fr":"Concession de palmier à huile RSPO"
        },
  		"popup": {}
 }
 ```
+
+### Dynamic Service
+
+### Tile
 
 ## Layer Metadata:
 
