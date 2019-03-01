@@ -55,7 +55,8 @@ LayerIDs|List of layers from service to include in layer in map| List |`"layerId
 		"label":{
 			"en":"RSPO Oil Palm Concession"
        },
- 		"popup": {}}
+ 		"popup": {}
+}
 ```
 
 ## Layer Metadata:
