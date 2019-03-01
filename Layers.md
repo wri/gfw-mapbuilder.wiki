@@ -28,7 +28,7 @@ For some layer types the user has the option to specify additional parameters in
 ### Dynamic Layer Type
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-LayerIDs|List of layers from service to include in layer in map (optional)| List |`"layerIds": [1,2],`
+LayerIDs|List of layers from service to include in layer in map| List |`"layerIds": [1,2],`
 
 ### Webtiled Layer Type
 
