@@ -42,6 +42,19 @@ LayerIDs|List of layers from service to include in layer in map| List |`"layerId
 -------:|------|----------|----------
 **Colormap** *(optional)*|Overwrites the rendering rule for colormap raster function of an image service |`List`|"colormap": `[[1,0,179,0]],`
 
+## Sample layer configurations:
+
+### Feature Service
+
+`{`
+         `"order": 1,`
+		`"id": "OilPalm",`
+      `"type": "feature",`
+      `"url": "https://services3.arcgis.com/mKcWKyEU5Tl36xeT/arcgis/rest/services/RSPO_Oil_Palm_Concession_(Sept_2018)/FeatureServer/0",`
+		`"label":{`
+			`"en":"RSPO Oil Palm Concession"`
+       `},`
+ 		`"popup": {}}`
 ## Layer Metadata:
 
 * If the Technical name for a layer is specified then the metadata for the layer will be pulled from the GFW Metdata API
