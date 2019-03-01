@@ -83,6 +83,18 @@ In this example, we add a layer called Touristic Routes of Protected Areas and t
 
 ### Tile
 
+```JSON
+{
+        "order": 1,
+		"id": "Globalwetlands",
+        "type": "tiled",
+        "url": "https://tiles.arcgis.com/tiles/P8Cok4qAP1sTVE59/arcgis/rest/services/World_Wetland_2016_CIFOR/MapServer",
+		"layerIds": [0],
+		"label":{
+			"en":"Global Wetlands (CIFOR, 2016)"
+      }}
+```
+
 ## Layer Metadata:
 
 * If the Technical name for a layer is specified then the metadata for the layer will be pulled from the GFW Metdata API
