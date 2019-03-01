@@ -30,13 +30,6 @@ For some layer types the user has the option to specify additional parameters in
 -------:|------|----------|----------
 LayerIDs|List of layers from service to include in layer in map (optional)| List |`"layerIds": [1,2],`
 
-### Loss Layer Type
-
-*Property* | *Explanation* | *Data type*|*Example*
--------:|------|----------|----------
-MinYear| Defines minimum year on timeslider for loss layer| *Numeric* |`"minYear": 1,`
-MaxYear| Defines maximum year on timeslider for loss layer| *Numeric* |`"maxYear": 17,`
-
 ### Webtiled Layer Type
 
 *Property* | *Explanation* | *Data type*|*Example*
@@ -48,22 +41,6 @@ MaxYear| Defines maximum year on timeslider for loss layer| *Numeric* |`"maxYear
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
 **Colormap** *(optional)*|Overwrites the rendering rule for colormap raster function of an image service |`List`|"colormap": `[[1,0,179,0]],`
-
-### GLAD Layer Type
-
-*Property* | *Explanation* | *Data type*|*Example*
--------:|------|----------|----------
-MinDateValue|Minimum date for GLAD alerts date picker|`numeric`|"minDateValue": 15e3,
-MaxDateValue|Maximum date for GLAD alerts date picker|`numeric`|"maxDateValue": 999999,
-confidence|Allow to filter GLAD alerts by confidence value|`List`| [0,1],
-
-### Terra Layer Type
-
-*Property* | *Explanation* | *Data type*|*Example*
--------:|------|----------|----------
-MinDateValue|Minimum date for Terra-i alerts date picker|`numeric`|"minDateValue": 4e3,
-MaxDateValue|Maximum date for Terra-i alerts date picker|`numeric`|"maxDateValue": 2e4,
-MaxZoom|Maximum zoom level for alerts|`numeric`| "maxZoom": 10,
 
 ## Layer Metadata:
 
