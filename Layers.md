@@ -42,9 +42,11 @@ LayerIDs|List of layers from service to include in layer in map| List |`"layerId
 -------:|------|----------|----------
 **Colormap** *(optional)*|Overwrites the rendering rule for colormap raster function of an image service |`List`|"colormap": `[[1,0,179,0]],`
 
-## Sample layer configurations:
+## Sample layer configurations without a popup:
 
-### Feature Service without a popup
+The examples below show how to configure some common layer types. The examples below do not include popups. Consult the popup section for documentation on how to add a popup to your layers. 
+
+### Feature Service 
 
 In this example we create a layer called "RSPO Oil Palm Concession" and have specified labels in English and French. The layer will be the first layer in the group. There is no popup configured for this layer. Consult the popup section for additional information on how to configure a popup to show the layers attributes.
 
