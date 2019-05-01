@@ -512,7 +512,7 @@ Below is an HTML file with the base configuration for mapbuilder which users can
     },
     "GROUP_LC": {
       "groupttype": "default",
-      "order": 2,
+      "order": 3,
       "label": {
         "en": "Land Cover",
         "fr": "Couverture des sols",
