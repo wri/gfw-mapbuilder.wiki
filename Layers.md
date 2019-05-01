@@ -97,6 +97,23 @@ In this example we configure a tiled service for Global wetlands provided by CIF
                         "fr":"Zones humides globales (CIFOR, 2016)"
       }}
 ```
+### WMS
+
+In this example we configure a WMS service showing the boundaries of the United States.
+
+```JSON
+{
+        "order": 3,
+        "id": "WMS_STATES",
+        "type": "wms",
+        "url": "https://ahocevar.com/geoserver/wms",
+        "layerName": "topp:states",
+        "visible": true,
+        "label": {
+          "en": "States"
+        }
+      }
+```
 ### Creating a layer group. 
 
 Below we can see how the layers specified above can be merged into a single layer group called my example layer group.
