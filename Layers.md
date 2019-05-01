@@ -173,7 +173,7 @@ Below we can see how the layers specified above can be merged into a single laye
 ## Layer Filtering:
 
 Mapbuilder has an option to expose an attribute and let users filter based on the unique fields in the attribute table. This option is currently only available for dynamic and feature layers. Below is a screenshot of what this might look like in a mapbuilder application. In this mapbuilder, users are able to filter the protected area layer based on the type of protected area. 
-![Mapbuilder Filter by Attribute](https://gfw-mapbuilder.org/wiki/Filter_Attribute.png)
+![Mapbuilder Filter by Attribute](http://d3s5u89ojh03nf.cloudfront.net/gfw-mapbuilder.org/wiki/Filter_Attribute.png)
 ````
 
 ## Layer Metadata:
