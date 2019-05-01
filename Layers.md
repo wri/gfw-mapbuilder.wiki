@@ -180,28 +180,29 @@ The configuration below shows an example how to add a filter to dynamic and feat
 
 ### Dynamic
 
-In the example a filter is added to the emerald network layer allowing map users to filter based on status.
+In the example a filter is added to the Protected Area layer and the user is able to filter based on the protected area type. The filter is configured to support two different languages. 
 
 ```JSON
 {
-        "order": 3,
-        "id": "EmeraldNetwork",
+        "order": 5,
+        "id": "PA",
         "type": "dynamic",
-        "url": "https://gis.mepa.gov.ge/server/rest/services/atlas/Biodiversity/MapServer",
+        "visible": true,
+        "url": "https://gis.mepa.gov.ge/server/rest/services/atlas/protected_areas/MapServer",
         "layerIds": [
-          2
+          4
         ],
         "label": {
-          "en": "Emerald Network",
-          "ka": "ზურმუხტის ქსელი"
+          "en": "Protected Areas",
+          "ka": "დაცული ტერიტორიები"
         },
         "filterField": {
-          "en": "Status_EN",
-          "ka": "Status_KA"
+          "en": "Category_EN",
+          "ka": "Category_KA"
         },
         "filterLabel": {
-          "en": "Filter by status",
-          "ka": "Filter by status"
+          "en": "Filter by Category",
+          "ka": "Filter by Category"
         }
 		}
 ```
