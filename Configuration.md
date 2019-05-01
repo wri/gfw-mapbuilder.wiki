@@ -12,10 +12,9 @@ The layer panel provides additional options for customizing layers and grouping 
 
 ## Base Configuration:
 
-Below is an example of the base configuration which users can customize to meet their own needs. The configuration below will always be updated to reflect the latest version. Users may choose to edit the Analysis Module, Layer Panel, and Plain Attributes for the application based on their needs.
+Below is an HTML file with the base configuration for mapbuilder which users can customize to meet their own needs. The configuration below reflects the latest version (v1.3.4) and will be updated to reflect the latest updates. The JSON configuration starts after the `config:` and users should reference the documentation on the Analysis Module, Layer Panel, and Plain Attributes to learn how to the edit the different components of the application.
 
 ```html
-
 <!DOCTYPE js><html><head><meta charset="utf-8"/></head><body class="tundra"><div id="root"></div><div class="modal-wrapper hidden" id="share-modal"></div><script id="library-load" src="https://library.gfw-mapbuilder.org/1.3.js" version="1.3"></script><script>var customApp = new MapBuilder({
   el: 'root',
   config: {
