@@ -2,7 +2,7 @@ Welcome to the gfw-mapbuilder wiki!
 
 ## Overview
 
-Map Builder is an easy tool to help you build your own mapping application, complete with powerful analytical tools and core GFW data layers. Using GFW's public Application Programming Interface (API) and open source code, anyone can build on GFW data and technology to create customized web-based forest monitoring platforms.
+Mapbuilder is an easy tool to help you build your own mapping application, complete with powerful analytical tools and core GFW data layers. Using GFW's public Application Programming Interface (API) and open source code, anyone can build on GFW data and technology to create customized web-based forest monitoring platforms.
 
 Users can integrate their own data layers into the application, add tools for statistical and geospatial analyses and share the application with others. Map Builder has been used with more than a dozen countries to build national platforms for forests and land use monitoring. Through the GFW program and other WRI projects, it benefits from long term funding and support. GFW’s technical team with help from professional software developers continues to maintain the code, and implement new features based on user needs. The code is hosted by WRI and is published under an open source (MIT) license to encourage its free use and adaptation.
 
