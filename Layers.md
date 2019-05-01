@@ -182,7 +182,7 @@ The configuration below shows an example how to add a filter to dynamic and feat
 
 ### Dynamic
 
-In the example a filter is added to the Protected Area layer and the user is able to filter based on the protected area type. The filter is configured to support two different languages. 
+In the example below a filter is added to the Protected Area layer and the user is able to filter based on the protected area type. The filter is configured to support two different languages. 
 
 ```JSON
 {
