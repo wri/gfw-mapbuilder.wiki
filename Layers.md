@@ -29,10 +29,7 @@ For some layer types the user has the option to specify additional parameters in
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
 LayerIDs|List of layers from service to include in layer in map| List |`"layerIds": [1,2],`
-**filterField** *(optional)*|An optional list of fields used to add a filter for a specific field to the layer. Supports using different fields for different langauges| List of filters fields |`"filterField": {
-          "en": "Category_EN",
-          "ka": "Category_KA"
-        }`
+**filterField** *(optional)*|An optional list of fields used to add a filter for a specific field to the layer. Supports using different fields for different langauges| List of filters fields |`"filterField": {"en":"Category_EN","ka":"Category_KA"}`
 
 ### Webtiled Layer Type
 
