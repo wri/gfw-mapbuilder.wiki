@@ -103,7 +103,7 @@ In this example we configure a WMS service showing the boundaries of the United 
 
 ```JSON
 {
-        "order": 3,
+        "order": 4,
         "id": "WMS_STATES",
         "type": "wms",
         "url": "https://ahocevar.com/geoserver/wms",
@@ -156,7 +156,18 @@ Below we can see how the layers specified above can be merged into a single laye
 		"en": "Global Wetlands (CIFOR, 2016)",
 		"fr": "Zones humides globales (CIFOR, 2016)"
 	}
-}]
+},
+{
+        "order": 4,
+        "id": "WMS_STATES",
+        "type": "wms",
+        "url": "https://ahocevar.com/geoserver/wms",
+        "layerName": "topp:states",
+        "visible": true,
+        "label": {
+          "en": "States"
+        }
+      }]
 }
 ```
 ## Layer Metadata:
