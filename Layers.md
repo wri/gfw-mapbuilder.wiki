@@ -176,6 +176,33 @@ Mapbuilder has an option to expose an attribute and let users filter based on th
 
 ![](https://assets.forest-atlas.org/wiki/Filter%20by%20Attribute.png)
 
+The configuration below shows an example how to add a filter to dynamic and feature layers:
+
+### Dynamic
+
+```JSON
+{
+        "order": 3,
+        "id": "EmeraldNetwork",
+        "type": "dynamic",
+        "url": "https://gis.mepa.gov.ge/server/rest/services/atlas/Biodiversity/MapServer",
+        "layerIds": [
+          2
+        ],
+        "label": {
+          "en": "Emerald Network",
+          "ka": "ზურმუხტის ქსელი"
+        },
+        "filterField": {
+          "en": "Status_EN",
+          "ka": "Status_KA"
+        },
+        "filterLabel": {
+          "en": "Filter by status",
+          "ka": "Filter by status"
+        }
+		}
+```
 
 ## Layer Metadata:
 
