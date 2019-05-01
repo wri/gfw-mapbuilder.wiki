@@ -174,9 +174,8 @@ Below we can see how the layers specified above can be merged into a single laye
 
 Mapbuilder has an option to expose an attribute and let users filter based on the unique fields in the attribute table. This option is currently only available for dynamic and feature layers. Below is a screenshot of what this might look like in a mapbuilder application. In this mapbuilder, users are able to filter the protected area layer based on the type of protected area. 
 
-![](http://d3s5u89ojh03nf.cloudfront.net/gfw-mapbuilder.org/wiki/Filter_Attribute.png)
+![](https://assets.forest-atlas.org/wiki/Filter%20by%20Attribute.png)
 
-````
 
 ## Layer Metadata:
 
