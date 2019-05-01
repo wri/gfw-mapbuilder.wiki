@@ -176,9 +176,11 @@ Mapbuilder has an option to expose an attribute and let users filter based on th
 
 ![](https://assets.forest-atlas.org/wiki/Filter%20by%20Attribute.png)
 
-The configuration below shows an example how to add a filter to dynamic and feature layers:
+The configuration below shows an example how to add a filter to dynamic and feature layers. The filterField parameter specifies the field name of the field to filter while, the filterlabel indicates the label for the filter. Both fields are a list and support multiple languages. 
 
 ### Dynamic
+
+In the example a filter is added to the emerald network layer allowing map users to filter based on status.
 
 ```JSON
 {
