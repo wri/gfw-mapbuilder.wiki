@@ -508,7 +508,7 @@ As an alternative, users can configure mapbuilder by editing a json file which w
     },
     "GROUP_LC": {
       "groupttype": "default",
-      "order": 2,
+      "order": 3,
       "label": {
         "en": "Land Cover",
         "fr": "Couverture des sols",
