@@ -8,9 +8,9 @@ Users can integrate their own data layers into the application, add tools for st
 
 By design, Map Builder integrates well with ArcGIS Online and can be used as an application template, leveraging ArcGIS Online’s powerful mapping and data hosting capabilities. However, data can also be hosted in other environments such as Map Server or GeoServer. Users who select this hosting approach can register their services with a free ArcGIS online account. Map builder also supports OGC standards such as WMS and Tile Services.
 
-Mapbuilder easily integrates with ArcGIS Online and can be configured as an application template using both Organization and free Public ArcGIS Online accounts. GFW has produced videos which provide an overview of this process. 
+Mapbuilder easily integrates with ArcGIS Online and can be configured as an application template using both Organization and free Public ArcGIS Online accounts. GFW has produced [videos](https://github.com/wri/gfw-mapbuilder/wiki/ArcGIS-Online-Deployment) which provide an overview of how to build a mapbuilder using ArcGIS Online.
 
-Map Builder can also be configured through a json. file and users with basic coding skills can customize the application by editing the value-attribute pairs in the json. For more details on how to configure your application by editing the JSON file please view the [configuration](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel) section of the wiki. Alternatively, users can also configure the application through ArcGIS Online as an application template using a form like interface. However, editing the .json file directly provides the user with additional options and greater potential for customization. Applications built using mapbuilder can be also be embedded inside your own website or published as stand alone websites. 
+Mapbuilder can also be configured by manipulating a json. file and users with basic coding skills can use this option to add additional customization.For more details on how to configure your application by editing the JSON file please view the [configuration](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel) section of the wiki. Applications built using mapbuilder can be also be embedded inside your own website or published as stand alone websites. 
 
 Click below to view a video overview of the tools available through map builder. 
 
