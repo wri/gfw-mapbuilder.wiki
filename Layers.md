@@ -46,7 +46,7 @@ For Remote data layers, users have the option to turn on layers by default and a
 -------:|------|----------|----------
 LayerIDs|List of layers from the service to include in the mapbuilder layer| List |`"layerIds": [1,2],`
 **filterField** *(optional)*|An optional list of fields used to add a filter for a specific field to the layer. Supports using different fields for different languages. [Click here](https://github.com/wri/gfw-mapbuilder/wiki/Layers#layer-filtering) for more details on adding filters.| List of filters fields |`"filterField": {"en":"Category_EN","ka":"Category_KA"}`
-**filterField** *(optional)*|An optional list of labels for the filter. Supports using different fields for different languages. [Click here](https://github.com/wri/gfw-mapbuilder/wiki/Layers#layer-filtering) for more details on adding filter| List of filters labels |"filterLabel": {"en": "Filter by Category","ka": "Filter by Category"}
+**filterField** *(optional)*|An optional list of labels for the filter. Supports using different fields for different languages. [Click here](https://github.com/wri/gfw-mapbuilder/wiki/Layers#layer-filtering) for more details on adding filter| List of filters labels |`"filterLabel": {"en": "Filter by Category","ka": "Filter by Category"}`
 
 ### Webtiled Layer Type
 
@@ -64,7 +64,7 @@ LayerIDs|List of layers from the service to include in the mapbuilder layer| Lis
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-**layerName**|The name of the layer from the WMS service to include| *string* |"layerName": "topp:states"
+**layerName**|The name of the layer from the WMS service to include| *string* |`"layerName": "topp:states"`
 
 ## Sample layer configurations:
 
