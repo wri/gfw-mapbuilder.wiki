@@ -23,6 +23,7 @@ The general settings allow users to customize items such as the application text
 **includeMyGFWLogin** |Include the My GFW login to the menu|*boolean*|`"includeMyGFWLogin": true,`
 **navLinksInNewTab** |Force links in the menu to open in a new tab|*boolean*|`"navLinksInNewTab": false,`
 **sharinghost** |Url for sharing host where webmap is hosted, this will typically be ArcGIS Online (https://www.arcgis.com), unless you are configuring the application to work with a GIS Portal |*string*| `"sharinghost": "https://www.arcgis.com",`
+**initialExtent** *(optional)* | List of deafulaut x (longitude), y (latitude), and z (zoom level) for your map. | x,y, and z objects | "initialExtent": `{"x": -91.7,"y": 16.6,"z": 9,}`
 
 ### Language Settings
 
