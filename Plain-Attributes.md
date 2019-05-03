@@ -115,5 +115,8 @@ The available languages are:
   "webmapMenuName": "French Menu title",
   "sharinghost": "https://www.arcgis.com",
   "analyticsCode": "",
+"initialExtent": {"x": -91.7,
+"y": 16.6,
+"z": 9,}
 }
 ```
