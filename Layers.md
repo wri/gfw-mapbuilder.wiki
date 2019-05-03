@@ -58,7 +58,7 @@ LayerIDs|List of layers from the service to include in the mapbuilder layer| Lis
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
-**Colormap** *(optional)*|Overwrites the rendering rule for colormap raster function of an image service |`List`|"colormap": `[[1,0,179,0]],`
+**Colormap** *(optional)*|Overwrites the rendering rule for colormap raster function of an image service |*List*|"colormap": `[[1,0,179,0]],`
 
 ### WMS
 
