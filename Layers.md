@@ -25,6 +25,22 @@ The table below outlines the value attribute pairs which can be defined for laye
 
 For some layer types the user has the option to specify additional parameters in order to further customize the application. These parameters are specified below:
 
+### RemoteDataLayer
+
+For Remote data layers, users have the option to turn on layers by default and adjust the default opacity. For example, the following configuration would turn on the loss layer by default and set the opacity to 0.7. 
+
+```JSON
+{
+"visible": true,
+"opacity":0.8,
+"id": "TREE_COVER_LOSS",
+"order": 1,
+"type": "remoteDataLayer",
+"uuid": "2aed67b3-3643-40d3-9c1e-8af9afb5d9e2"
+}
+```
+
+
 ### Dynamic Layer Type
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
