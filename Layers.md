@@ -60,6 +60,12 @@ LayerIDs|List of layers from the service to include in the mapbuilder layer| Lis
 -------:|------|----------|----------
 **Colormap** *(optional)*|Overwrites the rendering rule for colormap raster function of an image service |`List`|"colormap": `[[1,0,179,0]],`
 
+### WMS
+
+*Property* | *Explanation* | *Data type*|*Example*
+-------:|------|----------|----------
+**layerName**|The name of the layer from the WMS service to include| *string* |"layerName": "topp:states"
+
 ## Sample layer configurations:
 
 The examples below show how to configure some common layer types. The examples below do not include popups. Consult the popup section for documentation on how to add a popup to your layers. Popup can only be added to vector layers, typically hosted through feature services, dynamic services, or WMS services.
