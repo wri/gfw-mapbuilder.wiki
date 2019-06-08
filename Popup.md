@@ -1,6 +1,6 @@
 ## Introduction
 
-A popup is an element contained inside a layer. Popups are configured for layers which have additional attributes which you want your application users to be able to view. When a user clicks on a geographic feature which has a popup configured the attribute information for the selected fields will be visible in the data tab of the application.
+A popup is an element contained inside a layer. Popups are configured for layers which have additional attributes which you want your application users to be able to view. When a user clicks on a geographic feature which has a popup configured the attribute information for the selected fields will be visible in the data tab of the application. Pop-ups are currently only supported for dynamic and feature layers. 
 
 The following value-attributes pairs need to be configured for a pop-up:
 
