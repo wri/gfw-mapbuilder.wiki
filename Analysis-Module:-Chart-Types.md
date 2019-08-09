@@ -1,5 +1,3 @@
-## Chart Types
-
 ## How to use
 `chartType: 'bar'`
 
