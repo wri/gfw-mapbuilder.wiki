@@ -27,7 +27,9 @@ analysisModules = [
 
 This is an example of a module that you may configure with no UI elements or parameters.
 
-For information on the supported `chartTypes` for Vega charts , see the [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types) wiki page.
+For information on how to set up your Vega Chart GFW Widget, see [GFW Widget](http://github.com/wri/gfw-mapbuilder/wiki/GFW-Widget/)
+
+For information on the supported `chartTypes`, see [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types) wiki page.
 
 If you would like to add parameters see the [Params](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Params) wiki page.
 
