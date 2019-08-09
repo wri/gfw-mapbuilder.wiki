@@ -1,4 +1,4 @@
-## How to use
+## How to Use
 `chartType: 'bar'`
 
 ## Required Properties
