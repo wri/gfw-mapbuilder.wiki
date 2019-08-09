@@ -13,7 +13,7 @@
         * [Popup](https://github.com/wri/gfw-mapbuilder/wiki/popup)
   * [Analysis Module](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
     * [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types)
-    * [GFW Widget](http://github.com/wri/gfw-mapbuilder/wiki/Chart-Types:-Gfw-Widget/)
+    * [GFW Widget](http://github.com/wri/gfw-mapbuilder/wiki/GFW-Widget/)
     * [Params](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Params)
     * [UI Params](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-UI-Params)
       * [Datepicker](https://github.com/wri/gfw-mapbuilder/wiki/UI-Params:-Datepicker)
