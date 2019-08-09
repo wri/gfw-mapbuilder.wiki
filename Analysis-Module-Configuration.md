@@ -8,15 +8,18 @@ analysisModules = [
   ...,
   {
     analysisId: 'NEW_ANALYSIS_MODULE',
+    chartType: 'badge',
     label: {
       en: 'New Analysis Module'
     },
-    analysisUrl: 'https://production-api.globalforestwatch.org/v1/umd-loss-gain',
-    valueAttribute: 'data.attributes.loss',
-    chartType: 'badge',
-    badgeLabel: {
-      en: 'Total Loss'
+    title : {
+      en: 'New Analysis Module'
     },
+    description : {
+      en: 'Description for New Analysis Module'
+    },
+    useGfwWidget: true,
+    widgetId: '95c2c559-ca78-4b7a-b18b-7b2bca14ce83',
     uiParams: 'none'
   }
 ]
@@ -24,7 +27,7 @@ analysisModules = [
 
 This is an example of a module that you may configure with no UI elements or parameters.
 
-For information on the supported `chartTypes` and required properties for each type, see the [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types) wiki page.
+For information on the supported `chartTypes` for Vega charts , see the [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types) wiki page.
 
 If you would like to add parameters see the [Params](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Params) wiki page.
 
