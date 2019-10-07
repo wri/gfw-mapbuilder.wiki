@@ -13,7 +13,7 @@ These are the currently supported chart types with their corresponding `max-widt
 
 The chart type is needed to specify the appropriate `max-width` to apply to the chart's container in the report. 
 
-In addition, Mapbuilder adds an `autosize` property. A width signal is also added to each analysis chart, based off of Vega's documentation ([autosize](https://vega.github.io/vega/docs/specification/#autosize) & [signals](https://vega.github.io/vega/docs/signals/))
+In addition, Mapbuilder adds an `autosize` property. A width signal is also added to each analysis chart, based off of Vega's documentation ([autosize](https://vega.github.io/vega/docs/specification/#autosize) & [signals](https://vega.github.io/vega/docs/signals/)). Note that `autosize` property and width signal are only applied when the widget is rendered in the report. When a widget is rendered in the layer panel it will use the `width` and `autosize` specified in the configuration.
 
 ```config.autosize = {
           type: 'fit',
