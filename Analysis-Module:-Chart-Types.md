@@ -33,6 +33,7 @@ In addition, Mapbuilder adds an `autosize` property. A width signal is also adde
               update: "containerSize()[0]*0.95"
             }
           ]
-        };```
+        };
+```
 
 This allows for the charts to be centered aligned in the report as well as be responsive so that they display appropriately onn different screen sizes.
