@@ -42,9 +42,10 @@ WRI basemaps are not available in ARcGIS Online basemap gallery. To use these ba
 Once you have completed these steps save your map and your MapBuilder application will now use the WRI Basesemap by default.
 
 ### Using Your Own Basemap
-In addition to the Esri and WRI basemaps, you can also use your own custom basemap.
+In addition to the Esri and WRI basemaps, you can also use your own custom basemap. Please note that Vector Tile Basemaps are currently not supported.
 
-Workflow
-1. Create an ArcGIS Online Web Map that uses your desired basemap.
-2. In the GFW MapBuilder resources file, update the property `useWebmapBasemap: true`
+**Workflow**
+
+1. Create an ArcGIS Online Web Map that uses your desired basemap. Custom basemap may contain multiple layers.
+2. In the GFW MapBuilder resources file, update the property `"useWebmapBasemap": "true"`
 3. The name of your basemap in MapBuilder will match the name of the basemap in ArcGIS Online
