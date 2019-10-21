@@ -28,7 +28,7 @@ WRI Contextual | Contextual backdrop | wri.b71b0f45
 
 ![2019-10-16_18-22-32](https://user-images.githubusercontent.com/13664037/66963596-0ee66a00-f042-11e9-9e9c-b5e345cc3d47.png)
 
-WRI basemaps are not available in ARcGIS Online. To use these maps, follow the steps below:
+WRI basemaps are not available in ARcGIS Online basemap gallery. To use these basemaps, follow the steps below:
 
 1. In your ArcGIS Online webmap, click on Add and select add Layer from web
 2. Select add a tile layer and copy one of the following urls, depending on the layer you would like to use:
