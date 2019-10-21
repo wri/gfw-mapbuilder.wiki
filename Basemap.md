@@ -31,7 +31,7 @@ WRI Contextual | Contextual backdrop | wri.b71b0f45
 WRI basemaps are not available in ARcGIS Online basemap gallery. To use these basemaps, follow the steps below:
 
 1. In your ArcGIS Online webmap, click on Add and select add Layer from web
-2. Select add a tile layer and copy one of the following urls, depending on the layer you would like to use:
+2. Select add a tile layer and the url for the basemap you would like to use by default
 * WRI Mono Basemap: https://api.tiles.mapbox.com/v4/wri.c974eefc/${level}/${col}/${row}.png?access_token=pk.eyJ1Ijoid3JpIiwiYSI6IjU3NWNiNGI4Njc4ODk4MmIyODFkYmJmM2NhNDgxMWJjIn0.v1tciCeBElMdpnrikGDrPg
 * WRI Contextual: https://api.tiles.mapbox.com/v4/wri.b71b0f45/${level}/${col}/${row}.png?access_token=pk.eyJ1Ijoid3JpIiwiYSI6IjU3NWNiNGI4Njc4ODk4MmIyODFkYmJmM2NhNDgxMWJjIn0.v1tciCeBElMdpnrikGDrPg
 3. Check the box which says use as basemap
