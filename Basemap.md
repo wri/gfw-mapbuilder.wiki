@@ -1,3 +1,5 @@
+The Basemap used in your application is based on the Basemap you include in your ArcGIS Online webmap. To use an ESRI or WRI Basemap, please make sure the name of the Basemap in your webmap matches the standard name shown below. 
+
 ### Esri Basemaps
 GFW MapBuilder supports a variety of Esri Basemap choices. Esri Vector Basemaps are not supported. Currently supported basemaps include: 
 
@@ -26,6 +28,18 @@ WRI Contextual | Contextual backdrop | wri.b71b0f45
 
 ![2019-10-16_18-22-32](https://user-images.githubusercontent.com/13664037/66963596-0ee66a00-f042-11e9-9e9c-b5e345cc3d47.png)
 
+WRI basemaps are not available in ARcGIS Online. To use these maps, follow the steps below:
+
+1. In your ArcGIS Online webmap, click on Add and select add Layer from web
+2. Select add a tile layer and copy one of the following urls, depending on the layer you would like to use:
+* WRI Mono Basemap: https://api.tiles.mapbox.com/v4/wri.c974eefc/${level}/${col}/${row}.png?access_token=pk.eyJ1Ijoid3JpIiwiYSI6IjU3NWNiNGI4Njc4ODk4MmIyODFkYmJmM2NhNDgxMWJjIn0.v1tciCeBElMdpnrikGDrPg
+* WRI Contextual: https://api.tiles.mapbox.com/v4/wri.b71b0f45/${level}/${col}/${row}.png?access_token=pk.eyJ1Ijoid3JpIiwiYSI6IjU3NWNiNGI4Njc4ODk4MmIyODFkYmJmM2NhNDgxMWJjIn0.v1tciCeBElMdpnrikGDrPg
+3. Check the box which says use as basemap
+4. For the title, specify the name of your basemap (WRI Contextual or WRI Mono). For credits, specify Mapbox/OpenStreetMaps.
+
+![](https://user-images.githubusercontent.com/40440743/67237475-53df1780-f419-11e9-8f4d-e9fa12cb16a2.png)
+
+Once you have completed these steps save your map and your MapBuilder application will now use the WRI Basesemap by default.
 
 ### Using Your Own Basemap
 In addition to the Esri and WRI basemaps, you can also use your own custom basemap.
@@ -33,3 +47,4 @@ In addition to the Esri and WRI basemaps, you can also use your own custom basem
 Workflow
 1. Create an ArcGIS Online Web Map that uses your desired basemap.
 2. In the GFW MapBuilder resources file, update the property `useWebmapBasemap: true`
+3. The name of your basemap in MapBuilder will match the name of the basemap in ArcGIS Online
