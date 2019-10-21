@@ -7,6 +7,7 @@
 [Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Configuration)
   * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
   * [Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
+    * [Basemap]((https://github.com/wri/gfw-mapbuilder/wiki/Basemap)
     * [Layer Groups](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Groups)
       * [Label Object](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)
       * [Layer](https://github.com/wri/gfw-mapbuilder/wiki/Layers)
