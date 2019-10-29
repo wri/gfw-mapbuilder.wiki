@@ -1,4 +1,4 @@
-The print layout template specifies the ArcGIS Geo-processing print service which is used to print your map as a PDF. The steps below outline how to customize your printlayout template, customize it, and publish your own version to your own ArcGIS Server.
+The print layout template specifies the ArcGIS Geo-processing print service which is used to print your map as a PDF. The steps below outline how to download the default MapBuilder printlayout template, customize it, and publish your own version to your own ArcGIS Server.
 
 1. Download the [Layout Template MXD](http://wri-sites.s3.amazonaws.com/forest-atlas.org/assets.forest-atlas.org/shared/help/GFW_Mapbuilder_Landscape.mxd), modify as needed and save it in an empty folder on your ArcGIS server.
 
@@ -14,6 +14,6 @@ The print layout template specifies the ArcGIS Geo-processing print service whic
 
 ![Export webmap results](http://wri-sites.s3.amazonaws.com/forest-atlas.org/assets.forest-atlas.org/shared/help/export_webmap_results.png)
 
-5. Make sure your service executes asynchronous
+5. Make sure your service executes Synchronous
 
 ![Export webmap service](http://wri-sites.s3.amazonaws.com/forest-atlas.org/assets.forest-atlas.org/shared/help/export_webmap_service.png)
