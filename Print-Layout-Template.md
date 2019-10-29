@@ -1,4 +1,6 @@
-1. Download the [Layout Template MXD](http://wri-sites.s3.amazonaws.com/forest-atlas.org/assets.forest-atlas.org/shared/help/GFW_Mapbuilder_Landscape.mxd), modify as needed and save it in an empty folder on your server.
+The print layout template specifies the ArcGIS Geo-processing print service which is used to print your map as a PDF. The steps below outline how to customize your printlayout template, customize it, and publish your own version to your own ArcGIS Server.
+
+1. Download the [Layout Template MXD](http://wri-sites.s3.amazonaws.com/forest-atlas.org/assets.forest-atlas.org/shared/help/GFW_Mapbuilder_Landscape.mxd), modify as needed and save it in an empty folder on your ArcGIS server.
 
 2. Run the Export Web Map tool from the Server ToolBox
 
