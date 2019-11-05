@@ -233,7 +233,7 @@ In the example below a filter is added to the Protected Area layer and the user 
 
 ## Nested Layers:
 
-The section below highlights how to configure nested layers, when you Layer group type is set to `"groupType": "nested"`. The screenshot below shows an example of what a nested layer group will look it. 
+The section below highlights how to configure nested layers, when you Layer group type is set to `"groupType": "nested"`. The screenshot below shows an example of what a nested layer group will look like. 
 
 ![](https://assets.forest-atlas.org/wiki/Nested_Layers.png)
 
