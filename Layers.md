@@ -231,6 +231,15 @@ In the example below a filter is added to the Protected Area layer and the user 
 		}
 ```
 
+## Layers Versions:
+
+MapBuilder also supports adding a layer toggle which let's the user switch between different versions of a layer. Currently, this feature is only supported for layers with `"type":"feature"` or `"type":"dynamic"`. An example of this is shown in the screenshot below: 
+
+![](https://assets.forest-atlas.org/wiki/priortized_alerts.png)
+
+In this example, the user can toggle between the two different feature layers. The first shows all alerts while the second shows the prioritized alerts. 
+
+
 ## Nested Layers:
 
 The section below highlights how to configure nested layers, when you Layer group type is set to `"groupType": "nested"`. The screenshot below shows an example of what a nested layer group will look like. 
