@@ -17,6 +17,8 @@ There are currently three types of layers to choose from. If you do not specify 
 
 * **nested** - This group allows for layers to be grouped further within a layer panel within an existing layer group as shown in the screenshoot below. [Click here](https://github.com/wri/gfw-mapbuilder/wiki/Layers) for more information on how to create nested layers.
 
+![](https://assets.forest-atlas.org/wiki/Nested_Layers.png)
+
 ### Sample .json  
 
 The .json snytax below provides an example of a layer group, with "GROUP_PA" as the unique layer object key. In this case, Group_PA is a unique layer object key to refer to a group which contains layers about protected areas. This layer group will appear third in the layer panel, and the type is radio. Label names are included in French, English, and Spanish.
