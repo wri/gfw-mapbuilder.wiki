@@ -237,8 +237,34 @@ MapBuilder also supports adding a layer toggle which let's the user switch betwe
 
 ![](https://assets.forest-atlas.org/wiki/priortized_alerts.png)
 
-In this example, the user can toggle between the two different feature layers. The first shows all alerts while the second shows the prioritized alerts. 
+In this example, the user can toggle between the two different feature layers, named recent alerts and All Alerts. This is done by specifying an array of layer versions for your layer. An example configuration is shown below:
 
+```JSON
+{
+	"order": 2,
+	"id": "PRIORITYALERTS",
+	"type": "feature",
+	"visible": true,
+	"label": {
+		"en": "Priortized Alert"
+	},
+	"versionHeaderText": {
+		"en": "All Alerts/Recent Alerts"
+	},
+	"versions": [{
+		"label": {
+			"en": "Recent Alerts"
+		},
+		"url": "https://services2.arcgis.com/g8WusZB13b9OegfU/ArcGIS/rest/services/IDN_Siak_alerts_latest/FeatureServer/0"
+	},
+	{
+		"label": {
+			"en": "All Alerts"
+		},
+		"url": "https://services2.arcgis.com/g8WusZB13b9OegfU/ArcGIS/rest/services/IDN_Siak_alerts/FeatureServer/0"
+	}]
+}
+```
 
 ## Nested Layers:
 
