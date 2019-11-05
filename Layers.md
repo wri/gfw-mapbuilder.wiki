@@ -237,15 +237,16 @@ The section below highlights how to configure nested layers, when you Layer grou
 
 ![](https://assets.forest-atlas.org/wiki/Nested_Layers.png)
 
-From the screenshot, we see that five layers are nested under the orthophotos group, while two layers are nested under Topopgrahic group. Each layer contains an array of nested layers. When using nested layers, all layers included in the layer group must include nested layers and it is currently not possible to mix nested and non-nested layers in the same group.
-
+From the screenshot, we see that five layers are nested under the orthophotos group, while two layers are nested under Topopgrahic group. Each layer contains an array of nested layers. All layers included in the layer group must include nested layers. It is currently not possible to mix nested and non-nested layers in the same group.
 
 For the layer, you must specify:
+
 * `id`
 * `order`. Specifies the order of layer within the layer group
 * Object of `label` listing labels in different languages
 
-Each layer should contain an array of nested layers. For each layer, specify a minimum of:
+Each Layer should contain an array of nestedLayers. For each nestedLayer, specify a minimum of:
+
 * `id`
 * Object of `label` listing labels in different languages
 * `order` Specifies the order of layer within the nested layer group
