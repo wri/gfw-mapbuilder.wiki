@@ -231,6 +231,12 @@ In the example below a filter is added to the Protected Area layer and the user 
 		}
 ```
 
+## Nested Layers:
+
+The section below highlights how to configure nested layers, when you Layer group type is set to `"groupType": "nested"`. When using nested layers, all layers included in the layer group must include nested layers and it is currently not possible to mix nested and non-nested layers. The screenshot below shows an example of what a nested layer group will look it.
+
+![](https:/assets.forest-atlas.org/wiki/Nested_Layers.png)
+
 ## Layer Metadata:
 
 * If the Technical name for a layer is specified then the metadata for the layer will be pulled from the GFW Metdata API
