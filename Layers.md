@@ -237,7 +237,21 @@ MapBuilder also supports adding a layer toggle which let's the user switch betwe
 
 ![](https://assets.forest-atlas.org/wiki/priortized_alerts.png)
 
-In this example, the user can toggle between the two different feature layers, named recent alerts and All Alerts. This is done by specifying an array of layer versions for your layer. An example configuration is shown below:
+In this example, the user can toggle between the two different feature layers, named recent alerts and All Alerts. This is done by specifying an array of layer versions for your layer. For a layer which user layer versioning, the user must specify:
+
+* `id` for the layer
+* `type`
+* `id`
+* Object of `label` listing labels in different languages
+* Object of `versionHeaderText` which lists the label for the layer version toggle in different languages
+* Array of layer `versions`
+
+The Array for each layer `versions` specify:
+* Object of `label` listing labels for layer in different languages
+* `url`
+* `LayerID` for versioned layers where the type is `dynamic`
+
+An example configuration is shown below. 
 
 ```JSON
 {
