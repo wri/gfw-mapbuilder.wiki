@@ -21,7 +21,7 @@ The general settings allow users to customize items such as the application text
 **hideHeader** |Hide the application header (including logo, title and menu)|*boolean*| `"hideHeader": false,`
 **hideHeader** |Hide the application header (including logo, title and menu)|*boolean*| `"hideHeader": false,`
 **useWebmapBasemap** |Use a customweb basemap from your ArcGIS Online webmap. For more information on how to configure custom basemaps please consult the [basemap](https://github.com/wri/gfw-mapbuilder/wiki/Basemap) section of the wiki. |*boolean*| "useWebmapBasemap": false,
-"customColorTheme" | Select a custom Color theme for your application. If not custom color theme is selected the application will revert back to use default color (#F0AB00)  |*text*| `"customColorTheme": "#fcba03"`,
+**customColorTheme** | Select a custom color theme for your application. If not custom color theme is selected the application will revert back to use default color (#F0AB00)  |*text*| `"customColorTheme": "#fcba03"`,
 **includeMyGFWLogin** |Include the My GFW login to the menu|*boolean*|`"includeMyGFWLogin": true,`
 **navLinksInNewTab** |Force links in the menu to open in a new tab|*boolean*|`"navLinksInNewTab": false,`
 **sharinghost** |Url for sharing host where webmap is hosted, this will typically be ArcGIS Online (https://www.arcgis.com), unless you are configuring the application to work with a GIS Portal |*string*| `"sharinghost": "https://www.arcgis.com",`
