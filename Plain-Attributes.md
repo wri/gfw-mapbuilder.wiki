@@ -59,7 +59,6 @@ The available languages are:
 *Property* | *Explanation* | *Data type*|*example*
 --- | --- | ---| ---
 **includeDocumentsTab** |Include documents tab in application|*boolean*|`"includeDocumentsTab":true,`
-**includeMeasurementTab** |Include the measurement tab in application|*boolean*|`"includeMeasurementTab":true,`
 
 ### Layer / Analysis Settings
 
