@@ -12,7 +12,7 @@ This UI Element allows the user to select between a range of values.
 ## Required Properties
 
 | Syntax      | Type        |Description| Example|
-| ----------- | ----------- |
+| ----------- | ----------- |----------- |----------- |
 | bounds    |[Array(2)]   |The slider bounds, should be an array of numbers representing the year bounds for the slider | `"bounds":[2001, 2016]`|
 
 ### `bounds` [Array(2)]
