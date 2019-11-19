@@ -16,7 +16,9 @@ Clicking on the yellow button opens the modal:
 ## Required Properties
 
 ### `name` [String]
-This is the TCD parameter name. The parameter which is passed to the VEGA API call will have this name. Typically, the name should be set to `tresh` since this is the name of the tcd parameter which the GFW API expects to receive. Below is an example analysis UI param analysis module configuration which uses the slider. 
+This is the TCD parameter name. The parameter which is passed to the VEGA API call will have this name. Typically, the name should be set to `tresh` since this is the name of the tcd parameter which the GFW API expects to receive. 
+
+Below is an example analysis UI param analysis module configuration which uses the tree cover density selector. 
 
 ```JSON
 			{
