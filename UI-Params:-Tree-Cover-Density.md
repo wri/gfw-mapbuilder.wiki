@@ -7,6 +7,7 @@ This UI Element allows the user to select the TCD value. Use this if your analys
 ![tcd](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/tcd_modal.png)
 
 Clicking on the yellow button opens the modal:
+
 ![tcd-modal](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/tcd_modal_open.png)
 
 ## How to use this UI Element
