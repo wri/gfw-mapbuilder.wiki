@@ -8,8 +8,14 @@ Every analysis included in the analysis module should include the following info
 | Fiele     | Description |
 | ----------- | ----------- |
 | analysisId   | Unqiue ID for the analysis|
-| chartType   | The type of VEGA chart, available options are `"pie"`, `"badge"`, `"bar"`, and `"line"`. For more information on available chart types please consult the [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types) section of the wiki.        |
-
+| chartType   | The type of VEGA chart, available options are `"pie"`, `"badge"`, `"bar"`, and `"line"`. For more information on available chart types please consult the [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types) section of the wiki.|
+| Label   | Object containing a label for the analysis. You may configure the analysis to support multiple languages by listing multiple label key-attribute pairs. The label will be visible in the drop-down of your analysis.
+| Title   | Object containing a title for the analysis. You may configure the analysis to support multiple languages by listing multiple title key-attribute pairs. The title will be once you select an analysis from the drop down.
+| Description   | Object containing a description for the analysis. You may configure the analysis to support multiple languages by listing multiple title key-attribute pairs. The Description will be once you select an analysis from the drop down.
+| useGfwWidget   |Set to `"true"` to use a widget hosted in the GFW API. Since Vega is now the default for MapBuilder, all widgets should be stored in the GFW API|
+|widgetId|The ID for your widget in the GFW API |
+|params||
+|uiParams||
 ```js
 analysisModules = [
   ...,
