@@ -26,3 +26,31 @@ The date picker allow the user to specify a date which is passed to the call the
 |*maxDate** _(optional)_|String|The maximum selectable date for the calendar. This property only applies to the 'end' calendar if [`multi`](#multi-bool) is set to `true`. _**Note:** This must be in the format `YYYY-MM-DD`_ |`"maxDate": "2015-01-01"`|
 |*defaultStartDate** _(optional)_|String|The default selected start date for the start cealendar. If a `"minDate"` is set, this date must be after the `"minDate"`. This property only applies to the start calendar if [`multi`](#multi-bool) is set to `true`. _**Note:** This must be in the format `YYYY-MM-DD`_ |`"defaultStartDate": "2018-01-01"`|
 |*defaultEndDate** _(optional)_|String|The default selected 'end' date. If a `maxDate` is set, this date must be before the `maxDate`. This property applies to the end calendar. Thus, it can be only included if `"multi":true`. Note: This must be in the format `YYYY-MM-DD`.|`"defaultEndDate": "2018-01-01"`|
+
+## Example
+
+The example below shows a date picker used for GLAD alert analysis in MapBuilder. In this example:
+
+* The application will include two date pickers (start and end) since `multi:true`
+* The two dates will be combined into one parameter called `period` since the startParamName is set to `period` and `"combineParams"` is set to `true`. The two dates will be separated by a comma since `"valueSeparator": ","`.
+* The minDate which the user can select from the start date selector is 2015-01-01 because `"minDate": "2015-01-01"`
+* The `defaultStartDate` when the user opens the date picker will be "`2018-01-01`" because the user has selected 2018-01-01 as the defaultStartDate 
+
+			"uiParams": [{
+				"inputType": "datepicker",
+				"startParamName": "period",
+				"combineParams": true,
+				"valueSeparator": ",",
+				"multi": true,
+				"defaultStartDate": "2018-01-01",
+				"minDate": "2015-01-01",
+				"label": {
+					"en": "Select range for analysis",
+					"fr": "Sélectionner une plage pour l’analyse",
+					"es": "Seleccione un rango para el análisis",
+					"pt": "Selecione o período para análise",
+					"id": "Pilih rentang untuk analisis",
+					"zh": "选择分析范围",
+					"ka": "საზღვრების შერჩევა ანალიზისთვის"
+				}
+			}]
