@@ -3,24 +3,31 @@ Welcome to the analysis module config page. Here you can learn how to add custom
 
 ## Module example
 
+Every analysis included in the analysis module should include the following information:
+
+| Fiele     | Description |
+| ----------- | ----------- |
+| analysisId   | Unqiue ID for the analysis|
+| chartType   | The type of VEGA chart, available options are `"pie"`, `"badge"`, `"bar"`, and `"line"`. For more information on available chart types please consult the [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types) section of the wiki.        |
+
 ```js
 analysisModules = [
   ...,
   {
-    analysisId: 'NEW_ANALYSIS_MODULE',
-    chartType: 'badge',
-    label: {
-      en: 'New Analysis Module'
+    "analysisId": "NEW_ANALYSIS_MODULE",
+    "chartType": "badge",
+    "label": {
+      "en": "New Analysis Module"
     },
-    title : {
-      en: 'New Analysis Module'
+    "title" : {
+      "en": "New Analysis Module"
     },
-    description : {
-      en: 'Description for New Analysis Module'
+    "description" : {
+      "en": "Description for New Analysis Module"
     },
-    useGfwWidget: true,
-    widgetId: '95c2c559-ca78-4b7a-b18b-7b2bca14ce83',
-    uiParams: 'none'
+    "useGfwWidget": true,
+    "widgetId": "95c2c559-ca78-4b7a-b18b-7b2bca14ce83",
+    "uiParams": "none"
   }
 ]
 ```
