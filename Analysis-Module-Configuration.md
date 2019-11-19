@@ -21,8 +21,8 @@ Every analysis included in the analysis module should include the following info
 | Description   | Object containing a description for the analysis. You may configure the analysis to support multiple languages by listing multiple title key-attribute pairs. The Description will be once you select an analysis from the drop down.
 | useGfwWidget   |Set to `"true"` to use a widget hosted in the GFW API. Since Vega is now the default for MapBuilder, all widgets should be stored in the GFW API. Thus, this property should always be set to true.|
 |widgetId|The ID for your widget in the GFW API. |
-|params||
-|uiParams||
+|params|The params property is used to specify any static query params you want to pass along with the request to the VEGA widget. This property should be an array of objects. The objects should have two properties `name` and `value`.|
+|uiParams|The uiParms property is used to specify and query params which you want to let your users control. Currently, three types of uiParams are supported `Range Slider`, `Datepicker`, and `Tree Cover Density`. |
 ```js
 analysisModules = [
   ...,
