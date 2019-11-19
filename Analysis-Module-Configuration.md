@@ -24,6 +24,7 @@ Every analysis included in the analysis module should include the following info
 
 ### Sample Analysis Module
 
+This is an example of a module that you may configure with no UI elements or parameters. 
 ```js
 analysisModules = [
   ...,
@@ -46,7 +47,7 @@ analysisModules = [
 ]
 ```
 
-This is an example of a module that you may configure with no UI elements or parameters. 
+This is an example of the analysis Module used for the GFW Tree Cover Loss Analysis. The analysis includes two UI Params. One is a `"rangeSlider"` and lets the user select the time period for analysis. The other is type `"tcd"`and lets the user select a tree cover density threshold for the analysis.
 
 The screenshot below shows an example of what the Analysis Module will look like to you users.
 
