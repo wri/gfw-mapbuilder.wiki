@@ -25,7 +25,7 @@ The date picker allow the user to specify a date which is passed to the call the
 |*minDate** _(optional)_|String|The minimum selectable date for the calendar. This property only applies to the 'start' calendar if "`multi`" is set to `true`._**Note:** This must be in the format `"YYYY-MM-DD"`_. |`"minDate": "2015-01-01"`|
 |*maxDate** _(optional)_|String|The maximum selectable date for the calendar. This property only applies to the 'end' calendar if [`multi`](#multi-bool) is set to `true`. _**Note:** This must be in the format `YYYY-MM-DD`_ |`"maxDate": "2015-01-01"`|
 |*defaultStartDate** _(optional)_|String|The default selected start date for the start cealendar. If a `"minDate"` is set, this date must be after the `"minDate"`. This property only applies to the start calendar if [`multi`](#multi-bool) is set to `true`. _**Note:** This must be in the format `YYYY-MM-DD`_ |`"defaultStartDate": "2018-01-01"`|
-|*defaultEndDate** _(optional)_|String|The default selected 'end' date. If a `maxDate` is set, this date must be before the `maxDate`. This property applies to the end calendar. Thus, it can be only included if `"multi":true`|`"defaultEndDate": "2018-01-01"`|
+|*defaultEndDate** _(optional)_|String|The default selected 'end' date. If a `maxDate` is set, this date must be before the `maxDate`. This property applies to the end calendar. Thus, it can be only included if `"multi":true`. Note: This must be in the format `YYYY-MM-DD`.|`"defaultEndDate": "2018-01-01"`|
 
 ## Optional Properties
 
@@ -47,6 +47,6 @@ _**Note:** This must be in the format `YYYY-MM-DD`_
 ### `defaultEndDate` [String]
 _(Do not include this property if [`multi`](#multi-bool) is set to `false`)_
 
-The default selected 'end' date. If a `maxDate` is set, this date must be before the `maxDate`. This property applies to the end calendar.
+The default selected 'end' date. If a `maxDate` is set, this date must be before the `maxDate`. This property applies to the end calendar. Note: This must be in the format YYYY-MM-DD
 
 _**Note:** This must be in the format `YYYY-MM-DD`_
