@@ -48,7 +48,7 @@ analysisModules = [
 
 This is an example of a module that you may configure with no UI elements or parameters. The screenshot below shows an example of what the Analysis Module will look like to you users.
 
-![Analysis Module]https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/Analysis_Module.png
+![Analysis Module](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/Analysis_Module.png)
 
 For information on how to set up your Vega Chart GFW Widget, see [GFW Widget](http://github.com/wri/gfw-mapbuilder/wiki/GFW-Widget/)
 
