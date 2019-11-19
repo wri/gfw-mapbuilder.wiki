@@ -15,6 +15,7 @@ This UI Element allows the user to select between a range of values.
 | ----------- | ----------- |----------- |----------- |
 | **bounds**    |[Array(2)]   |The slider bounds, should be an array of numbers representing the year bounds for the slider | `"bounds":[2001, 2016]`|
 | **startParamName**    |string |This is the parameter name for the 'start' slider value. MapBuilder will pass a parameter to the Vega widget with this name and the value the user selects for the startParam from the UI Param selector. |`"startParamName": "period"`|
+| **combineParams**    |Set this to true if both slider bounds should be included in one param name. For most calls to the GFW API, both the slider bounds are included in one call to the API|`"combineParams":true`|
 | **endParamName** _(optional)_  |string |This is the parameter name for the 'end' slider value. MapBuilder will pass a parameter to the Vega widget with this name and the value the user selects for the endParam from the UI Param selector. _(not required if `"combineParams"` is set to `true`)_|`"endParamName": "period"`|
 
 
