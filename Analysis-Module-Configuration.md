@@ -23,6 +23,9 @@ Every analysis included in the analysis module should include the following info
 |widgetId|The ID for your widget in the GFW API. |
 |params|The params property is used to specify any static query params you want to pass along with the request to the VEGA widget. This property should be an array of objects. The objects should have two properties `name` and `value`.|
 |uiParams|The uiParms property is used to specify and query params which you want to let your users control. Currently, three types of uiParams are supported `Range Slider`, `Datepicker`, and `Tree Cover Density`. You may optionally choose to allow a user to select param values before running the analysis. Note: This is not required. If you don't need/want to use this you uiParams you will need to add `"uiParams": "none"` to your configuration.|
+
+### Sample Analysis Module
+
 ```js
 analysisModules = [
   ...,
