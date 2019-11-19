@@ -4,7 +4,7 @@ You may optionally choose to allow a user to select param values before running 
 
 Note: This is not required. If you don't need/want to use this you will need to add
 ```
-uiParams: 'none'
+"uiParams": "none"
 ```
 to your analysis module config. If you do use this, see the following:
 
@@ -14,8 +14,8 @@ to your analysis module config. If you do use this, see the following:
 The label object here has the same format as all of the other label properties in the app configuration.
 
 ```js
-  label: {
-    en: 'Select a range for analysis'
+  "label": {
+    "en": "Select a range for analysis"
     ...
   }
 ```
