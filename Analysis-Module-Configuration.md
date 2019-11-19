@@ -1,7 +1,13 @@
 ## Intro
 Welcome to the analysis module config page. Here you can learn how to add custom analysis modules. The property in [`resources.js`](https://github.com/wri/gfw-mapbuilder/blob/develop/src/resources.js) that you will need to edit is `analysisModules`. It is an array of analysis module objects that describe the analysis and any UI elements that may need to accompany it.
 
+MapBuilder analysis leverage endpoints in the GFW API for running analysis and also uses VEGA widgets stored in the API to render the analysis results. To do this, MapBuilder passes params to a VEGA widget which are then appended to the analysis url contained in the VEGA specification. 
+
+For more information on how to configure VEGA widgets in MapBuilder please consult the [MapBuilder Vega](https://github.com/wri/mapbuilder-vega) wiki.
+For more information on how to post VEGA widgets for MapBuilder to the API consult the [Resource Watch API](https://resource-watch.github.io/doc-api/index-rw.html#what-is-a-widget) documentation.  
+
 ## Module example
+ 
 
 Every analysis included in the analysis module should include the following information:
 
