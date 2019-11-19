@@ -19,27 +19,7 @@ Open:
 | **combineParams**    |boolean|Set this to true if both date values should be included in one param name. For most calls to the GFW API, both the dates are included in one call to the API which is named `"period"`|`"combineParams":true`|
 | **endParamName** _(optional)_  |string |This is the parameter name for the 'end' date. MapBuilder will pass a parameter to the Vega widget with this name and the value the user selects for the endParam from the UI Param selector. _(not required if `"combineParams"` is set to `true`)_|`"endParamName": "period"`|
 | **valueSeparator** _(optional)_  |string |The character that should separate the slider bounds if using `"combineParams"`. Ex: `"valueSeparator": ","` would create a query param that looks like `period=2001-01-01,2008-01-01`. In this example, the startParnamName is called `"period"` and the user has selected 2001/01/01 as the start bound and 2008/12/31 as the end bound. This is not required if combineParams is set to false. |`"valueSeparator": ","`|
-
-### `startParamName` [String]
-This is the parameter name for the 'start' date.
-
-### `endParamName` [String]
-_(not required if [`combineParams`](#combineparams-bool) is set to `true`)_
-
-This is the parameter name for the 'end' date.
-
-### `combineParams` [Bool]
-Set this to true if both date values should be included in one param name.
-
-### `valueSeparator` [String]
-_(not required if [`combineParams`](#combineparams-bool) is set to `false`)_
-
-The character that should separate the dates if using `combineParams`.
-Ex:
-`valueSeparator: ','` would create a query param that looks like `dateRange=2015-01-01,2018-02-12`
-
-### `multi` [Bool]
-Set this option to `true` if you would like to include a second datepicker
+|**multi**|Boolean|Set this option to `true` if you would like to include a second datepicker|`"multi": true`|
 
 ## Optional Properties
 
