@@ -16,7 +16,7 @@ Clicking on the yellow button opens the modal:
 ## Required Properties
 
 ### `name` [String]
-This is the TCD parameter name. The parameter which is passed to the VEGA API call will have this name. Typically, the name should be set to `tresh` since this is the name of the tcd parameter which the GFW API expects to receive. 
+This is the TCD parameter name. The parameter which is passed to the VEGA API call will have this name. Typically, the name should be set to `tresh` since this is the name of the tcd parameter which the GFW API expects to receive. Thus, the parameter passed to the API would be set to tresh=30 if the user selected 30 as the tree cover threshold.
 
 Below is an example analysis UI param analysis module configuration which uses the tree cover density selector. 
 
