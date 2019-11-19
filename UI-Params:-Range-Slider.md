@@ -25,9 +25,9 @@ This UI Element allows the user to select between a range of values.
 
 The example below shows a sample uiParams rangeSlider configuration for GFW Tree Cover Loss Analysis. In this example:
  
-* The API will pass a parameter called `period` to the vega used in MapBuilder subce the `"startParamName"`: is set to `"period"`,
+* The API will pass a parameter called `period` to the vega used in MapBuilder since the `"startParamName"`: is set to `"period"`,
 * The user will be able select a date range for the parameter which ranges from 2001 to 2018 since bounds are set to `"bounds": [2001,2018] `
-* The date ranges are combined into one parameter separated by a comma (i.e:`_ period=2001-01-01,2018-12-31_`) since `"valueSeparator":` is set to `","`. The year values are also converted to dates since `"valueType":` is set to `"date"`.
+* The date ranges are combined into one parameter separated by a comma (i.e:`_ period=2001-01-01,2018-12-31_`) since `"valueSeparator":` is set to `","`. The year values are also converted to dates (2001-01-01) since `"valueType":` is set to `"date"`.
 
 ```JSON
 {
