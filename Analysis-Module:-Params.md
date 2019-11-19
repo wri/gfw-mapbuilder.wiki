@@ -5,10 +5,10 @@ The `params` property is used to specify any static query params you want to pas
 #### Example
 
 ```
-params: [
+"params": [
   {
-    name: 'aggregate_values',
-    value: 'true'
+    "name": "aggregate_values",
+    "value": "true"
   }
 ]
 ```
