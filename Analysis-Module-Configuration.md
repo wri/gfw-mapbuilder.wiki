@@ -49,7 +49,7 @@ analysisModules = [
 
 This is an example of the analysis Module used for the GFW Tree Cover Loss Analysis. The analysis includes two UI Params. One is a `"rangeSlider"` and lets the user select the time period for analysis. The other is type `"tcd"`and lets the user select a tree cover density threshold for the analysis.
 
-The screenshot below shows an example of what the Analysis Module will look like to you users.
+The screenshot below shows an example of what the Analysis Module will look like to your users.
 
 ![Analysis Module](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/Analysis_Module.png)
 
