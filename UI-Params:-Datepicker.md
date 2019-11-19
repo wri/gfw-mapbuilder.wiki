@@ -2,7 +2,7 @@ This UI Element allows the user to select dates.
 
 ## What it looks like
 
-The date picker allow the user to specify a date which is passed to the call the API Analysis. The configuration options allow the user to either include just one date picker representing a start date or two date pickers, one which indicates a start date and another representing an end date.
+The date picker allow the user to specify a date which is passed to the call the API Analysis. The configuration options allow the user to either include just one date picker representing a start date or two date pickers, one allowing the user to select a start date and another allowing the user to select an end date.
 
 ![datepicker](https://github.com/wri/gfw-mapbuilder/blob/custom_analysis/wiki-images/datepicker.png)
 
