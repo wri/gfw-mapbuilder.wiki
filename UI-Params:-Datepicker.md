@@ -31,10 +31,10 @@ The date picker allow the user to specify a date which is passed to the call the
 
 The example below shows a date picker used for GLAD alert analysis in MapBuilder. In this example:
 
-* The application will include two date pickers (start and end) since `multi:true`
+* The application will include two date pickers (start and end) since `"multi":true`
 * The two dates will be combined into one parameter called `period` since the startParamName is set to `period` and `"combineParams"` is set to `true`. The two dates will be separated by a comma since `"valueSeparator": ","`.
-* The minDate which the user can select from the start date selector is "`2015-01-01`" because `"minDate": "2015-01-01"`
-* The `defaultStartDate` when the user opens the start date picker will be "`2018-01-01`" because the user has selected 2018-01-01 as the defaultStartDate 
+* The minDate which the user can select from the start date selector is `"2015-01-01"` because `"minDate": "2015-01-01"`
+* The `defaultStartDate` when the user opens the start date picker will be `"2018-01-01"` because the user has selected 2018-01-01 as the defaultStartDate.
 
 			"uiParams": [{
 				"inputType": "datepicker",
