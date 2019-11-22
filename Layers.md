@@ -241,7 +241,6 @@ In this example, the user can toggle between the two different feature layers, n
 
 * `id` for the layer
 * `type`
-* `id`
 * Object of `label` listing labels in different languages
 * Object of `versionHeaderText` which lists the label for the layer version toggle in different languages
 * Array of layer `versions`.
