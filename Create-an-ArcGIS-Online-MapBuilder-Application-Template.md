@@ -20,9 +20,7 @@ To create your MapBuilder application template:
 
 ![](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/mapbuilder_apptemplate.png)
 
-4) To make the application configurable, go to the settings tab of your item in ArcGIS Online and update the configuration parameters. The default configuration panel can be copied from the WRI githhub repository and is located here: https://github.com/wri/gfw-mapbuilder/blob/master/config-panels/standardConfigurationPanel.json
-
-5) You may wish to modify the configuration settings to only make certain customization settings configurable. By default, the configuration panel includes options for customizing most of the settings in the [plain attribute settings](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes).
+4) To make the application configurable, go to the settings tab of your item in ArcGIS Online and update the configuration parameters. The default configuration panel can be copied from the WRI githhub repository and is located here: https://github.com/wri/gfw-mapbuilder/blob/master/config-panels/standardConfigurationPanel.json. You may wish to modify the configuration settings to only make certain customization settings configurable. By default, the configuration panel includes options for customizing most of the settings in the [plain attribute settings](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes).
 
 6) In order to make your application template available to the public through ArcGIS Online it must be shared publicly.
 
