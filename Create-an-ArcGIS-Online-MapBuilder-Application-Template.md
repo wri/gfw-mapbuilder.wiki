@@ -39,5 +39,13 @@ own items.
 
 ![](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/Application_template.png)
 
+3) Lastly, designate the application template group you created as the default group for configurable applications. To perform this step.
 
+* Click “Organization” then click “Settings” and select the “Map” section of settings
+
+![](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/Applicationtemplate_settings%20.png)
+
+* Scroll down to the “Configurable Apps” section of settings. From the drop-down, select the group that you created in Step 1. Check the box to “Share the Esri default configurable apps to this group when you click Save.”
+
+![](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/Configurableapps.png)
 
