@@ -143,7 +143,7 @@ In this example we configure a WMS service showing the boundaries of the United 
 
 ```JSON
 {
-	"order": 8,
+	"order": 5,
 	"technicalName": "global_landcover",
 	"url": "https://wri-tiles.s3.amazonaws.com/global-landcover/{level}/{col}/{row}.png",
 	"type": "webtiled",
