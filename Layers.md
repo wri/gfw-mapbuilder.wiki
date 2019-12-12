@@ -138,6 +138,24 @@ In this example we configure a WMS service showing the boundaries of the United 
         }
       }
 ```
+
+### Webtiled Layer
+
+```JSON
+{
+	"order": 8,
+	"technicalName": "global_landcover",
+	"url": "https://wri-tiles.s3.amazonaws.com/global-landcover/{level}/{col}/{row}.png",
+	"type": "webtiled",
+	"id": "LAND_COVER",
+	"label": {
+		"en": "Land Cover"
+		},
+	"sublabel": {
+		"en": "(2009, global, globecover – ESA/ UCLouvain)"
+		}
+		}
+```
 ### Creating a layer group. 
 
 Below we can see how the layers specified above can be merged into a single layer group called my example layer group.
