@@ -19,7 +19,7 @@ The table below outlines the value attribute pairs which can be defined for laye
 
 ## Layer Types
 
-<li><b>Tiled: </b> Tiled image service, any tiled service coming in z/x/y format</li><li><b>Webtiled: </b> Layer hosted as webtiles, typically hosted in an AWS S3 bucket</li><li><b>Image: </b> Layers which are hosted on an Image Server</li><li><b>Dynamic: </b> Layers which are hosted on an Map Server, typically ESRI map image services </li><li><b>Feature: </b> layers which are hosted as feature services</li> <li><b>wms:</b> Layers hosted as web map servrices (wms) typically on a Geoserver or Mapserver</li> <li><b>remoteDataLayer:</b> Data layer managed through the GFW API. GFW data layers such tree cover loss, GLAD alerts, and intact forest landscapes are centrally managed by Global Forest Watch team through the GFW API.</li>
+<li><b>Tiled: </b> A tile layer is a cached ESRI MapService layer, either hosted on ArcGIS Online or ArcGIS Enterprise.</li><li><b>Webtiled: </b> Layer hosted as webtiles in z/x/y format, typically hosted in an AWS S3 bucket</li><li><b>Image: </b> Layers which are hosted on an Image Server</li><li><b>Dynamic: </b> Layers which are hosted on an Map Server, typically ESRI map image services </li><li><b>Feature: </b> layers which are hosted as feature services</li> <li><b>wms:</b> Layers hosted as web map servrices (wms) typically on a Geoserver or Mapserver</li> <li><b>remoteDataLayer:</b> Data layer managed through the GFW API. GFW data layers such tree cover loss, GLAD alerts, and intact forest landscapes are centrally managed by Global Forest Watch team through the GFW API.</li>
 
 ## Additional Parameters for specific layer types
 
