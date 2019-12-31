@@ -7,7 +7,7 @@ The general settings allow users to customize items such as the application text
 
 *Property* | *Explanation* | *Data type*|*Example*
 --- | ----------- | ---| ---
-**webmap**|ID from ArcGIS Online or Server for web map to use in the mapbuilder application |*string*|`"webmap": "627f5acea77342048f96b470abbdfa4b",`
+**webmap**|ID for the webmap hosted on ArcGIS Online or ArcGIS Portal to use in the MapBuilder application. The layers from the webmap will be added to the webmap group in your application. |*string*|`"webmap": "627f5acea77342048f96b470abbdfa4b",`
 **title** |Title for the mapbuilder application|*string*|`"title":"My mapbuilder application",`
 **subtitle** |Subtitle for mapbuilder application |*string*|`"subtitle":"Make amazing maps",`
 **logoUrl** |Url for an image of your organization logo|*string*|`logoUrl: "https://my.gfw-mapbuilder.org/img/gfw-logo.png",`
@@ -25,7 +25,7 @@ The general settings allow users to customize items such as the application text
 **includeMyGFWLogin** |Include the My GFW login to the menu|*boolean*|`"includeMyGFWLogin": true,`
 **navLinksInNewTab** |Force links in the menu to open in a new tab|*boolean*|`"navLinksInNewTab": false,`
 **sharinghost** |Url for sharing host where webmap is hosted, this will typically be ArcGIS Online (https://www.arcgis.com), unless you are configuring the application to work with a GIS Portal |*string*| `"sharinghost": "https://www.arcgis.com",`
-**initialExtent** *(optional)* | List of deafulaut x (longitude), y (latitude), and z (zoom level) for your map. | x,y, and z objects | "initialExtent": `{"x": -91.7,"y": 16.6,"z": 9,}`
+**initialExtent** *(optional)* | List of default x (longitude), y (latitude), and z (zoom level) for your map. Note that this setting is optional and if not specified the x,y,z settings for MapBuilder will be inherited from the webmap. | x,y, and z objects | "initialExtent": `{"x": -91.7,"y": 16.6,"z": 9,}`
 
 ### Language Settings
 
