@@ -422,6 +422,8 @@ For layers which come from the webmap group the following logic is used:
 * If extended metadata is not defined, then the description and summary will be used instead
 * If the layer added is an ArcGIS **Feature Service** or **MapService** and the service was added to the map via a url, the metadata from the itself layer will be used.  
 
+### Non-Webmap groups
+
 For layers which are configured through the configuration, the following logic is used:
 * If the Technical name for a layer is specified then the metadata for the layer will be pulled from the GFW Metdata API
 **Coordinate** with the GFW team to obtain access to the form for adding metadata to the GFW Metadata API 
