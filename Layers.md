@@ -430,4 +430,4 @@ For layers which are configured through the configuration, the following logic i
 
 * If the layer is stored in the API, and includes a metadata url the source used will be the metadata
 
-* If the technical name is not specified and the data is hosted through ArcGIS (Feature of MapService Layer) metadata from the layer will be used. Make sure your layer includes metadata before you publish it. 
+* If the technical name is not specified and the data is hosted through ArcGIS (Feature of MapService Layer) metadata from the layer will be used. Make sure your layer includes metadata before you publish it
