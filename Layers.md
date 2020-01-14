@@ -415,5 +415,17 @@ Below is an example of a configuration for a nested Layer group.
 
 ## Layer Metadata:
 
+### Webmap groups
+
+For layers which come from the webmap group the following logic is used:
+* Full extended metadata from ArcGIS Online is used if the metadata is defined in ArcGIS Online for your item (https://doc.arcgis.com/en/arcgis-online/manage-data/metadata.htm)
+* If extended metadata is not defined, then the description and summary will be used instead
+* If the layer added is an ArcGIS **Feature Service** or **MapService** and the service was added to the map via a url, the metadata from the itself layer will be used.  
+
+For layers which are configured through the configuration, the following logic is used:
 * If the Technical name for a layer is specified then the metadata for the layer will be pulled from the GFW Metdata API
-* If the technical name is not specified and the data is hosted through ArcGIS metadata will be pulled from the service hosted in ArcGIS Online or ArcGIS Server
+**Coordinate** with the GFW team to obtain access to the form for adding metadata to the GFW Metadata API 
+
+* If the layer is stored in the API, and includes a metadata url the source used will be the metadata
+
+* If the technical name is not specified and the data is hosted through ArcGIS (Feature of MapService Layer) metadata from the layer will be used. Make sure your layer includes metadata before you publish it. 
