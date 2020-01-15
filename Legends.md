@@ -226,3 +226,96 @@ MapBuilder uses the following logic for **legends**:
         "type": "point"
     }
 ```
+
+### Gradient Legend
+
+![Gradient Legend](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/gradient.png)
+
+```JSON
+{
+		"metadata": "https://production-api.globalforestwatch.org/v1/gfw-metadata/intact_forest_landscapes_change",
+		"id": "Gradient-Test-Layer",
+		"label": {
+			"en": "Gradient Test Layer",
+			"es": "Gradient Test Layer",
+			"fr": "Gradient Test Layer",
+			"id": "Gradient Test Layer",
+			"ka": "Gradient Test Layer",
+			"pt": "Gradient Test Layer",
+			"zh": "Gradient Test Layer"
+		},
+		"layerIds": [0],
+		"technicalName": "gradient-test-layer",
+		"type": "dynamic",
+		"url": "https://gis-gfw.wri.org/arcgis/rest/services/forest_cover/MapServer"
+	},
+	"legendConfig": {
+		"items": [{
+				"color": "#ffffb2",
+				"name": {
+					"en": "Step 1",
+					"es": "Step 1",
+					"fr": "Step 1",
+					"id": "Step 1",
+					"ka": "Step 1",
+					"pt": "Step 1",
+					"zh": "Step 1"
+				}
+			}, {
+				"color": "#fecc5c",
+				"name": {
+					"en": "Step 2",
+					"es": "Step 2",
+					"fr": "Step 2",
+					"id": "Step 2",
+					"ka": "Step 2",
+					"pt": "Step 2",
+					"zh": "Step 2"
+				}
+			}, {
+				"color": "#fd8d3c",
+				"name": {
+					"en": "Step 3",
+					"es": "Step 3",
+					"fr": "Step 3",
+					"id": "Step 3",
+					"ka": "Step 3",
+					"pt": "Step 3",
+					"zh": "Step 3"
+				}
+			}, {
+				"color": "#f03b20",
+				"name": {
+					"en": "Step 4",
+					"es": "Step 4",
+					"fr": "Step 4",
+					"id": "Step 4",
+					"ka": "Step 4",
+					"pt": "Step 4",
+					"zh": "Step 4"
+				}
+			}, {
+				"color": "#bd0026",
+				"name": {
+					"en": "Step 5",
+					"es": "Step 5",
+					"fr": "Step 5",
+					"id": "Step 5",
+					"ka": "Step 5",
+					"pt": "Step 5",
+					"zh": "Step 5"
+				}
+			}
+		],
+		"name": {
+			"en": "Gradient Legend",
+			"es": "Gradient Legend",
+			"fr": "Gradient Legend",
+			"id": "Gradient Legend",
+			"ka": "Gradient Legend",
+			"pt": "Gradient Legend",
+			"zh": "Gradient Legend"
+		},
+		"type": "gradient"
+	}
+```
