@@ -102,3 +102,5 @@ MapBuilder uses the following logic for **legends**:
         ]
       }
 ```
+
+![Chloropleth Legend](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/Choropleth.png)
