@@ -56,6 +56,8 @@ MapBuilder uses the following logic for **legends**:
 ```
 
 ### Line Legend
+
+![Line legend](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/legend_line.png)
 ```JSON
 {
         "type": "line",
