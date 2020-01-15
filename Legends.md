@@ -54,3 +54,49 @@ MapBuilder uses the following logic for **legends**:
 			]
 	}
 ```
+
+### Line Legend
+```JSON
+{
+        "type": "line",
+        "name": {
+          "zh": "Line Legend",
+          "pt": "Line Legend",
+          "ka": "Line Legend",
+          "id": "Line Legend",
+          "fr": "Line Legend",
+          "es": "Line Legend",
+          "en": "Line Legend"
+        },
+        "items": [
+          {
+            "thickness": "1",
+            "name": {
+              "zh": "Line 1",
+              "pt": "Line 1",
+              "ka": "Line 1",
+              "id": "Line 1",
+              "fr": "Line 1",
+              "es": "Line 1",
+              "en": "Line 1"
+            },
+            "lineType": "solid",
+            "color": "#6A1ED2"
+          },
+          {
+            "thickness": "2",
+            "name": {
+              "zh": "Line 2",
+              "pt": "Line 2",
+              "ka": "Line 2",
+              "id": "Line 2",
+              "fr": "Line 2",
+              "es": "Line 2",
+              "en": "Line 2"
+            },
+            "lineType": "dashed",
+            "color": "#DC14DC"
+          }
+        ]
+      }
+```
