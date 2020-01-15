@@ -319,3 +319,138 @@ MapBuilder uses the following logic for **legends**:
 		"type": "gradient"
 	}
 ```
+
+### Group Legend
+
+![Group Legend](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/Group.png)
+
+```JSON
+{
+		"items": [{
+				"name": {
+					"en": "Cereals",
+					"es": "Cereals",
+					"fr": "Cereals",
+					"id": "Cereals",
+					"ka": "Cereals",
+					"pt": "Cereals",
+					"zh": "Cereals"
+				},
+				"subgroup": {
+					"items": [{
+							"color": "#009900",
+							"name": {
+								"en": "Barley",
+								"es": "Barley",
+								"fr": "Barley",
+								"id": "Barley",
+								"ka": "Barley",
+								"pt": "Barley",
+								"zh": "Barley"
+							},
+							"outlineColor": "#555555"
+						}, {
+							"color": "#99ff99",
+							"name": {
+								"en": "Wheat",
+								"es": "Wheat",
+								"fr": "Wheat",
+								"id": "Wheat",
+								"ka": "Wheat",
+								"pt": "Wheat",
+								"zh": "Wheat"
+							},
+							"outlineColor": "#555555"
+						}
+					],
+					"type": "choropleth"
+				}
+			}, {
+				"name": {
+					"en": "Pulses and legumes",
+					"es": "Pulses and legumes",
+					"fr": "Pulses and legumes",
+					"id": "Pulses and legumes",
+					"ka": "Pulses and legumes",
+					"pt": "Pulses and legumes",
+					"zh": "Pulses and legumes"
+				},
+				"subgroup": {
+					"items": [{
+							"color": "#ffffb2",
+							"name": {
+								"en": "Step 1",
+								"es": "Step 1",
+								"fr": "Step 1",
+								"id": "Step 1",
+								"ka": "Step 1",
+								"pt": "Step 1",
+								"zh": "Step 1"
+							},
+							"outlineColor": "#000000"
+						}, {
+							"color": "#fecc5c",
+							"name": {
+								"en": "Step 2",
+								"es": "Step 2",
+								"fr": "Step 2",
+								"id": "Step 2",
+								"ka": "Step 2",
+								"pt": "Step 2",
+								"zh": "Step 2"
+							},
+							"outlineColor": "#000000"
+						}, {
+							"color": "#fd8d3c",
+							"name": {
+								"en": "Step 3",
+								"es": "Step 3",
+								"fr": "Step 3",
+								"id": "Step 3",
+								"ka": "Step 3",
+								"pt": "Step 3",
+								"zh": "Step 3"
+							},
+							"outlineColor": "#000000"
+						}, {
+							"color": "#f03b20",
+							"name": {
+								"en": "Step 4",
+								"es": "Step 4",
+								"fr": "Step 4",
+								"id": "Step 4",
+								"ka": "Step 4",
+								"pt": "Step 4",
+								"zh": "Step 4"
+							},
+							"outlineColor": "#000000"
+						}, {
+							"color": "#bd0026",
+							"name": {
+								"en": "Step 5",
+								"es": "Step 5",
+								"fr": "Step 5",
+								"id": "Step 5",
+								"ka": "Step 5",
+								"pt": "Step 5",
+								"zh": "Step 5"
+							},
+							"outlineColor": "#000000"
+						}
+					],
+					"type": "gradient"
+				}
+			}
+		],
+		"name": {
+			"en": "Group Legend",
+			"es": "Group Legend",
+			"fr": "Group Legend",
+			"id": "Group Legend",
+			"ka": "Group Legend",
+			"pt": "Group Legend",
+			"zh": "Group Legend"
+		},
+		"type": "group"
+	}
+```
