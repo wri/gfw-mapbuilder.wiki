@@ -177,3 +177,52 @@ MapBuilder uses the following logic for **legends**:
 		"type": "gradient"
 	}
 ```
+
+### Point Legend
+
+![Point Legend](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/point.png)
+
+```
+{
+        "items": [
+            {
+                "color": "#ff0000",
+                "name": {
+                    "en": "Point 1",
+                    "es": "Point 1",
+                    "fr": "Point 1",
+                    "id": "Point 1",
+                    "ka": "Point 1",
+                    "pt": "Point 1",
+                    "zh": "Point 1"
+                },
+                "outlineColor": "#000000",
+                "size": 12
+            },
+            {
+                "color": "#ffff00",
+                "name": {
+                    "en": "Point 2",
+                    "es": "Point 2",
+                    "fr": "Point 2",
+                    "id": "Point 2",
+                    "ka": "Point 2",
+                    "pt": "Point 2",
+                    "zh": "Point 2"
+                },
+                "outlineColor": "#000000",
+                "size": 7
+            }
+        ],
+        "name": {
+            "en": "Point Legend",
+            "es": "Point Legend",
+            "fr": "Point Legend",
+            "id": "Point Legend",
+            "ka": "Point Legend",
+            "pt": "Point Legend",
+            "zh": "Point Legend"
+        },
+        "type": "point"
+    }
+```
