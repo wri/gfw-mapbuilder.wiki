@@ -7,7 +7,7 @@
 
 
 [Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Configuration)
-  * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
+* [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
     * [Print Layout Template](https://github.com/wri/gfw-mapbuilder/wiki/Print-Layout-Template)
   * [Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
     * [Basemap](https://github.com/wri/gfw-mapbuilder/wiki/Basemap)
@@ -23,3 +23,4 @@
       * [Datepicker](https://github.com/wri/gfw-mapbuilder/wiki/UI-Params:-Datepicker)
       * [Range Slider](https://github.com/wri/gfw-mapbuilder/wiki/UI-Params:-Range-Slider)
       * [Tree Cover Density](https://github.com/wri/gfw-mapbuilder/wiki/UI-Params:-Tree-Cover-Density)
+* [Legends](https://github.com/wri/gfw-mapbuilder/wiki/Legends)
