@@ -9,7 +9,9 @@ MapBuilder uses the following logic for **legends**:
 
 ## API Legends
 
-### Basic Legend
+### Basic Legend - Squares as shown below.
+
+![Image of legend](https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/wiki/Alerts_DRC.png)
 
 ```JSON
 {
