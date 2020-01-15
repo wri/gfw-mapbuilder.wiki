@@ -1,0 +1,54 @@
+MapBuilder uses the following logic for **legends**:
+
+* If the layer is stored in the API, and a legend configuration is specified than the legend configuration will be pulled from the API. Using an API legend also allows for easy translation of the legends since text can be added in multiple languages. 
+* If the layer has a _"legendLayer": [0]_ the legend used will be pulled from the legend service. Typically, the legend service used is https://gis-gfw.wri.org/arcgis/rest/services/legends/MapServer. However, a user could create their own custom legend service to support layers without legends.
+* If the layer comes from a Feature Service or Map Service the legend for the service is used.
+* Layers which are included in the Webmap use the legend from the **ArcGIS Online Webmap**
+
+**The examples below show some samples of legend configurations supported by the API**. The Legend configuration should be included in the API's `legendConfig`. Below are examples of supported legend types. 
+
+## API Legends
+
+### Basic Legend
+
+```JSON
+{
+		"name": {
+			"ka": "GLAD შეტყობინებები",
+			"zh": "GLAD 预警",
+			"id": "Peringatan GLAD",
+			"pt": "Alertas GLAD",
+			"es": "Alertas GLAD",
+			"fr": "Alertes GLAD",
+			"en": "GLAD Alerts"
+		},
+		"type": "basic",
+		"items": [{
+				"outlineColor": "#555555",
+				"color": "#DC6699",
+				"name": {
+					"ka": "GLAD შეტყობინებები",
+					"zh": "GLAD 预警",
+					"id": "Peringatan GLAD",
+					"pt": "Alertas GLAD",
+					"es": "Alertas GLAD",
+					"fr": "Alertes GLAD",
+					"en": "GLAD Alerts"
+				}
+			},
+			{
+				"outlineColor": "#555555",
+				"color": "#e4c600",
+				"name": {
+					"ka": "ბოლო შეტყობინებები",
+					"zh": "最近的提醒",
+					"id": "Lansiran Terbaru",
+					"pt": "Alertas Recentes",
+					"es": "Alertas recientes",
+					"fr": "Alertes récentes",
+					"en": "Recent Alerts"
+				}
+			}
+			]
+	}
+```
