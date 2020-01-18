@@ -1,5 +1,5 @@
 ## How to Use
-`chartType: 'bar'`
+`"chartType": "bar"`
 
 ## Required Properties
 ### `chartType` [String]
