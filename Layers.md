@@ -435,7 +435,7 @@ For layers which are configured through the configuration, the following logic i
 ## Using extralayers layer group:
 Layer group `extraLayers` accepts an array of layer objects that follow established config requirements. Any **dynamic** or **feature layer** is accepted in this group. Any layer added to this group will not be visible in the left layer panel, will not be visible in the legend, and will not be queryable. This can be beneficial if you have a dataset you would like to include but you do not want it to be toggled on/off in left panel or appear in the legend.
 
-To use a specific country mask, you use the layer object config in the example below. ISO code for the country should also be specified in config (see Plain Attributes).
+To use a specific country mask, you use the layer object config in the example below. ISO code for the country should also be specified in config (see [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)).
 
 ```
       {
