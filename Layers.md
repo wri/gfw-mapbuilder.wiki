@@ -431,3 +431,21 @@ For layers which are configured through the configuration, the following logic i
 * If the layer is stored in the API, and includes a metadata url the source used will be the metadata
 
 * If the technical name is not specified and the data is hosted through ArcGIS (Feature of MapService Layer) metadata from the layer will be used. Make sure your layer includes metadata before you publish it
+
+## Using extralayers layer group:
+Layer group `extraLayers` accepts an array of layer objects that follow established config requirements. Any **dynamic** or **feature layer** is accepted in this group. Any layer added to this group will not be visible in the left layer panel, legend or be queryable. This can be beneficial if you have a dataset you would to include but do not want it to be toggled on/off in left panel or appear in the legend.
+
+To use a specific country mask, you use the layer object config in the example below. ISO code for the country should also be specified in config (see Plain Attributes).
+
+```
+      {
+        id: 'MASK',
+        type: 'dynamic',
+        order: 10000,
+        url:
+          'https://gis.forest-atlas.org/server/rest/services/country_masks/country_mask_global/MapServer',
+        opacity: 0.35,
+        layerIds: [0]
+      },
+
+```
