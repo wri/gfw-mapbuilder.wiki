@@ -73,7 +73,6 @@ The available languages are:
 **mangroves** |If true then the global mangrove forest layer will be included in the map|*boolean*|`"mangroves":true,`
 **sadAlerts** |If true then the sad alerts layer will be included in the map|*boolean*|`"sadAlerts":true,`
 **gladAlerts** |If true then the glad alerts layer will be included in the map|*boolean*|`"gladAlerts":true,`
-**terraIAlerts** |If true then the terraIAlerts alerts layer will be included in the map|*boolean*|`"terraIAlerts":true,`
 **webmapMenuName** |Heading in menu for user defined group of layers which are pulled from map|*string*|`"webmapMenuName":"Land Use,`
 
 ### Example Code
@@ -112,7 +111,6 @@ The available languages are:
   "mangroves": true,
   "sadAlerts": true,
   "gladAlerts": true,
-  "terraIAlerts": true,
   "webmapMenuName": "French Menu title",
   "sharinghost": "https://www.arcgis.com",
   "analyticsCode": "",
