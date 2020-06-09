@@ -32,8 +32,8 @@ WRI basemaps are not available in ARcGIS Online basemap gallery. To use these ba
 
 1. In your ArcGIS Online webmap, click on Add and select add Layer from web
 2. Select add a tile layer and the url for the basemap you would like to use by default
-* WRI Mono Basemap: https://api.tiles.mapbox.com/v4/wri.c974eefc/${level}/${col}/${row}.png?access_token=pk.eyJ1Ijoid3JpIiwiYSI6IjU3NWNiNGI4Njc4ODk4MmIyODFkYmJmM2NhNDgxMWJjIn0.v1tciCeBElMdpnrikGDrPg
-* WRI Contextual: https://api.tiles.mapbox.com/v4/wri.b71b0f45/${level}/${col}/${row}.png?access_token=pk.eyJ1Ijoid3JpIiwiYSI6IjU3NWNiNGI4Njc4ODk4MmIyODFkYmJmM2NhNDgxMWJjIn0.v1tciCeBElMdpnrikGDrPg
+* WRI Mono Basemap: https://api.mapbox.com/styles/v1/resourcewatch/ckaoefuc302dw1ipfh7tfi7ll/tiles/256/{level}/{col}/{row}@2x?access_token=pk.eyJ1IjoicmVzb3VyY2V3YXRjaCIsImEiOiJjajFlcXZhNzcwMDBqMzNzMTQ0bDN6Y3U4In0.FRcIP_yusVaAy0mwAX1B8w
+* WRI Contextual: https://api.mapbox.com/styles/v1/resourcewatch/ckaoehoff02fn1ipfan4jblxh/tiles/256/{level}/{col}/{row}@2x?access_token=pk.eyJ1IjoicmVzb3VyY2V3YXRjaCIsImEiOiJjajFlcXZhNzcwMDBqMzNzMTQ0bDN6Y3U4In0.FRcIP_yusVaAy0mwAX1B8w
 3. Check the box which says use as basemap
 4. For the title, specify the name of your basemap (WRI Contextual or WRI Mono). For credits, specify Mapbox/OpenStreetMaps.
 
@@ -47,5 +47,5 @@ In addition to the Esri and WRI basemaps, you can also use your own custom basem
 **Workflow**
 
 1. Create an ArcGIS Online Web Map that uses your desired basemap. Custom basemap may contain multiple layers.
-2. In the GFW MapBuilder resources file, update the property `"useWebmapBasemap": "true"`
-3. The name of your basemap in MapBuilder will match the name of the basemap in ArcGIS Online
+2. Your basemap will be available in the application's left panel selection.
+3. The name of your basemap in MapBuilder will match the name of the basemap in ArcGIS Online.
