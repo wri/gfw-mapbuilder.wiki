@@ -25,6 +25,7 @@ The general settings allow users to customize items such as the application text
 **navLinksInNewTab** |Force links in the menu to open in a new tab|*boolean*|`"navLinksInNewTab": false,`
 **sharinghost** |Url for sharing host where webmap is hosted, this will typically be ArcGIS Online (https://www.arcgis.com), unless you are configuring the application to work with a GIS Portal |*string*| `"sharinghost": "https://www.arcgis.com",`
 **initialExtent** *(optional)* | List of default x (longitude), y (latitude), and z (zoom level) for your map. Note that this setting is optional and if not specified the x,y,z settings for MapBuilder will be inherited from the webmap. | x,y, and z objects | "initialExtent": `{"x": -91.7,"y": 16.6,"z": 9,}`
+**footerLinks** |List of links that will be added to the footer, typically used for privacy policies. Label and Link property is required for it to show in the footer. |*string*| `"footerLinks": "[{label: "WRI Privacy Policy", link: "https://www.wri.org/about/privacy-policy"}]",`
 
 ### Language Settings
 
