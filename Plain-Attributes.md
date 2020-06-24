@@ -20,6 +20,7 @@ The general settings allow users to customize items such as the application text
 **narrative** |Text for the narrative which will be visible in the information information tab of the application. Users can use html tags to edit and customize the formatting of this text|*string*|`"<p> These maps represent the dynamics of land and forest use/cover change in the Republic of Georgia. This has been made possible through a partnership between the Ministry of Environment Protection and Agriculture of Georgia (MoEPA), supported by the World Resources Institute (WRI) in the framework of Global Forest Watch Project, funded by UNEP and GEF.</p><p><i> <a href=http://www.moe.gov.ge/en/home target=_blank>MEPA</a>,<a href=https://www.wri.org target=_blank> WRI</a></i></p>",`
 **hideHeader** |Hide the application header (including logo, title and menu)|*boolean*| `"hideHeader": false,`
 **hideFooter** |Hide the application footer|*boolean*| `"hideFooter": false,`
+**hideLegend** |If selected as "true" Legend is minimized at the start of the application|*boolean*| `"hideLegend": true,`
 **customColorTheme** | Select a custom color theme for your application. If not custom color theme is selected the application will revert back to use default color (#F0AB00)  |*text*| `"customColorTheme": "#fcba03"`,
 **includeMyGFWLogin** |Include the My GFW login to the menu|*boolean*|`"includeMyGFWLogin": true,`
 **navLinksInNewTab** |Force links in the menu to open in a new tab|*boolean*|`"navLinksInNewTab": false,`
