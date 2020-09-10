@@ -75,6 +75,7 @@ The available languages are:
 **mangroves** |If true then the global mangrove forest layer will be included in the map|*boolean*|`"mangroves":true,`
 **sadAlerts** |If true then the sad alerts layer will be included in the map|*boolean*|`"sadAlerts":true,`
 **gladAlerts** |If true then the glad alerts layer will be included in the map|*boolean*|`"gladAlerts":true,`
+**gladAlertDates** |Defines default start and end dates for glad layer selection|*object*|`"gladAlertDates: { startDate: 2020-09-20, endDate: 2020-09-30 }"`
 **webmapMenuName** |Heading in menu for user defined group of layers which are pulled from map|*string*|`"webmapMenuName":"Land Use,`
 
 ### Example Code
