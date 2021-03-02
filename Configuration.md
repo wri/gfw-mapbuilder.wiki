@@ -12,10 +12,10 @@ The layer panel provides additional options for customizing layers and grouping 
 
 ## Base Configuration:
 
-Below is an HTML file with the base configuration for mapbuilder which users can customize to meet their own needs. The configuration below reflects the latest version (v1.4) and will be updated to reflect the latest updates. The JSON configuration starts after the `config:` and users should reference the documentation on the Analysis Module, Layer Panel, and Plain Attributes to learn how to the edit the different components of the application.
+Below is an HTML file with the base configuration for mapbuilder which users can customize to meet their own needs. The configuration below reflects the latest version (v1.5) and will be updated to reflect the latest updates. The JSON configuration starts after the `config:` and users should reference the documentation on the Analysis Module, Layer Panel, and Plain Attributes to learn how to the edit the different components of the application.
 
 ```html
-<!DOCTYPE js><html><head><meta charset="utf-8"/></head><body class="tundra"><div id="root"></div><div class="modal-wrapper hidden" id="share-modal"></div><script id="library-load" src="https://library.gfw-mapbuilder.org/1.4.js" version="1.4"></script><script>var customApp = new MapBuilder({
+<!DOCTYPE js><html><head><meta charset="utf-8"/></head><body class="tundra"><div id="root"></div><div class="modal-wrapper hidden" id="share-modal"></div><script id="library-load" src="https://library.gfw-mapbuilder.org/1.5.js" version="1.5"></script><script>var customApp = new MapBuilder({
   el: 'root',
   config:{
 		"webmap": "de85e3fcc07948238aa6c1afd2a4ceb0",
@@ -783,7 +783,7 @@ Below is an HTML file with the base configuration for mapbuilder which users can
 			}]
 		}
 	},
-		version: '1.4'
+		version: '1.5'
 });</script></body></html>
 ```
 
