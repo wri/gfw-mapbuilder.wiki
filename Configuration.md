@@ -17,7 +17,7 @@ Below is an HTML file with the base configuration for mapbuilder which users can
 ```html
 <!DOCTYPE js><html><head><meta charset="utf-8"/></head><body class="tundra"><div id="root"></div><div class="modal-wrapper hidden" id="share-modal"></div><script id="library-load" src="https://library.gfw-mapbuilder.org/1.5.js" version="1.5"></script><script>var customApp = new MapBuilder({
   el: 'root',
-  config:{
+  {"configurationSettings":[],"values"::{
 		"webmap": "de85e3fcc07948238aa6c1afd2a4ceb0",
 		"title": "GFW Mapbuilder",
 		"subtitle": "Make maps that matter",
@@ -782,7 +782,7 @@ Below is an HTML file with the base configuration for mapbuilder which users can
 				"visible": true
 			}]
 		}
-	},
+	}]}}},
 		version: '1.5'
 });</script></body></html>
 ```
