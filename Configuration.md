@@ -779,10 +779,7 @@ Below is an HTML file with the base configuration for mapbuilder which users can
 			{
 				"id": "USER_FEATURES",
 				"type": "graphic",
-				"visible": true
-			}]
-		}
-	}]}}},
+				"visible": true}]}}},
 		version: '1.5'
 });</script></body></html>
 ```
