@@ -784,4 +784,4 @@ Below is an HTML file with the base configuration for mapbuilder which users can
 });</script></body></html>
 ```
 
-
+![](http://gfw2-data.s3.amazonaws.com/mapbuilder/public_tutorial/Capture.JPG)
