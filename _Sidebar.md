@@ -7,6 +7,7 @@
 
 
 [Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Configuration)
+[ArcGIS Public Account Configuration](https://github.com/wri/gfw-mapbuilder/wiki/ArcGIS-Configuration-Application-Settings---Code-Block)
 * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
     * [Print Layout Template](https://github.com/wri/gfw-mapbuilder/wiki/Print-Layout-Template)
 * [Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
