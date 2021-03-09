@@ -1,6 +1,5 @@
 # Copy and paste this code block into your configurable web map application.
-
-`{"configurationSettings":[],"values":{`
+<{"configurationSettings":[],"values":{`
 		`"webmap": "de85e3fcc07948238aa6c1afd2a4ceb0",`
 		`"title": "GFW Mapbuilder",`
 		`"subtitle": "Make maps that matter",`
@@ -762,4 +761,4 @@
 			`{`
 				`"id": "USER_FEATURES",`
 				`"type": "graphic",`
-				`"visible": true}]}}}`
+				`"visible": true}]}}}>
