@@ -1,5 +1,6 @@
-# Copy and paste this code block into your configurable web map application.
-<{"configurationSettings":[],"values":{`
+### Copy and paste this code block into your configurable web map application.
+```
+{"configurationSettings":[],"values":{`
 		`"webmap": "de85e3fcc07948238aa6c1afd2a4ceb0",`
 		`"title": "GFW Mapbuilder",`
 		`"subtitle": "Make maps that matter",`
@@ -761,4 +762,7 @@
 			`{`
 				`"id": "USER_FEATURES",`
 				`"type": "graphic",`
-				`"visible": true}]}}}>
+				`"visible": true}]}}}```
+
+
+![](http://gfw2-data.s3.amazonaws.com/mapbuilder/public_tutorial/Capture.JPG)
