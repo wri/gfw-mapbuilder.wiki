@@ -43,7 +43,7 @@ The available languages are:
 * Chinese (zh),
 * Georgian (ka), 
 * Armenian (hy), 
-* Azerbaijani (az)
+* Azerbaijani (az),
 * Dutch (nl)
    
 
