@@ -41,7 +41,10 @@ The available languages are:
 * Portuguese (pt),
 * Indonesian (id),
 * Chinese (zh),
-* Georgian (ka)  
+* Georgian (ka), 
+* Armenian (hy), 
+* Azerbaijani (az)
+* Dutch (nl)
    
 
 *Property* | *Explanation* | *Data type*|*example*|
