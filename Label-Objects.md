@@ -10,6 +10,9 @@ The label objects specify the name of the layer or group layer. The label object
 5. Indonesian (id)
 6. Chinese (zh)
 7. Georgian (ka)
+8. Armenian (hy)
+9. Azerbaijani (az)
+10. Dutch (nl)
 
 ### Sample code for label objects:
 
