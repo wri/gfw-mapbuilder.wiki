@@ -15,10 +15,45 @@ The layer panel provides additional options for customizing layers and grouping 
 Below is an HTML file with the base configuration for mapbuilder which users can customize to meet their own needs. The configuration below reflects the latest version (v1.5) and will be updated to reflect the latest updates. The JSON configuration starts after the `config:` and users should reference the documentation on the Analysis Module, Layer Panel, and Plain Attributes to learn how to the edit the different components of the application.
 
 ```html
-<!DOCTYPE js><html><head><meta charset="utf-8"/></head><body class="tundra"><div id="root"></div><div class="modal-wrapper hidden" id="share-modal"></div><script id="library-load" src="https://library.gfw-mapbuilder.org/1.5.js" version="1.5"></script><script>var customApp = new MapBuilder({
-  el: 'root',
-  {"configurationSettings":[],"values":{
-	"webmap": "de85e3fcc07948238aa6c1afd2a4ceb0",
+<!DOCTYPE html>
+<html>
+  <head>
+    <script>
+      (function(i, s, o, g, r, a, m) {
+        i['GoogleAnalyticsObject'] = r;
+        (i[r] =
+          i[r] ||
+          function() {
+            (i[r].q = i[r].q || []).push(arguments);
+          }),
+          (i[r].l = 1 * new Date());
+        (a = s.createElement(o)), (m = s.getElementsByTagName(o)[0]);
+        a.async = 1;
+        a.src = g;
+        m.parentNode.insertBefore(a, m);
+      })(
+        window,
+        document,
+        'script',
+        'https://www.google-analytics.com/analytics.js',
+        'ga'
+      );
+    </script>
+    <!-- End Google Analytics -->
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>GFW Mapbuilder Library</title>
+    <script defer src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <link rel="shortcut icon" href="https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/library.gfw-mapbuilder.org/1.5.0/favicon.ico"></head>
+  <body>
+    <div id="root"></div>
+  <script type="text/javascript" src="https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/library.gfw-mapbuilder.org/1.5.0/library-bundle.js"></script><script type="text/javascript" src="https://wri-sites.s3.amazonaws.com/gfw-mapbuilder.org/library.gfw-mapbuilder.org/1.5.0/loader/1.5.0.js"></script></body>
+  <script defer>
+    const config = {"webmap": "de85e3fcc07948238aa6c1afd2a4ceb0",
 	"title": "GFW Mapbuilder",
 	"subtitle": "Make maps that matter",
 	"webmapMenuName": "Land Use",
@@ -26,7 +61,7 @@ Below is an HTML file with the base configuration for mapbuilder which users can
 	"logoLinkUrl": "https://www.gfw-mapbuilder.org/",
 	"printServiceUrl": "https://gis.forest-atlas.org/server/rest/services/print/ExportWebMap/GPServer/Export%20Web%20Map",
 	"narrative": "",
-	"useWebmapBasemap": false,
+	"useWebmapBasemap": true,
 	"customColorTheme": "",
 	"includeSubscribeButton": true,
 	"language": "en",
@@ -937,10 +972,9 @@ Below is an HTML file with the base configuration for mapbuilder which users can
 			{
 				"id": "USER_FEATURES",
 				"type": "graphic",
-				"visible": true
-			}
-		]
-	}}},
-		version: '1.5'
-});</script></body></html>
+				"visible": true}]}};
+    const gfwLib = new MapBuilderLoader({ el: 'root', config: config});
+  </script>
+</html>
+
 ```
