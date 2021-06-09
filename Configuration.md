@@ -820,6 +820,36 @@ Below is an HTML file with the base configuration for mapbuilder which users can
 				}
 			]
 		},
+		"GROUP_CLIMATE": {
+		"groupType": "default",
+		"order": 4,
+		"label": {
+			"en": "Climate",
+			"fr": "Climat",
+			"es": "Clima",
+			"pt": "Clima",
+			"id": "Iklim",
+			"zh": "气候",
+			"ka": "კლიმატი",
+			"hy": "Կլիմա",
+			"az": "İqlim",
+			"nl": "Klimaat"
+		},
+		"layers": [
+			{
+			"id": "CARBON_SEQ",
+			"order": 1,
+			"type": "remoteDataLayer",
+			"uuid": "e7208398-0acd-4f73-a824-c4fe1e356e0c"
+			},
+			{
+			"id": "CARBON_EMISSIONS",
+			"order": 2,
+			"type": "remoteDataLayer",
+			"uuid": "6d989ac9-ab57-4f95-8475-2e747a3adc10"
+		}
+    ]
+  },
 		"GROUP_IMAGERY": {
 			"grouptype": "imagery",
 			"order": 4,
@@ -918,6 +948,7 @@ Below is an HTML file with the base configuration for mapbuilder which users can
 						"nl": "Landsat"
 					}
 				},
+				
 				{
 					"id": "wri_mono",
 					"thumbnailUrl": "https://my.gfw-mapbuilder.org/img/wri_mono.png",
@@ -935,6 +966,22 @@ Below is an HTML file with the base configuration for mapbuilder which users can
 
 					}
 				},
+				{
+					"id": "planet",
+					"thumbnailUrl": "https://my.gfw-mapbuilder.org/img/wri_mono.png",
+					"url": "https://tiles.globalforestwatch.org/planet/v1/planet_medres_normalized_analytic/{z}/{x}/{y}.png",
+					"apiKey": "90f59f82-8d32-46e4-accb-f8d7f35b309a",
+					"title": {
+						"en": "Planet",
+						"fr": "Planet",
+						"es": "Planet",
+						"pt": "Planet",
+						"id": "Planet",
+						"zh": "Planet",
+						"ka": "Planet"
+					}
+				},
+				
 				{
 					"id": "wri_contextual",
 					"thumbnailUrl": "https://my.gfw-mapbuilder.org/img/wri_contextual.png",
