@@ -16,6 +16,7 @@
       * [Label Object](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)
       * [Layer](https://github.com/wri/gfw-mapbuilder/wiki/Layers)
         * [Popup](https://github.com/wri/gfw-mapbuilder/wiki/popup)
+        * [Dashboard Icon](https://github.com/wri/gfw-mapbuilder/wiki/Editing-the-dashboard-icon)
 * [Analysis Module](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module-Configuration)
     * [GFW Widget](http://github.com/wri/gfw-mapbuilder/wiki/GFW-Widget/)
     * [Chart Types](https://github.com/wri/gfw-mapbuilder/wiki/Analysis-Module:-Chart-Types)
