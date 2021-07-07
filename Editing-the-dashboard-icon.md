@@ -6,12 +6,12 @@ The dashboard icon is an element contained inside a layer. This icon can be adde
 
 
 **The following value-attributes pairs need to be configured for the dashboard URL:**
-**Note:** When adding your URL to the configuration file, make sure you it's entire URL. Include the 'https://'.
 
 *Property* | *Explanation* | *Data type*|*Example*
 -------:|------|----------|----------
 dashboardURL|Icon that links to an external URL, such as an analysis dashboard.|*string*|`"dashboardURL": "https://alpha.blueraster.io/gfw-mapbuilder/test/layer-dashboard/" ,`
 
+**Note:** When adding your URL to the configuration file, make sure you it's entire URL. Include the 'https://'.
 
 ## Dashboard icon examples
 
