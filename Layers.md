@@ -15,7 +15,8 @@ The table below outlines the value attribute pairs which can be defined for laye
 **Technical Name** *(optional)*| Technical name for the GFW Metadata API| *string* |`"technicalName": "tree_cover",`
 **Visible** *(optional)*| Indicates if layer is visible when application opens, if the value is not specified the default is false|boolean |`"visible": true,`
 **LegendLayer** *(optional)*| Layer id for an extra legend on GFW server, used to replace standard legends or add legends to layer which do not have one. | List |`"legendLayer": [0],`
-**Popup** *(optional)*| Specifies the attributes will appear in the data tab when a user clicks on a polygon. Do not include if the layer does not need a popup | Title list and Content list |See [popup](https://github.com/wri/gfw-mapbuilder/wiki/popup) page
+**Popup** *(optional)*| Specifies the attributes will appear in the data tab when a user clicks on a polygon. Do not include if the layer does not need a popup | Title list and Content list |See [popup](https://github.com/wri/gfw-mapbuilder/wiki/popup) page, 
+**Dashboard Icon** *(optional)*| Adds an icon to the left of the 'i' icon to a layer in the layer panel. Clicking this icon directs to an external analysis dashboard or other site containing additional information about the corresponding layer. | *string*|See [dashboard icon](https://github.com/wri/gfw-mapbuilder/wiki/dashboard-icon) page
 
 ## Layer Types
 
