@@ -1,6 +1,6 @@
 ## Introduction
 
-The dashboard icon is an element contained inside a layer. This icon can be added to the layer menu for layers that have an associated analysis dashboard that you would like your application users to be able to view. When a user clicks on the dashboard icon, a module opens up inside the MapBuilder application that displays the dashboard. The icon can be added to any type of data layer. This feature was developed with analysis dashboards in mind, but any valid URL can be added. The dashboard icon will only appear if the 'dashboardURL' parameter is defined.
+The dashboard icon is an element contained inside a layer. This icon can be added to the layer menu for layers that have an associated analysis dashboard that you would like your application users to be able to view. When a user clicks on the dashboard icon, a module opens up inside the MapBuilder application that displays the dashboard. The icon can be added to any type of data layer. This feature was developed with analysis dashboards in mind, but any valid URL can be added. The dashboard icon will not appear by default, it will only appear if the 'dashboardURL' parameter is defined.
 
 
 
