@@ -28,32 +28,27 @@ The example below shows a sample uiParams rangeSlider configuration for GFW Tree
 * The date ranges are combined into one parameter separated by a comma (i.e:`period=2001-01-01,2018-12-31`) since `"valueSeparator":` is set to `","`. The year values are also converted to dates (2001-01-01) since `"valueType":` is set to `"date"`.
 
 ```JSON
-uiParams: {
+ uiParams: {
             inputType: 'datepicker',
             defaultDate: [2030],
             defaultMarks: {
-              '0': {
-                value: '0',
-                label: '2020-03-31',
+              '2030': {
+                label: '2030',
                 style: {}
               },
-              '365': {
-                value: '365',
-                label: '2021-03-31',
+              '2050': {
+                label: '2050',
                 style: {}
               },
-              '730': {
-                value: '730',
-                label: '2022-03-31',
+              '2080': {
+                label: '2080',
                 style: {}
               }
             },
-            minDate: new Date(2020, 3, 3),
-            maxDate: new Date(2022, 3, 3),
-            steps: 33,
-            included: true,
-            type: ''
-}
-
+            minDate: 2030,
+            maxDate: 2080,
+            steps: 50,
+            included: false
+          }
 ```
 
