@@ -29,26 +29,22 @@ The example below shows a sample uiParams rangeSlider configuration for GFW Tree
 
 ```JSON
 {
-            inputType: 'datepicker',
-            defaultDate: [2030],
-            defaultMarks: {
-              '2030': {
-                label: '2030',
-                style: {}
-              },
-              '2050': {
-                label: '2050',
-                style: {}
-              },
-              '2080': {
-                label: '2080',
-                style: {}
-              }
-            },
-            minDate: 2030,
-            maxDate: 2080,
-            steps: 50,
-            included: false
-}
+				"inputType": "rangeSlider",
+				"startParamName": "period",
+				"combineParams": true,
+				"valueSeparator": ",",
+				"bounds": [2001,
+				2018],
+				"valueType": "date",
+				"label": {
+					"en": "Select range for analysis",
+					"fr": "Sélectionner une plage pour l’analyse:",
+					"es": "Seleccione un rango para el análisis:",
+					"pt": "Selecione o período para análise:",
+					"id": "Pilih rentang untuk analisis:",
+					"zh": "选择分析范围:",
+					"ka": "საზღვრების შერჩევა ანალიზისთვის:"
+				}
+			}
 ```
 
