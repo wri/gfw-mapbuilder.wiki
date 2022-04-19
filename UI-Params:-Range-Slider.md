@@ -17,7 +17,7 @@ This UI Element allows the user to select between a range of values.
 | **included**    |boolean| If the value is true, it means a continuous value interval, otherwise, it is a independent value.|`"included":true`|
 | **defaultMarks**  |object| Displays the tick marks in your slider |`"defaultMarks": {"2000":{"label":"2000", style:{}}`|
 | **steps**  |number| The distance between slider values. If not specified the default is 1|`"step":1`|
-| **inputType**  |string| Type of widget you would like to use datepicker, range-slider, or tree-cover-density |`"valueType": "date"`|
+| **inputType**  |string| Type of widget you would like to use 'datepicker', 'rangeSlider', or 'tcd' |`"valueType": "date"`|
 | **type**  |string| if you would like to make an exception for the layer in the timeslider component |`"valueType": "date"`|
 
 ## Example:
