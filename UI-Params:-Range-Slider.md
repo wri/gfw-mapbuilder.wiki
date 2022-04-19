@@ -54,5 +54,6 @@ The example below shows a sample uiParams rangeSlider configuration for GFW Tree
             included: true,
             type: 'gfw-integrated-alert'
           }
+}
 ```
 
