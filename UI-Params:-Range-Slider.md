@@ -12,43 +12,41 @@ This UI Element allows the user to select between a range of values.
 | Syntax      | Type        |Description| Example|
 | ----------- | ----------- |----------- |----------- |
 | **defaultDate**    |[Array(2)]   |The slider bounds, should be an array of numbers representing the year bounds for the slider | `"defaultDate":[2001, 2016]`|
-| **minDate**    |string |This is the parameter name for the 'start' slider value. MapBuilder will pass a parameter to the Vega widget with this name and the value the user selects for the startParam from the UI Param selector. |`"minDate": 2000`|
-| **included**    |boolean|Set this to true if both slider bounds should be included in one param name. For most calls to the GFW API, both the slider bounds are included in one call to the API which is named `period`|`"included":true`|
-| **maxDate**  |string |This is the parameter name for the 'end' slider value. MapBuilder will pass a parameter to the Vega widget with this name and the value the user selects for the endParam from the UI Param selector. _(not required if `"combineParams"` is set to `true`)_|`"maxDate": 2021`|
-| **defaultMarks**  | object |The character that should separate the slider bounds if using `"combineParams"`. Ex: `"valueSeparator": ","` would create a query param that looks like `period=2001,2008`. In this example, the startParnamName is called `"period"` and the user has selected 2001 as the start bound and 2008 as the end bound |`"valueSeparator": ","`|
-| **steps**  |number |The distance between slider values. If not specified the default is 1|`"step":1`|
-| **valueType**  |number |_(currently this only supports `"date"`)_ Use this property if your slider values are four digit year values (2001) *AND* your api expects a date. This will convert the slider values to dates that include the full years: <ul><li> Ex Start Value of 2001 is converted to: `2001-01-01`</li><li>Ex End Value of 2008 is converted to: `2008-12-31`</li></ul>.Most tree cover loss analysis used in the GFW API expect the period values to be a date. Thus, it is necessary to include this parameter.|`"valueType": "date"`|
+| **minDate**    |number| This is the parameter name for the 'start' slider value. MapBuilder will pass a parameter to the Vega widget with this name and the value the user selects for the startParam from the UI Param selector. |`"minDate": 2000`|
+| **maxDate**  |number| This is the parameter name for the 'end' slider value. MapBuilder will pass a parameter to the Vega widget with this name and the value the user selects for the endParam from the UI Param selector. _(not required if `"combineParams"` is set to `true`)_|`"maxDate": 2021`|
+| **included**    |boolean| If the value is true, it means a continuous value interval, otherwise, it is a independent value.|`"included":true`|
+| **defaultMarks**  |object| Displays the tick marks in your slider |`"defaultMarks": {"2000":{"label":"2000", style:{}}`|
+| **steps**  |number| The distance between slider values. If not specified the default is 1|`"step":1`|
+| **inputType**  |string| Type of widget you would like to use datepicker, range-slider, or tree-cover-density |`"valueType": "date"`|
+| **type**  |string| if you would like to make an exception for the layer in the timeslider component |`"valueType": "date"`|
 
 ## Example:
 
-The example below shows a sample uiParams rangeSlider configuration for GFW Tree Cover Loss Analysis. In this example:
+The example below shows a sample uiParams rangeSlider configuration. 
  
-* The API will pass a parameter called `period` to the vega used in MapBuilder since the `"startParamName"`: is set to `"period"`,
-* The user will be able select a date range for the parameter which ranges from 2001 to 2018 since bounds are set to `"bounds": [2001,2018] `
-* The date ranges are combined into one parameter separated by a comma (i.e:`period=2001-01-01,2018-12-31`) since `"valueSeparator":` is set to `","`. The year values are also converted to dates (2001-01-01) since `"valueType":` is set to `"date"`.
 
 ```
 uiParams: {
-            inputType: 'datepicker',
-            defaultDate: [2030],
-            defaultMarks: {
-              '2030': {
-                label: '2030',
-                style: {}
-              },
-              '2050': {
-                label: '2050',
-                style: {}
-              },
-              '2080': {
-                label: '2080',
-                style: {}
-              }
-            },
-            minDate: 2030,
-            maxDate: 2080,
-            steps: 50,
-            included: false
+    inputType: 'datepicker',
+    defaultDate: [2030],
+    defaultMarks: {
+      '2030': {
+        label: '2030',
+        style: {}
+      },
+      '2050': {
+        label: '2050',
+        style: {}
+      },
+      '2080': {
+        label: '2080',
+        style: {}
+      }
+    },
+    minDate: 2030,
+    maxDate: 2080,
+    steps: 50,
+    included: false
 }
 ```
 
