@@ -7,6 +7,7 @@ This UI Element allows the user to select between a range of values.
 ## How to use this UI Element
 "inputType": "rangeSlider"`
 
+
 ## Required Properties
 
 | Syntax      | Type        |Description| Example|
