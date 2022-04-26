@@ -1,12 +1,8 @@
 ## MapBuilder ArcGIS Online Video Tutorials
 
-The youtube videos below provide an overview of how to configure a custom MapBuilder application using ArcGIS Online.
-
-**Create a Web Map in ArcGIS Online**
-
-[Create a web map in ArcGIS Online](https://www.globalforestwatch.org/help/mapbuilder/guides/create-web-map-arcgis-online/)
-
 Mapbuilder configurable application requires an ArcGIS Online Web Map. This video will teach you how to create a web map using ArcGIS Online and add data from Global Forest Watch. Users can create maps using their own data by uploading data to ArcGIS Online and adding the data to a map. Please consult [ESRI help](https://www.esri.com/en-us/arcgis/products/arcgis-online/resources) for additional support creating maps and publishing data to ArcGIS Online. 
+
+[Create a web map using ArcGIS Online](https://www.globalforestwatch.org/help/mapbuilder/guides/create-web-map-arcgis-online/)
 
 **Configure a Web App (for public accounts)**
 
