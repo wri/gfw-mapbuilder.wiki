@@ -4,13 +4,13 @@ The youtube videos below provide an overview of how to configure a custom MapBui
 
 **Create a Web Map in ArcGIS Online**
 
-[![Create a Web Map in ArcGIS Online](https://www.globalforestwatch.org/help/mapbuilder/guides/create-web-map-arcgis-online/)](https://www.youtube.com/watch?v=iUQq0br-Gjc "Create a Web Map in ArcGIS Online")
+[![Create a Web Map in ArcGIS Online](https://www.globalforestwatch.org/help/mapbuilder/guides/create-web-map-arcgis-online/)]
 
 Mapbuilder configurable application requires an ArcGIS Online Web Map. This video will teach you how to create a web map using ArcGIS Online and add data from Global Forest Watch. Users can create maps using their own data by uploading data to ArcGIS Online and adding the data to a map. Please consult [ESRI help](https://www.esri.com/en-us/arcgis/products/arcgis-online/resources) for additional support creating maps and publishing data to ArcGIS Online. 
 
 **Configure a Web App (for public accounts)**
 
-[![Build A Custom Web App in ArcGIS](https://i.ytimg.com/vi/u2CIfBU6RCs/hqdefault.jpg?sqp=-oaymwEYCMQBEG5IVfKriqkDCwgBFQAAiEIYAXAB&rs=AOn4CLA_A4taTmupRbl0VD-gq1_-RUFV5A)](https://www.youtube.com/watch?v=u2CIfBU6RCs "Map Builder Tutorial | Build a Custom Web App in ArcGIS (for public accounts)")
+[![Build A Custom Web App in ArcGIS](https://www.globalforestwatch.org/help/mapbuilder/guides/create-custom-mapping-application-mapbuilder/)]
 
 This video will teach you how to register the Global Forest Watch Map Builder Template with your public ArcGIS Online account and create a custom map builder web application ArcGIS Online.
 
