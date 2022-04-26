@@ -9,7 +9,3 @@ Users can integrate their own data layers into the application, add tools for st
 By design, Mapbuilder integrates well with ArcGIS Online and can be used as an application template, leveraging ArcGIS Online’s powerful mapping and data hosting capabilities. However, data can also be hosted in other environments such as Map Server or GeoServer. Users who select this hosting approach can register their services with a free ArcGIS online account. Mapbuilder also supports OGC standards such as WMS and Tile Services. Please view our [videos](https://www.globalforestwatch.org/help/mapbuilder/webinars/) to learn how build a Mapbuilder using your Organization ArcGIS Online account or a free Public ArcGIS Online accounts.
 
 Mapbuilder can also be configured by manipulating a json. file and users with basic coding skills can use this option to add additional customization. For more details on how to configure your application by editing the JSON file please view the [configuration](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel) section of the wiki. Applications built using mapbuilder can be also be embedded inside your own website or published as stand alone websites. 
-
-Click below to view a video overview of the mapbuilder user interface. 
-
-[![Mapbuilder Interactive Map Overview](https://i.ytimg.com/vi/k3uchlrWF7o/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLAh9CaUCLlxYnvg2y_iBc_GD797HA)](https://www.youtube.com/watch?v=k3uchlrWF7o "GFW Tutorial | Mapbuilder Interactive Map Overview")
