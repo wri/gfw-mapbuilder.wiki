@@ -16,11 +16,11 @@ The table below outlines the value attribute pairs which can be defined for laye
 **Visible** *(optional)*| Indicates if layer is visible when application opens, if the value is not specified the default is false|boolean |`"visible": true,`
 **LegendLayer** *(optional)*| Layer id for an extra legend on GFW server, used to replace standard legends or add legends to layer which do not have one. | List |`"legendLayer": [0],`
 **Popup** *(optional)*| Specifies the attributes will appear in the data tab when a user clicks on a polygon. Do not include if the layer does not need a popup | Title list and Content list |See [popup](https://github.com/wri/gfw-mapbuilder/wiki/popup) page, 
-**Dashboard Icon** *(optional)*| Adds an icon to the left of the 'i' icon to a layer in the layer panel. Clicking this icon directs to an external analysis dashboard or other site containing additional information about the corresponding layer. | *string*|See [dashboard icon](https://github.com/wri/gfw-mapbuilder/wiki/Editing-the-dashboard-icon) page
+**Dashboard Icon** *(optional)*| Adds an icon to the left of the "i" icon to a layer in the layer panel. Clicking this icon directs to an external analysis dashboard or other site containing additional information about the corresponding layer. | *string*|See [dashboard icon](https://github.com/wri/gfw-mapbuilder/wiki/Editing-the-dashboard-icon) page
 
 ## Layer Types
 
-<li><b>Tiled: </b> A tile layer is a cached ESRI MapService layer, either hosted on ArcGIS Online or ArcGIS Enterprise.</li><li><b>Webtiled: </b> Layer hosted as webtiles in z/x/y format, typically hosted in an AWS S3 bucket</li><li><b>Image: </b> Layers which are hosted on an Image Server</li><li><b>Dynamic: </b> Layers which are hosted on an Map Server, typically ESRI map image services </li><li><b>Feature: </b> layers which are hosted as feature services</li> <li><b>wms:</b> Layers hosted as web map servrices (wms) typically on a Geoserver or Mapserver</li> <li><b>remoteDataLayer:</b> Data layer managed through the GFW API. GFW data layers such tree cover loss, GLAD alerts, and intact forest landscapes are centrally managed by Global Forest Watch team through the GFW API.</li>
+<li><b>Tiled: </b> A tile layer is a cached ESRI MapService layer, either hosted on ArcGIS Online or ArcGIS Enterprise.</li><li><b>Webtiled: </b> Layer hosted as webtiles in z/x/y format, typically hosted in an AWS S3 bucket</li><li><b>Image: </b> Layers which are hosted on an Image Server</li><li><b>Dynamic: </b> Layers which are hosted on an Map Server, typically ESRI map image services </li><li><b>Feature: </b> layers which are hosted as feature services</li> <li><b>wms:</b> Layers hosted as web map servrices (wms) typically on a Geoserver or Mapserver</li> <li><b>remoteDataLayer:</b> Data layer managed through the GFW API. GFW data layers such tree cover loss, GLAD alerts, and intact forest landscapes are centrally managed by Global Forest Watch team through the GFW API.</li><li><b>resourceWatchLayer:</b> Data layer managed through the RW API. RW data layers such dry spells, air quality, and wind speed are centrally managed by the Resource Watch team through the RW API.</li>
 
 ## Additional Parameters for specific layer types
 
@@ -41,6 +41,44 @@ For Remote data layers, users have the option to turn on layers by default and a
 }
 ```
 
+### ResourceWatchLayer
+
+For Resource watch layers, users have the option to turn bring in layers from the resource watch api, adjust the default opacity, and adjust the sub label of the layer. For example, the following configuration would turn on the Dry Spells layer by default and set the opacity to 1 and the sub label to "(0.25°, global, 2000-2080, WRI/Vizzuality)".
+
+Breakdown of properties:<br>
+- `groudId`: the layer group that the layer falls under
+- `id`: unique id
+- `datasetURL`: resource watch api url that you make the call to to get back results
+- `datasetLegendConfigURL`: resource watch url to populate content in the information modal
+- `type`: will always be "resourcewatch"
+- `order`: the order in which the layer will appear in the layer list panel
+- `order`: will always be "rw-api"
+- `opacity`: sets the transparency of the layer
+- `opacity`: the transparency of the layer
+- `sublabel`: this populates the sub-title of the layer in the layer list panel, This includes translations for es, fr, id, ka, pt and zh.
+
+```JSON
+{
+  "groupId": "GROUP_CLIMATE",
+  "id": "DRY_SPELLS",
+  "datasetURL": "https://data-api.globalforestwatch.org/dataset/nexgddp_change_dry_spells_2000_2080/latest",
+  "datasetLegendConfigURL":
+  "https://api.resourcewatch.org/v1/layer/7c497efb-1671-49bf-87a2-3c96ddb9ff88?filterIncludesByEnv=true&includes=vocabulary,metadata&env=production",
+  "type": "resourcewatch",
+  "order": 3,
+  "origin": "rw-api",
+  "opacity": 1,
+  "sublabel": {
+    "en": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "es": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "fr": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "id": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "ka": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "pt": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "zh": "(0.25°, global, 2000-2080, WRI/Vizzuality)"
+  }
+}
+```
 
 ### Dynamic Layer Type
 *Property* | *Explanation* | *Data type*|*Example*
@@ -166,7 +204,7 @@ Below we can see how the layers specified above can be merged into a single laye
 			"order": 1,
 			"label": {
 				"en": "My Example layer group",
-				"fr": "Mon groupe de couches d'exemple"
+				"fr": "Mon groupe de couches d"exemple"
 			},
 "layers": [{
 	"order": 1,
@@ -252,7 +290,7 @@ In the example below a filter is added to the Protected Area layer and the user 
 
 ## Layers Versions:
 
-MapBuilder also supports adding a layer toggle which let's the user switch between different versions of a layer. Currently, this feature is only supported for layers with `"type":"feature"` or `"type":"dynamic"`. An example of this is shown in the screenshot below: 
+MapBuilder also supports adding a layer toggle which let"s the user switch between different versions of a layer. Currently, this feature is only supported for layers with `"type":"feature"` or `"type":"dynamic"`. An example of this is shown in the screenshot below: 
 
 ![](https://assets.forest-atlas.org/wiki/priortized_alerts.png)
 
@@ -440,11 +478,11 @@ To use a specific country mask, you use the layer object config in the example b
 
 ```
       {
-        id: 'MASK',
-        type: 'dynamic',
+        id: "MASK",
+        type: "dynamic",
         order: 10000,
         url:
-          'https://gis.forest-atlas.org/server/rest/services/country_masks/country_mask_global/MapServer',
+          "https://gis.forest-atlas.org/server/rest/services/country_masks/country_mask_global/MapServer",
         opacity: 0.35,
         layerIds: [0]
       },
