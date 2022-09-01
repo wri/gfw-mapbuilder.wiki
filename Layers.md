@@ -43,7 +43,7 @@ For Remote data layers, users have the option to turn on layers by default and a
 
 ### ResourceWatchLayer
 
-For Resource watch layers, users have the option to turn bring in layers from the resource watch api, adjust the default opacity, and adjust the sub label of the layer. For example, the following configuration would turn on the Dry Spells layer by default and set the opacity to 1 and the sub label to "(0.25°, global, 2000-2080, WRI/Vizzuality)".
+For Resource watch layers, users have the option to bring in layers from the resource watch api, adjust the default opacity, and adjust the sub label of the layer. For example, the following configuration would turn on the Dry Spells layer by default and set the opacity to 1 and the sub label to "(0.25°, global, 2000-2080, WRI/Vizzuality)".
 
 Breakdown of properties:<br>
 - `groudId`: the layer group that the layer falls under
