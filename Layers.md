@@ -120,7 +120,7 @@ Breakdown of properties:<br>
           "sublabel": {
             "en": "2019, 30m, global, UMD/NASA GEDI",
             "es": "2019, 30m, global, UMD/NASA GEDI",
-            fr: "2019, 30m, global, UMD/NASA GEDI",
+            "fr": "2019, 30m, global, UMD/NASA GEDI",
             "id": "2019, 30m, global, UMD/NASA GEDI",
             "ka": "2019, 30m, global, UMD/NASA GEDI",
             "pt": "2019, 30m, global, UMD/NASA GEDI",
