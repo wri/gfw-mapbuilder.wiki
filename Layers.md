@@ -41,6 +41,44 @@ For Remote data layers, users have the option to turn on layers by default and a
 }
 ```
 
+### ResourceWatchLayer
+
+For Resource watch layers, users have the option to turn bring in layers from the resource watch api, adjust the default opacity, and adjust the sub label of the layer. For example, the following configuration would turn on the Dry Spells layer by default and set the opacity to 1 and the sub label to "(0.25°, global, 2000-2080, WRI/Vizzuality)".
+
+Breakdown of properties:<br>
+- `groudId`: the layer group that the layer falls under
+- `id`: unique id
+- `datasetURL`: resource watch api url that you make the call to to get back results
+- `datasetLegendConfigURL`: resource watch url to populate content in the information modal
+- `type`: will always be "resourcewatch"
+- `order`: the order in which the layer will appear in the layer list panel
+- `order`: will always be "rw-api"
+- `opacity`: sets the transparency of the layer
+- `opacity`: the transparency of the layer
+- `sublabel`: this populates the sub-title of the layer in the layer list panel, This includes translations for es, fr, id, ka, pt and zh.
+
+```JSON
+{
+  "groupId": "GROUP_CLIMATE",
+  "id": "DRY_SPELLS",
+  "datasetURL": "https://data-api.globalforestwatch.org/dataset/nexgddp_change_dry_spells_2000_2080/latest",
+  "datasetLegendConfigURL":
+  "https://api.resourcewatch.org/v1/layer/7c497efb-1671-49bf-87a2-3c96ddb9ff88?filterIncludesByEnv=true&includes=vocabulary,metadata&env=production",
+  "type": "resourcewatch",
+  "order": 3,
+  "origin": "rw-api",
+  "opacity": 1,
+  "sublabel": {
+    "en": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "es": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "fr": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "id": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "ka": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "pt": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
+    "zh": "(0.25°, global, 2000-2080, WRI/Vizzuality)"
+  }
+}
+```
 
 ### Dynamic Layer Type
 *Property* | *Explanation* | *Data type*|*Example*
