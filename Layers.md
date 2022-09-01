@@ -79,7 +79,7 @@ Breakdown of properties:<br>
 }
 ```
 
-##GlobalForestWatchLayer
+### GlobalForestWatchLayer
 
 For Global Forest Watch layers, users have the option to bring in layers from the Global Forest Watch api, adjust the default opacity, and adjust the label and sub label of the layer. For example, the following configuration would turn on the Dry Spells layer by default, set the opacity to 1, the label to "Tree cover height" and sub label to "2019, 30m, global, UMD/NASA GEDI", and apply symbology to the legend.
 
