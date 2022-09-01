@@ -49,7 +49,7 @@ Breakdown of properties:<br>
 - `groudId`: the layer group that the layer falls under
 - `id`: unique id
 - `datasetURL`: resource watch api url that you make the call to to get back results
-- `datasetLegendConfigURL`: resource watch url to populate content in the information modal
+- `datasetLegendConfigURL`: resource watch url to populate symbology in the legend and apply metadata to information modal
 - `type`: will always be "resourcewatch"
 - `order`: the order in which the layer will appear in the layer list panel
 - `origin`: will always be "rw-api"
@@ -81,7 +81,7 @@ Breakdown of properties:<br>
 
 ### GlobalForestWatchLayer
 
-For Global Forest Watch layers, users have the option to bring in layers from the Global Forest Watch api, adjust the default opacity, and adjust the label and sub label of the layer. For example, the following configuration would turn on the Dry Spells layer by default, set the opacity to 1, the label to "Tree cover height" and sub label to "2019, 30m, global, UMD/NASA GEDI", and apply symbology to the legend.
+For Global Forest Watch layers, users have the option to bring in layers from the Global Forest Watch api using a uuid, adjust the default opacity, adjust the label and sub label of the layer, and apply symbology to the legend. For example, the following configuration would turn on the Dry Spells layer by default, set the opacity to 1, the label to "Tree cover height" and sub label to "2019, 30m, global, UMD/NASA GEDI", and apply symbology to the legend.
 
 Breakdown of properties:<br>
 - `groudId`: the layer group that the layer falls under
