@@ -20,7 +20,7 @@ The table below outlines the value attribute pairs which can be defined for laye
 
 ## Layer Types
 
-<li><b>Tiled: </b> A tile layer is a cached ESRI MapService layer, either hosted on ArcGIS Online or ArcGIS Enterprise.</li><li><b>Webtiled: </b> Layer hosted as webtiles in z/x/y format, typically hosted in an AWS S3 bucket</li><li><b>Image: </b> Layers which are hosted on an Image Server</li><li><b>Dynamic: </b> Layers which are hosted on an Map Server, typically ESRI map image services </li><li><b>Feature: </b> layers which are hosted as feature services</li> <li><b>wms:</b> Layers hosted as web map servrices (wms) typically on a Geoserver or Mapserver</li> <li><b>remoteDataLayer:</b> Data layer managed through the GFW API. GFW data layers such tree cover loss, GLAD alerts, and intact forest landscapes are centrally managed by Global Forest Watch team through the GFW API.</li><li><b>resourceWatchLayer:</b> Data layer managed through the RW API. RW data layers such dry spells, air quality, and wind speed are centrally managed by the Resource Watch team through the Resource Watch API.</li><li><b>globalForestWatchLayer:</b> Data layer managed through the Global Forest Watch API. Global Forest Watch data layers such Tree Cover Height are centrally managed by the Global Forest Watch team through the Global Forest Watch API.</li>
+<li><b>Tiled: </b> A tile layer is a cached ESRI MapService layer, either hosted on ArcGIS Online or ArcGIS Enterprise.</li><li><b>Webtiled: </b> Layer hosted as webtiles in z/x/y format, typically hosted in an AWS S3 bucket</li><li><b>Image: </b> Layers which are hosted on an Image Server</li><li><b>Dynamic: </b> Layers which are hosted on an Map Server, typically ESRI map image services </li><li><b>Feature: </b> layers which are hosted as feature services</li> <li><b>wms:</b> Layers hosted as web map servrices (wms) typically on a Geoserver or Mapserver</li> <li><b>remoteDataLayer:</b> Data layer managed through the GFW API. GFW data layers such tree cover loss, GLAD alerts, and intact forest landscapes are centrally managed by Global Forest Watch team through the GFW API.</li>
 
 ## Additional Parameters for specific layer types
 
@@ -39,134 +39,6 @@ For Remote data layers, users have the option to turn on layers by default and a
 "type": "remoteDataLayer",
 "uuid": "2aed67b3-3643-40d3-9c1e-8af9afb5d9e2"
 }
-```
-
-### ResourceWatchLayer
-
-For Resource Watch layers, users have the option to bring in layers from the Resource Watch api, adjust the default opacity, and adjust the sub label of the layer. For example, the following configuration would turn on the Dry Spells layer by default and set the opacity to 1 and the sub label to "(0.25°, global, 2000-2080, WRI/Vizzuality)".
-
-Breakdown of properties:<br>
-- `groudId`: the layer group that the layer falls under
-- `id`: unique id
-- `datasetURL`: resource watch api url that you make the call to to get back results
-- `datasetLegendConfigURL`: resource watch url to populate symbology in the legend and apply metadata to information modal
-- `type`: will always be "resourcewatch"
-- `order`: the order in which the layer will appear in the layer list panel
-- `origin`: will always be "rw-api"
-- `opacity`: sets the transparency of the layer
-- `sublabel`: this populates the sub-title of the layer in the layer list panel, This includes translations for es, fr, id, ka, pt and zh.
-
-```JSON
-{
-  "groupId": "GROUP_CLIMATE",
-  "id": "DRY_SPELLS",
-  "datasetURL": "https://data-api.globalforestwatch.org/dataset/nexgddp_change_dry_spells_2000_2080/latest",
-  "datasetLegendConfigURL":
-  "https://api.resourcewatch.org/v1/layer/7c497efb-1671-49bf-87a2-3c96ddb9ff88?filterIncludesByEnv=true&includes=vocabulary,metadata&env=production",
-  "type": "resourcewatch",
-  "order": 3,
-  "origin": "rw-api",
-  "opacity": 1,
-  "sublabel": {
-    "en": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
-    "es": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
-    "fr": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
-    "id": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
-    "ka": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
-    "pt": "(0.25°, global, 2000-2080, WRI/Vizzuality)",
-    "zh": "(0.25°, global, 2000-2080, WRI/Vizzuality)"
-  }
-}
-```
-
-### GlobalForestWatchLayer
-
-For Global Forest Watch layers, users have the option to bring in layers from the Global Forest Watch api using a uuid, adjust the default opacity, adjust the label and sub label of the layer, and apply symbology to the legend. For example, the following configuration would turn on the Dry Spells layer by default, set the opacity to 1, the label to "Tree cover height" and sub label to "2019, 30m, global, UMD/NASA GEDI", and apply symbology to the legend.
-
-Breakdown of properties:<br>
-- `groudId`: the layer group that the layer falls under
-- `id`: unique id
-- `uuid`: id generated from the resource watch api
-- `datasetURL`: resource watch api url that you make the call to to get back results
-- `datasetLegendConfigURL`: resource watch url to populate content in the information modal
-- `type`: will always be "flagship"
-- `layerType`: used to filter out code to generate canvas on the map (will need to reach out to developer to add code in)
-- `order`: the order in which the layer will appear in the layer list panel
-- `origin`: will always be "gfw-api"
-- `opacity`: sets the transparency of the layer
-- `label`: primary label for the layer in the layer list
-- `sublabel`: this populates the sub-title of the layer in the layer list panel, This includes translations for es, fr, id, ka, pt and zh.
-- `legend`: can setup the symbology in the legend, see https://github.com/wri/gfw-mapbuilder/wiki/Legends for the breakdown of the properties
-
-```JSON 
-{
-          "groupId": "GROUP_LC",
-          "id": "TREE_COVER_HEIGHT",
-          "order": 7,
-          "type": "flagship",
-          "uuid": "9efed1d8-164d-4adb-85a1-e62c6c5c00aa",
-          "origin": "gfw-api",
-          "layerType": "tree-cover-height",
-          "opacity": 1,
-          "label": {
-            "en": "Tree cover height",
-            "es": "Tree cover height",
-            "fr": "Tree cover height",
-            "id": "Tree cover height",
-            "ka": "Tree cover height",
-            "pt": "Tree cover height",
-            "zh": "Tree cover height",
-          },
-          "sublabel": {
-            "en": "2019, 30m, global, UMD/NASA GEDI",
-            "es": "2019, 30m, global, UMD/NASA GEDI",
-            "fr": "2019, 30m, global, UMD/NASA GEDI",
-            "id": "2019, 30m, global, UMD/NASA GEDI",
-            "ka": "2019, 30m, global, UMD/NASA GEDI",
-            "pt": "2019, 30m, global, UMD/NASA GEDI",
-            "zh": "2019, 30m, global, UMD/NASA GEDI",
-          },
-          "legend": {
-            "name": {
-              "en": "Tree cover height",
-              "es": "Tree cover height",
-              "fr": "Tree cover height",
-              "id": "Tree cover height",
-              "ka": "Tree cover height",
-              "pt": "Tree cover height",
-              "zh": "Tree cover height",
-            },
-            "type": "gradient",
-            "items": [
-              {
-                "color": "#bbffb8",
-                "value": "3m",
-                "name": {
-                  "en": "3m",
-                  "es": "3m",
-                  "fr": "3m",
-                  "id": "3m",
-                  "ka": "3m",
-                  "pt": "3m",
-                  "zh": "3m",
-                },
-              },
-              {
-                "color": "#045200",
-                "value": "30m",
-                "name": {
-                  "en": "30m",
-                  "es": "30m",
-                  "fr": "30m",
-                  "id": "30m",
-                  "ka": "30m",
-                  "pt": "30m",
-                  "zh": "30m",
-                },
-              },
-            ],
-          },
-        },
 ```
 
 ### Dynamic Layer Type
