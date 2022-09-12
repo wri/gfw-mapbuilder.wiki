@@ -50,6 +50,7 @@ Here is the process to add a Remote data layer to the Resource Watch API:
 
 Another option is you can reach out to someone on the Mapbuilder team to request that a data layer be added to the Resource Watch API.
 
+----
 
 Here is an example of a Remote data layers being added to the config file, users have the option to turn on layers by default and adjust the default opacity. For example, the following configuration would turn on the loss layer by default and set the opacity to 0.7.
 
