@@ -46,6 +46,10 @@ Here is the process to add a Remote data layer to the Resource Watch API:
 - You will now be able to use your token to create data layers. Refer to [https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference](https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference) when creating a data layer. Highly recommend using Postman to manage your data layers, [https://www.postman.com/](https://www.postman.com/). 
 - Once your data layer is created it will generate a uuid that you will need for the configuration below. Here is an example of a created data layer the `id` property is what you will use as the `uuid`, [https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/layer/356f862b-3e70-493a-997b-dc2a193410e9](https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/layer/356f862b-3e70-493a-997b-dc2a193410e9).
 
+----
+
+Another option is you can reach out to someone on the Mapbuilder team to request that a data layer be added to the Resource Watch API.
+
 
 Here is an example of a Remote data layers being added to the config file, users have the option to turn on layers by default and adjust the default opacity. For example, the following configuration would turn on the loss layer by default and set the opacity to 0.7.
 
