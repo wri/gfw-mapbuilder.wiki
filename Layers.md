@@ -37,18 +37,15 @@ For some layer types the user has the option to specify additional parameters in
 ### RemoteDataLayer
 
 Here is the process to add a Remote data layer to the Resource Watch API:
-<ul>
-<li>Request admin privileges through API for the `forest-atlas` application by using the following process:</li>
-    <ul>
-        <li>Create a RW account for the user here. This will send verification link to the registered email. The email will come from Okta - the third party auth service we use.</li>
-        <li>Once verified, use the email and password to login via the API using this doc. The response will have the token.</li>
-        <li>Add apps (platforms the layers and other resources will be used in) using this doc. The doc has example requests with app values to use.</li>
-        <li>You will need to make sure you have the `MANAGER` role to the the `forest-atlas` application</li>
-    </ul>
-<li>Once you have privileges you can generate a token by going to [https://api.resourcewatch.org/auth/generate-token](https://api.resourcewatch.org/auth/generate-token)</li>
-<li>You will now be able to use your token to create data layers. Refer to [https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference](https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference) when creating a data layer. Highly recommend using Postman to manage your data layers, [https://www.postman.com/](https://www.postman.com/). </li>
-<li>Once your data layer is created it will generate a uuid that you will need for the configuration below. Here is an example of a created data layer the `id` property is what you will use as the `uuid`, [https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/layer/356f862b-3e70-493a-997b-dc2a193410e9](https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/layer/356f862b-3e70-493a-997b-dc2a193410e9).</li>
-</ul>
+
+- Create a RW account for the user [here](https://api.resourcewatch.org/). This will send verification link to the registered email. The email will come from Okta - the third party auth service we use.
+- Once verified, use the email and password to login via the API using this [doc](https://resource-watch.github.io/doc-api/reference.html#get-lt-base-api-url-gt-auth-login). The response will have the token.
+- Add apps (platforms the layers and other resources will be used in) using this [doc](https://resource-watch.github.io/doc-api/reference.html#update-your-user-account-details). The doc has example requests with app values to use.
+- You will need to make sure you have the `MANAGER` role to the the `forest-atlas` application  
+- Once you have privileges you can generate a token by going to [https://api.resourcewatch.org/auth/generate-token](https://api.resourcewatch.org/auth/generate-token)
+- You will now be able to use your token to create data layers. Refer to [https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference](https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference) when creating a data layer. Highly recommend using Postman to manage your data layers, [https://www.postman.com/](https://www.postman.com/). 
+- Once your data layer is created it will generate a uuid that you will need for the configuration below. Here is an example of a created data layer the `id` property is what you will use as the `uuid`, [https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/layer/356f862b-3e70-493a-997b-dc2a193410e9](https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/layer/356f862b-3e70-493a-997b-dc2a193410e9).
+
 
 Here is an example of a Remote data layers being added to the config file, users have the option to turn on layers by default and adjust the default opacity. For example, the following configuration would turn on the loss layer by default and set the opacity to 0.7.
 
