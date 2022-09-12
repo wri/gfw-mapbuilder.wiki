@@ -48,7 +48,7 @@ Here is the process to add a Remote data layer to the Resource Watch API:
 
 ----
 
-Another option, if the steps above do not fit your need, is you can reach out to someone on the Mapbuilder team at [mapbuilder@wri.org](mapbuilder@wri.org) to request that a data layer be added to the Resource Watch API.
+Another option, if the steps above do not fit your need, you can reach out to someone on the Mapbuilder team at [mapbuilder@wri.org](mapbuilder@wri.org) to request that a data layer be added to the Resource Watch API.
 
 ----
 
