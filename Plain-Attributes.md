@@ -68,28 +68,28 @@ The available languages are:
 
 ### Layer / Analysis Settings
 
-| _Property_                     | _More information_ | _Data type_ | _example_                            |
-| ------------------------------ | ------------------ | ----------- | ------------------------------------ |
-| **treeCover**                  | [More info](#)     | _boolean_   | `"treeCover":true,`                  |
-| **primaryForests**             | [More info](#)     | _boolean_   | `"primaryForests":true,`             |
-| **intactForests**              | [More info](#)     | _boolean_   | `"intactForests":true,`              |
-| **treeCoverHeight**            | [More info](#)     | _boolean_   | `"treeCoverHeight":true,`            |
-| **treeMosaicLandscapes**       | [More info](#)     | _boolean_   | `"treeMosaicLandscapes":true,`       |
-| **treeCoverGain**              | [More info](#)     | _boolean_   | `"treeCoverGain":true,`              |
-| **treeCoverLoss**              | [More info](#)     | _boolean_   | `"treeCoverLoss":true,`              |
-| **aboveGroundBiomass**         | [More info](#)     | _boolean_   | `"aboveGroundBiomass":true,`         |
-| **forestCarbonNetFlux**        | [More info](#)     | _boolean_   | `"forestCarbonNetFlux":true,`        |
-| **forestCarbonGrossRemovals**  | [More info](#)     | _boolean_   | `"forestCarbonGrossRemovals":true,`  |
-| **forestCarbonGrossEmissions** | [More info](#)     | _boolean_   | `"forestCarbonGrossEmissions":true,` |
-| **carbonSequence**             | [More info](#)     | _boolean_   | `"carbonSequence":true,`             |
-| **landCover**                  | [More info](#)     | _boolean_   | `"landCover":true,`                  |
-| **umdLandCover**               | [More info](#)     | _boolean_   | `"umdLandCover":true,`               |
-| **gfwIntegratedAlertLayer**    | [More info](#)     | _boolean_   | `"gfwIntegratedAlertLayer":true,`    |
-| **viirsFires**                 | [More info](#)     | _boolean_   | `"viirsFires":true,`                 |
-| **forma**                      | [More info](#)     | _boolean_   | `"forma":true,`                      |
-| **airQuality**                 | [More info](#)     | _boolean_   | `"airQuality":true,`                 |
-| **drySpells**                  | [More info](#)     | _boolean_   | `"drySpells":true,`                  |
-| **windSpeed**                  | [More info](#)     | _boolean_   | `"windSpeed":true,`                  |                                              |
+| _Property_                     | _More information_ | _Data type_ | _Analysis_ | _example_                            |
+| ------------------------------ | ------------------ | ----------- | ---------- | ------------------------------------ |
+| **treeCover**                  | [More info](#)     | _boolean_   |            | `"treeCover":true,`                  |
+| **primaryForests**             | [More info](#)     | _boolean_   |            | `"primaryForests":true,`             |
+| **intactForests**              | [More info](#)     | _boolean_   | Yes        | `"intactForests":true,`              |
+| **treeCoverHeight**            | [More info](#)     | _boolean_   |            | `"treeCoverHeight":true,`            |
+| **treeMosaicLandscapes**       | [More info](#)     | _boolean_   |            | `"treeMosaicLandscapes":true,`       |
+| **treeCoverGain**              | [More info](#)     | _boolean_   | Yes        | `"treeCoverGain":true,`              |
+| **treeCoverLoss**              | [More info](#)     | _boolean_   | Yes        | `"treeCoverLoss":true,`              |
+| **aboveGroundBiomass**         | [More info](#)     | _boolean_   |            | `"aboveGroundBiomass":true,`         |
+| **forestCarbonNetFlux**        | [More info](#)     | _boolean_   |            | `"forestCarbonNetFlux":true,`        |
+| **forestCarbonGrossRemovals**  | [More info](#)     | _boolean_   |            | `"forestCarbonGrossRemovals":true,`  |
+| **forestCarbonGrossEmissions** | [More info](#)     | _boolean_   |            | `"forestCarbonGrossEmissions":true,` |
+| **carbonSequence**             | [More info](#)     | _boolean_   |            | `"carbonSequence":true,`             |
+| **landCover**                  | [More info](#)     | _boolean_   | Yes        | `"landCover":true,`                  |
+| **umdLandCover**               | [More info](#)     | _boolean_   |            | `"umdLandCover":true,`               |
+| **gfwIntegratedAlertLayer**    | [More info](#)     | _boolean_   | Yes        | `"gfwIntegratedAlertLayer":true,`    |
+| **viirsFires**                 | [More info](#)     | _boolean_   | Yes        | `"viirsFires":true,`                 |
+| **forma**                      | [More info](#)     | _boolean_   | Yes        | `"forma":true,`                      |
+| **airQuality**                 | [More info](#)     | _boolean_   |            | `"airQuality":true,`                 |
+| **drySpells**                  | [More info](#)     | _boolean_   |            | `"drySpells":true,`                  |
+| **windSpeed**                  | [More info](#)     | _boolean_   |            | `"windSpeed":true,`                  |
 
 ### Example Code
 
