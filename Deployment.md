@@ -4,7 +4,7 @@ Map builder can be deployed and configured using several different approaches. A
 
 ### Deployment through ArcGIS Online
 
-The simplest way to deploy a map builder is to configure the application through ArcGIS Online. The Global Forest Watch project has prepared several [youtube videos](https://github.com/wri/gfw-mapbuilder/wiki/ArcGIS-Online-Deployment) which explain how to register the map builder template with your ArcGIS Online account and create maps and custom map builder applications.
+The recommended approach to deploying a MapBuilder application requires ArcGIS Online. Visit https://mapbuilder.wri.org/ to learn more about how to use ArcGIS Online to create your application!
 
 ### Edit the base configuration HTML file
 
