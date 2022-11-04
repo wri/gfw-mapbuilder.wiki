@@ -1,9 +1,6 @@
 [Home](https://github.com/wri/gfw-mapbuilder/wiki)
 
 [Deployment](https://github.com/wri/gfw-mapbuilder/wiki/Deployment)
-  * [Use the GFW ArcGIS Online Template](https://github.com/wri/gfw-mapbuilder/wiki/ArcGIS-Online-Deployment)
-  * [Embed MapBuilder in your website](https://github.com/wri/gfw-mapbuilder/wiki/Embed-Map-builder-in-your-website)
-
 
 [Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Configuration)
 * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
