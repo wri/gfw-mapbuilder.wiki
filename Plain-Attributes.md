@@ -68,17 +68,28 @@ The available languages are:
 
 ### Layer / Analysis Settings
 
-| _Property_             | _Explanation_                                                                                                                                                   | _Data type_ | _example_                                                          |
-| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- | ------------------------------------------------------------------ |
-| **iso**                |                                                                                                                                                                 | _text_      |
-| **viirsFires**         | If true then the viirsFires layer from NASA will be included in the map                                                                                         | _boolean_   | `"viirsFires":true,`                                               |
-| **modisFires**         | If true then the modisFires layer from NASA will be included in the map                                                                                         | _boolean_   | `"modisFires":true,`                                               |
-| **intactForests**      | If true then the Intact forests layer which identifies the world’s last remaining unfragmented forest landscapes, will be included in the map                   | _boolean_   | `"intactForests":true,`                                            |
-| **aboveGroundBiomass** | If true then the above ground biomass layer which shows carbon density values of above-ground live woody biomass across the tropics will be included in the map | _boolean_   | `"aboveGroundBiomass":true,`                                       |
-| **landcover**          | If true then the global land cover layer will be included in the map                                                                                            | _boolean_   | `"landcover":true,`                                                |
-| **mangroves**          | If true then the global mangrove forest layer will be included in the map                                                                                       | _boolean_   | `"mangroves":true,`                                                |
-| **sadAlerts**          | If true then the sad alerts layer will be included in the map                                                                                                   | _boolean_   | `"sadAlerts":true,`                                                |
-| **gladAlerts**         | If true then the glad alerts layer will be included in the map                                                                                                  | _boolean_   | `"gladAlerts":true,`                                               |
+| _Property_                     | _More information_ | _Data type_ | _example_                            |
+| ------------------------------ | ------------------ | ----------- | ------------------------------------ |
+| **treeCover**                  | [More info](#)     | _boolean_   | `"treeCover":true,`                  |
+| **primaryForests**             | [More info](#)     | _boolean_   | `"primaryForests":true,`             |
+| **intactForests**              | [More info](#)     | _boolean_   | `"intactForests":true,`              |
+| **treeCoverHeight**            | [More info](#)     | _boolean_   | `"treeCoverHeight":true,`            |
+| **treeMosaicLandscapes**       | [More info](#)     | _boolean_   | `"treeMosaicLandscapes":true,`       |
+| **treeCoverGain**              | [More info](#)     | _boolean_   | `"treeCoverGain":true,`              |
+| **treeCoverLoss**              | [More info](#)     | _boolean_   | `"treeCoverLoss":true,`              |
+| **aboveGroundBiomass**         | [More info](#)     | _boolean_   | `"aboveGroundBiomass":true,`         |
+| **forestCarbonNetFlux**        | [More info](#)     | _boolean_   | `"forestCarbonNetFlux":true,`        |
+| **forestCarbonGrossRemovals**  | [More info](#)     | _boolean_   | `"forestCarbonGrossRemovals":true,`  |
+| **forestCarbonGrossEmissions** | [More info](#)     | _boolean_   | `"forestCarbonGrossEmissions":true,` |
+| **carbonSequence**             | [More info](#)     | _boolean_   | `"carbonSequence":true,`             |
+| **landCover**                  | [More info](#)     | _boolean_   | `"landCover":true,`                  |
+| **umdLandCover**               | [More info](#)     | _boolean_   | `"umdLandCover":true,`               |
+| **gfwIntegratedAlertLayer**    | [More info](#)     | _boolean_   | `"gfwIntegratedAlertLayer":true,`    |
+| **viirsFires**                 | [More info](#)     | _boolean_   | `"viirsFires":true,`                 |
+| **forma**                      | [More info](#)     | _boolean_   | `"forma":true,`                      |
+| **airQuality**                 | [More info](#)     | _boolean_   | `"airQuality":true,`                 |
+| **drySpells**                  | [More info](#)     | _boolean_   | `"drySpells":true,`                  |
+| **windSpeed**                  | [More info](#)     | _boolean_   | `"windSpeed":true,`                  |                                              |
 
 ### Example Code
 
