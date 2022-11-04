@@ -1,6 +1,6 @@
-[Home](https://github.com/wri/gfw-mapbuilder/wiki)
-[Deployment](https://github.com/wri/gfw-mapbuilder/wiki/Deployment)
-[Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Configuration)
+[Home](https://github.com/wri/gfw-mapbuilder/wiki)<br />
+[Deployment](https://github.com/wri/gfw-mapbuilder/wiki/Deployment)<br />
+[Configuration](https://github.com/wri/gfw-mapbuilder/wiki/Configuration)<br />
 * [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)
     * [Print Layout Template](https://github.com/wri/gfw-mapbuilder/wiki/Print-Layout-Template)
 * [Layer Panel](https://github.com/wri/gfw-mapbuilder/wiki/Layer-Panel)
