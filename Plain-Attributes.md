@@ -68,27 +68,28 @@ The available languages are:
 
 ### Layer / Analysis Settings
 
-| _Property_                     | _More information_                                                                                                     | _Data type_ | _Analysis_ | _example_                            |
-| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------- | ----------- | ---------- | ------------------------------------ |
-| **treeCover**                  | [More info](https://glad.umd.edu/dataset/global-2010-tree-cover-30-m)                                                  | _boolean_   |            | `"treeCover":true,`                  |
-| **primaryForests**             | [More info](http://iopscience.iop.org/article/10.1088/1748-9326/aacd1c/meta)                                           | _boolean_   |            | `"primaryForests":true,`             |
-| **intactForests**              | [More info](http://intactforests.org)                                                                                  | _boolean_   | Yes        | `"intactForests":true,`              |
-| **treeCoverHeight**            | [More info](https://doi.org/10.1016/j.rse.2020.112165)                                                                 | _boolean_   |            | `"treeCoverHeight":true,`            |
-| **treeMosaicLandscapes**       | [More info](https://data-api.globalforestwatch.org/dataset/wri_trees_in_mosaic_landscapes)                             | _boolean_   |            | `"treeMosaicLandscapes":true,`       |
-| **treeCoverGain**              | [More info](http://earthenginepartners.appspot.com/science-2013-global-forest)                                         | _boolean_   | Yes        | `"treeCoverGain":true,`              |
-| **treeCoverLoss**              | [More info](http://earthenginepartners.appspot.com/science-2013-global-forest)                                         | _boolean_   | Yes        | `"treeCoverLoss":true,`              |
-| **aboveGroundBiomass**         | [More info](https://data-api.globalforestwatch.org/dataset/whrc_aboveground_biomass_stock_2000)                        | _boolean_   |            | `"aboveGroundBiomass":true,`         |
-| **forestCarbonNetFlux**        | [More info](https://data-api.globalforestwatch.org/dataset/gfw_forest_carbon_net_flux)                                 | _boolean_   |            | `"forestCarbonNetFlux":true,`        |
-| **forestCarbonGrossRemovals**  | [More info](https://data-api.globalforestwatch.org/dataset/gfw_forest_carbon_gross_removals)                           | _boolean_   |            | `"forestCarbonGrossRemovals":true,`  |
-| **forestCarbonGrossEmissions** | [More info](https://data-api.globalforestwatch.org/dataset/gfw_forest_carbon_gross_emissions)                          | _boolean_   |            | `"forestCarbonGrossEmissions":true,` |
-| **carbonSequence**             | [More info](https://data-api.globalforestwatch.org/dataset/gfw_full_extent_aboveground_carbon_potential_sequestration) | _boolean_   |            | `"carbonSequence":true,`             |
-| **landCover**                  | [More info](http://due.esrin.esa.int/page_globcover.php)                                                               | _boolean_   | Yes        | `"landCover":true,`                  |
-| **umdLandCover**               | [More info](https://data-api.globalforestwatch.org/dataset/umd_land_cover_2000_2020)                                   | _boolean_   |            | `"umdLandCover":true,`               |
-| **gfwIntegratedAlertLayer**    | [More info](https://data-api.globalforestwatch.org/dataset/gfw_integrated_alerts)                                      | _boolean_   | Yes        | `"gfwIntegratedAlertLayer":true,`    |
-| **viirsFires**                 | [More info](https://firms.modaps.eosdis.nasa.gov)                                                                      | _boolean_   | Yes        | `"viirsFires":true,`                 |
-| **airQuality**                 | [More info](https://data-api.globalforestwatch.org/dataset/tropomi_avg_nitrogen_dioxide_last_month)                    | _boolean_   |            | `"airQuality":true,`                 |
-| **drySpells**                  | [More info](https://data-api.globalforestwatch.org/dataset/nexgddp_change_dry_spells_2000_2080)                        | _boolean_   |            | `"drySpells":true,`                  |
-| **windSpeed**                  | [More info](https://data-api.globalforestwatch.org/dataset/dtu_wb_wind_speed_potential_2001_2010)                      | _boolean_   |            | `"windSpeed":true,`                  |
+| _Layer_                                                                                                                                     | _Property_                     | _Data type_ | _Analysis_ | _example_                            |
+| ------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | ----------- | ---------- | ------------------------------------ |
+| [Tree Cover](https://glad.umd.edu/dataset/global-2010-tree-cover-30-m)                                                                      | **treeCover**                  | _boolean_   |            | `"treeCover":true,`                  |
+| [Primary Forest](http://iopscience.iop.org/article/10.1088/1748-9326/aacd1c/meta)                                                           | **primaryForests**             | _boolean_   |            | `"primaryForests":true,`             |
+| [Intact Forests](http://intactforests.org)                                                                                                  | **intactForests**              | _boolean_   | Yes        | `"intactForests":true,`              |
+| [Tree Cover Height](https://doi.org/10.1016/j.rse.2020.112165)                                                                              | **treeCoverHeight**            | _boolean_   |            | `"treeCoverHeight":true,`            |
+| [Trees in Mosaic Landscapes](https://data-api.globalforestwatch.org/dataset/wri_trees_in_mosaic_landscapes)                                 | **treeMosaicLandscapes**       | _boolean_   |            | `"treeMosaicLandscapes":true,`       |
+| [Tree Cover Gain](http://earthenginepartners.appspot.com/science-2013-global-forest)                                                        | **treeCoverGain**              | _boolean_   | Yes        | `"treeCoverGain":true,`              |
+| [Tree Cover Loss](http://earthenginepartners.appspot.com/science-2013-global-forest)                                                        | **treeCoverLoss**              | _boolean_   | Yes        | `"treeCoverLoss":true,`              |
+| [Aboveground Biomass](https://data-api.globalforestwatch.org/dataset/whrc_aboveground_biomass_stock_2000)                                   | **aboveGroundBiomass**         | _boolean_   |            | `"aboveGroundBiomass":true,`         |
+| [Forest Carbon (Net Flux)](https://data-api.globalforestwatch.org/dataset/gfw_forest_carbon_net_flux)                                       | **forestCarbonNetFlux**        | _boolean_   |            | `"forestCarbonNetFlux":true,`        |
+| [Forest Carbon (Gross Removals)](https://data-api.globalforestwatch.org/dataset/gfw_forest_carbon_gross_removals)                           | **forestCarbonGrossRemovals**  | _boolean_   |            | `"forestCarbonGrossRemovals":true,`  |
+| [Forest Carbon (Gross Emissions)](https://data-api.globalforestwatch.org/dataset/gfw_forest_carbon_gross_emissions)                         | **forestCarbonGrossEmissions** | _boolean_   |            | `"forestCarbonGrossEmissions":true,` |
+| [Potential Carbon Sequestration](https://data-api.globalforestwatch.org/dataset/gfw_full_extent_aboveground_carbon_potential_sequestration) | **carbonSequence**             | _boolean_   |            | `"carbonSequence":true,`             |
+| [ESA Land Cover](http://due.esrin.esa.int/page_globcover.php)                                                                               | **landCover**                  | _boolean_   | Yes        | `"landCover":true,`                  |
+| [UMD Land Cover](https://data-api.globalforestwatch.org/dataset/umd_land_cover_2000_2020)                                                   | **umdLandCover**               | _boolean_   |            | `"umdLandCover":true,`               |
+| [Integrated Deforestation Alerts](https://data-api.globalforestwatch.org/dataset/gfw_integrated_alerts)                                     | **gfwIntegratedAlertLayer**    | _boolean_   | Yes        | `"gfwIntegratedAlertLayer":true,`    |
+| [VIIRS Fire Alerts](https://firms.modaps.eosdis.nasa.gov)                                                                                   | **viirsFires**                 | _boolean_   | Yes        | `"viirsFires":true,`                 |
+| [Air Quality](https://data-api.globalforestwatch.org/dataset/tropomi_avg_nitrogen_dioxide_last_month)                                       | **airQuality**                 | _boolean_   |            | `"airQuality":true,`                 |
+| [Dry Spells](https://data-api.globalforestwatch.org/dataset/nexgddp_change_dry_spells_2000_2080)                                            | **drySpells**                  | _boolean_   |            | `"drySpells":true,`                  |
+| [Wind Speed](https://data-api.globalforestwatch.org/dataset/dtu_wb_wind_speed_potential_2001_2010)                                          | **windSpeed**                  | _boolean_   |            | `"windSpeed":true,`                  |
+
 
 ### Example Code
 
