@@ -137,13 +137,13 @@ In this example we configure a tiled service for Global wetlands provided by CIF
 ```JSON
 {
         "order": 3,
-		"id": "Globalwetlands",
+		"id": "WorldEcosystems",
         "type": "tiled",
-        "url": "https://tiles.arcgis.com/tiles/P8Cok4qAP1sTVE59/arcgis/rest/services/World_Wetland_2016_CIFOR/MapServer",
+        "url": "https://tiles.arcgis.com/tiles/P3ePLMYs2RVChkJx/arcgis/rest/services/World_Ecosystems/MapServer",
 		"layerIds": [0],
 		"label":{
-			"en":"Global Wetlands (CIFOR, 2016)",
-                        "fr":"Zones humides globales (CIFOR, 2016)"
+			"en":"World Ecosystems",
+                        "fr":"Écosystèmes mondiaux"
       }}
 ```
 ### WMS
