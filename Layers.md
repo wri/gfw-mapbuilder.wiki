@@ -4,20 +4,20 @@ A layer group contains a list of layers. Each layer group must include at least 
 
 The table below outlines the value attribute pairs which can be defined for layers. Some layer types have additional fields which are mandatory.
 
-*Property* | *Explanation* | *Data type*|*Example*
--------:|-----------------------------|----------|----------
-**id**| Unique layer id | *string* |`"id": "GLAD",`
-**order**| Controls the ordering othe  | *string* |`"order": 2,`
-**type**| Type of layer <p>The following layer types are currently supported<li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>wms</li><li>remoteDataLayer</li></p>     |*string* |`"type": "dynamic",`
-**label**|Contains a list of label objects|*[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)*|```"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},```
-**Url**| Url for the service  | *string* |`"url": "https://gis-gfw.wri.org/arcgis/rest/services/forest_change/MapServer",`
-**opacity** *(optional)* |specifies the transparency of the layer upon load,value may range range from 0 to 1. If this value is not specified then the default is |*numeric*|`"opacity":0.5,`
-**Technical Name** *(optional)*| Technical name for the GFW Metadata API| *string* |`"technicalName": "tree_cover",`
-**Visible** *(optional)*| Indicates if layer is visible when application opens, if the value is not specified the default is false|boolean |`"visible": true,`
-**LegendLayer** *(optional)*| Layer id for an extra legend on GFW server, used to replace standard legends or add legends to layer which do not have one. | List |`"legendLayer": [0],`
-**PortalItemId** *(optional)*| Item id is used to bring in metadata via a created ArcGIS Online hosted feature layer or tile layer. If included, it will insert a itemId to the metadata query and then populate the information modal with the corresponding values|*string*|`"portalItemId": "a0eb6a461c0e43e0a1019a26d6d46076"`,`
-**Popup** *(optional)*| Specifies the attributes will appear in the data tab when a user clicks on a polygon. Do not include if the layer does not need a popup | Title list and Content list |See [popup](https://github.com/wri/gfw-mapbuilder/wiki/popup) page,
-**Dashboard Icon** *(optional)*| Adds an icon to the left of the 'i' icon to a layer in the layer panel. Clicking this icon directs to an external analysis dashboard or other site containing additional information about the corresponding layer. | *string*|See [dashboard icon](https://github.com/wri/gfw-mapbuilder/wiki/Editing-the-dashboard-icon) page
+|                      _Property_ | _Explanation_                                                                                                                                                                                                                         | _Data type_                                                                 | _Example_                                                                                        |
+| ------------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+|                          **id** | Unique layer id                                                                                                                                                                                                                       | _string_                                                                    | `"id": "GLAD",`                                                                                  |
+|                       **order** | Controls the ordering othe                                                                                                                                                                                                            | _string_                                                                    | `"order": 2,`                                                                                    |
+|                        **type** | Type of layer <p>The following layer types are currently supported<li>tiled</li><li>webtiled</li><li>image</li><li>dynamic</li><li>feature</li><li>wms</li><li>remoteDataLayer</li></p>                                               | _string_                                                                    | `"type": "dynamic",`                                                                             |
+|                       **label** | Contains a list of label objects                                                                                                                                                                                                      | _[Label Objects](https://github.com/wri/gfw-mapbuilder/wiki/Label-Objects)_ | `"label": {"en": "Protected Areas","fr": "Zones protégées","sp": "Áreas protegidas"},`           |
+|                         **Url** | Url for the service                                                                                                                                                                                                                   | _string_                                                                    | `"url": "https://gis-gfw.wri.org/arcgis/rest/services/forest_change/MapServer",`                 |
+|        **opacity** _(optional)_ | specifies the transparency of the layer upon load,value may range range from 0 to 1. If this value is not specified then the default is                                                                                               | _numeric_                                                                   | `"opacity":0.5,`                                                                                 |
+| **Technical Name** _(optional)_ | Technical name for the GFW Metadata API                                                                                                                                                                                               | _string_                                                                    | `"technicalName": "tree_cover",`                                                                 |
+|        **Visible** _(optional)_ | Indicates if layer is visible when application opens, if the value is not specified the default is false                                                                                                                              | boolean                                                                     | `"visible": true,`                                                                               |
+|    **LegendLayer** _(optional)_ | Layer id for an extra legend on GFW server, used to replace standard legends or add legends to layer which do not have one.                                                                                                           | List                                                                        | `"legendLayer": [0],`                                                                            |
+|   **PortalItemId** _(optional)_ | Item id is used to bring in metadata via a created ArcGIS Online hosted feature layer or tile layer. If included, it will insert a itemId to the metadata query and then populate the information modal with the corresponding values | _string_                                                                    | `"portalItemId": "a0eb6a461c0e43e0a1019a26d6d46076"`,`                                           |
+|          **Popup** _(optional)_ | Specifies the attributes will appear in the data tab when a user clicks on a polygon. Do not include if the layer does not need a popup                                                                                               | Title list and Content list                                                 | See [popup](https://github.com/wri/gfw-mapbuilder/wiki/popup) page,                              |
+| **Dashboard Icon** _(optional)_ | Adds an icon to the left of the 'i' icon to a layer in the layer panel. Clicking this icon directs to an external analysis dashboard or other site containing additional information about the corresponding layer.                   | _string_                                                                    | See [dashboard icon](https://github.com/wri/gfw-mapbuilder/wiki/Editing-the-dashboard-icon) page |
 
 ## Layer Types
 
@@ -28,8 +28,7 @@ The table below outlines the value attribute pairs which can be defined for laye
 <li><b>Feature: </b> layers which are hosted as feature services</li> 
 <li><b>wms:</b> Layers hosted as web map servrices (wms) typically on a Geoserver or Mapserver</li> 
 <li><b>remoteDataLayer:</b> This data layer is managed through the Resource Watch API, https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference. 
-Resource Watch data layers such as Tree Cover Loss, GLAD Alerts, and Intact Forest Landscapes are centrally managed by the Resource Watch and Mapbuilder team through the Resource Watch API. 
-
+Resource Watch data layers such as Tree Cover Loss, GLAD Alerts, and Intact Forest Landscapes are centrally managed by the Resource Watch and Mapbuilder team through the Resource Watch API.
 
 ## Additional Parameters for specific layer types
 
@@ -44,14 +43,14 @@ Here is the process to add a Remote data layer to the Resource Watch API:
 - Add apps (platforms the layers and other resources will be used in) using this [doc](https://resource-watch.github.io/doc-api/reference.html#update-your-user-account-details). The doc has example requests with app values to use.
 - You will need to make sure you have the `MANAGER` role to the the `forest-atlas` application by sending a request to [mapbuilder@wri.org](mapbuilder@wri.org)
 - Once you have privileges you can generate a token by going to [https://api.resourcewatch.org/auth/generate-token](https://api.resourcewatch.org/auth/generate-token)
-- You will now be able to use your token to create data layers. Refer to [https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference](https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference) when creating a data layer. Highly recommend using Postman to manage your data layers, [https://www.postman.com/](https://www.postman.com/). 
+- You will now be able to use your token to create data layers. Refer to [https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference](https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference) when creating a data layer. Highly recommend using Postman to manage your data layers, [https://www.postman.com/](https://www.postman.com/).
 - Once your data layer is created it will generate a uuid that you will need for the configuration below. Here is an example of a created data layer the `id` property is what you will use as the `uuid`, [https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/layer/356f862b-3e70-493a-997b-dc2a193410e9](https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/layer/356f862b-3e70-493a-997b-dc2a193410e9).
 
-----
+---
 
 Another option, if the steps above do not fit your need, you can reach out to someone on the Mapbuilder team at [mapbuilder@wri.org](mapbuilder@wri.org) to request that a data layer be added to the Resource Watch API.
 
-----
+---
 
 Here is an example of a Remote data layers being added to the config file, users have the option to turn on layers by default and adjust the default opacity. For example, the following configuration would turn on the loss layer by default and set the opacity to 0.7.
 
@@ -67,29 +66,30 @@ Here is an example of a Remote data layers being added to the config file, users
 ```
 
 ### Dynamic Layer Type
-*Property* | *Explanation* | *Data type*|*Example*
--------:|------|----------|----------
-LayerIDs|List of layers from the service to include in the mapbuilder layer| List |`"layerIds": [1,2],`
-**filterField** *(optional)*|An optional list of fields used to add a filter for a specific field to the layer. Supports using different fields for different languages. [Click here](https://github.com/wri/gfw-mapbuilder/wiki/Layers#layer-filtering) for more details on adding filters.| List of filters fields |`"filterField": {"en":"Category_EN","ka":"Category_KA"}`
-**filterField** *(optional)*|An optional list of labels for the filter. Supports using different fields for different languages. [Click here](https://github.com/wri/gfw-mapbuilder/wiki/Layers#layer-filtering) for more details on adding filter| List of filters labels |`"filterLabel": {"en": "Filter by Category","ka": "Filter by Category"}`
+
+|                   _Property_ | _Explanation_                                                                                                                                                                                                                                                   | _Data type_            | _Example_                                                                |
+| ---------------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- | ------------------------------------------------------------------------ |
+|                     LayerIDs | List of layers from the service to include in the mapbuilder layer                                                                                                                                                                                              | List                   | `"layerIds": [1,2],`                                                     |
+| **filterField** _(optional)_ | An optional list of fields used to add a filter for a specific field to the layer. Supports using different fields for different languages. [Click here](https://github.com/wri/gfw-mapbuilder/wiki/Layers#layer-filtering) for more details on adding filters. | List of filters fields | `"filterField": {"en":"Category_EN","ka":"Category_KA"}`                 |
+| **filterField** _(optional)_ | An optional list of labels for the filter. Supports using different fields for different languages. [Click here](https://github.com/wri/gfw-mapbuilder/wiki/Layers#layer-filtering) for more details on adding filter                                           | List of filters labels | `"filterLabel": {"en": "Filter by Category","ka": "Filter by Category"}` |
 
 ### Webtiled Layer Type
 
-*Property* | *Explanation* | *Data type*|*Example*
--------:|------|----------|----------
-**subDomains** *(optional)*|Subdomains webtile URL to load balance requests. Ie https://{subdomain}.url.com/webtiles/{z}/{x}/{y}|*List* |`"subDomains": [0,1,2,3],`
+|                  _Property_ | _Explanation_                                                                                        | _Data type_ | _Example_                  |
+| --------------------------: | ---------------------------------------------------------------------------------------------------- | ----------- | -------------------------- |
+| **subDomains** _(optional)_ | Subdomains webtile URL to load balance requests. Ie https://{subdomain}.url.com/webtiles/{z}/{x}/{y} | _List_      | `"subDomains": [0,1,2,3],` |
 
 ### Image Layer Type
 
-*Property* | *Explanation* | *Data type*|*Example*
--------:|------|----------|----------
-**Colormap** *(optional)*|Overwrites the rendering rule for colormap raster function of an image service |*List*|"colormap": `[[1,0,179,0]],`
+|                _Property_ | _Explanation_                                                                  | _Data type_ | _Example_                    |
+| ------------------------: | ------------------------------------------------------------------------------ | ----------- | ---------------------------- |
+| **Colormap** _(optional)_ | Overwrites the rendering rule for colormap raster function of an image service | _List_      | "colormap": `[[1,0,179,0]],` |
 
 ### WMS
 
-*Property* | *Explanation* | *Data type*|*Example*
--------:|------|----------|----------
-**layerName**|The name of the layer from the WMS service to include| *string* |`"layerName": "topp:states"`
+|    _Property_ | _Explanation_                                         | _Data type_ | _Example_                    |
+| ------------: | ----------------------------------------------------- | ----------- | ---------------------------- |
+| **layerName** | The name of the layer from the WMS service to include | _string_    | `"layerName": "topp:states"` |
 
 ## Sample layer configurations:
 
@@ -98,7 +98,6 @@ The examples below show how to configure some common layer types. The examples b
 ### Feature Service
 
 In this example we create a layer called "RSPO Oil Palm Concession" and have specified labels in English and French. The layer will be the first layer in the group. There is no popup configured for this layer. Consult the popup section for additional information on how to configure a popup to show the layers attributes.
-
 
 ```JSON
 {
@@ -146,6 +145,7 @@ In this example we configure a tiled service for Global wetlands provided by CIF
                         "fr":"Écosystèmes mondiaux"
       }}
 ```
+
 ### WMS
 
 In this example we configure a WMS service showing the boundaries of the United States.
@@ -181,6 +181,7 @@ In this example we configure a WMS service showing the boundaries of the United 
 		}
 		}
 ```
+
 ### Creating a layer group.
 
 Below we can see how the layers specified above can be merged into a single layer group called my example layer group.
@@ -237,6 +238,7 @@ Below we can see how the layers specified above can be merged into a single laye
       }]
 }
 ```
+
 ## Layer Filtering:
 
 Mapbuilder has an option to expose an attribute and let users filter based on the unique fields in the attribute table. This option is currently only available for dynamic and feature layers. Below is a screenshot of what this might look like in a mapbuilder application. In this mapbuilder, users are able to filter the protected area layer based on the type of protected area.
@@ -282,16 +284,17 @@ MapBuilder also supports adding a layer toggle which let's the user switch betwe
 
 In this example, the user can toggle between the two different feature layers, named recent alerts and All Alerts. This is done by specifying an array of layer versions for the layer. For a versioned layer the layer configuration must include:
 
-* `id` for the layer
-* `type`
-* Object of `label` listing labels in different languages
-* Object of `versionHeaderText` which lists the label for the layer version toggle in different languages
-* Array of layer `versions`.
+- `id` for the layer
+- `type`
+- Object of `label` listing labels in different languages
+- Object of `versionHeaderText` which lists the label for the layer version toggle in different languages
+- Array of layer `versions`.
 
 The Array for each layer `versions` specify:
-* Object of `label` listing labels for layer in different languages
-* `url`
-* `LayerID` for versioned layers where the type is `dynamic`
+
+- Object of `label` listing labels for layer in different languages
+- `url`
+- `LayerID` for versioned layers where the type is `dynamic`
 
 An example configuration is shown below.
 
@@ -332,16 +335,16 @@ From the screenshot, we see that five layers are nested under the orthophotos gr
 
 For the layer, you must specify:
 
-* `id`
-* `order`. Specifies the order of layer within the layer group
-* Object of `label` listing labels in different languages
+- `id`
+- `order`. Specifies the order of layer within the layer group
+- Object of `label` listing labels in different languages
 
 Each Layer should contain an array of nestedLayers. For each nestedLayer, specify a minimum of:
 
-* `id`
-* Object of `label` listing labels in different languages
-* `order` Specifies the order of layer within the nested layer group
-* `type` of layer
+- `id`
+- Object of `label` listing labels in different languages
+- `order` Specifies the order of layer within the nested layer group
+- `type` of layer
 
 Below is an example of a configuration for a nested Layer group.
 
@@ -440,24 +443,27 @@ Below is an example of a configuration for a nested Layer group.
 
 ## Layer Metadata:
 
-### Webmap groups
+<!-- ### Webmap groups
 
 For layers which come from the webmap group the following logic is used:
 * Full extended metadata from ArcGIS Online is used if the metadata is defined in ArcGIS Online for your item (https://doc.arcgis.com/en/arcgis-online/manage-data/metadata.htm)
 * If extended metadata is not defined, then the description and summary will be used instead
 * If the layer added is an ArcGIS **Feature Service** or **MapService** and the service was added to the map via a url, the metadata from the itself layer will be used.
+ -->
 
 ### Non-Webmap groups
 
 For layers which are configured through the configuration, the following logic is used:
-* If the Technical name for a layer is specified then the metadata for the layer will be pulled from the GFW Metdata API
+
+- If the Technical name for a layer is specified then the metadata for the layer will be pulled from the GFW Metdata API
   **Coordinate** with the GFW team to obtain access to the form for adding metadata to the GFW Metadata API
 
-* If the layer is stored in the API, and includes a metadata url the source used will be the metadata
+- If the layer is stored in the API, and includes a metadata url the source used will be the metadata
 
-* If the technical name is not specified and the data is hosted through ArcGIS (Feature of MapService Layer) metadata from the layer will be used. Make sure your layer includes metadata before you publish it
+- If the technical name is not specified and the data is hosted through ArcGIS (Feature of MapService Layer) metadata from the layer will be used. Make sure your layer includes metadata before you publish it
 
 ## Using extralayers layer group:
+
 Layer group `extraLayers` accepts an array of layer objects that follow established config requirements. Any **dynamic** or **feature layer** is accepted in this group. Any layer added to this group will not be visible in the left layer panel, will not be visible in the legend, and will not be queryable. This can be beneficial if you have a dataset you would like to include but you do not want it to be toggled on/off in left panel or appear in the legend.
 
 To use a specific country mask, you use the layer object config in the example below. ISO code for the country should also be specified in config (see [Plain Attributes](https://github.com/wri/gfw-mapbuilder/wiki/Plain-Attributes)).
