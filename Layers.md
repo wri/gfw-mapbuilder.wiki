@@ -46,6 +46,8 @@ Here is the process to add a Remote data layer to the Resource Watch API:
 - You will now be able to use your token to create data layers. Refer to [https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference](https://resource-watch.github.io/doc-api/reference.html#resource-watch-api-reference) when creating a data layer. Highly recommend using Postman to manage your data layers, [https://www.postman.com/](https://www.postman.com/).
 - Once your data layer is created it will generate a uuid that you will need for the configuration below. Here is an example of a created data layer the `id` property is what you will use as the `uuid`, [https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/layer/356f862b-3e70-493a-997b-dc2a193410e9](https://production-api.globalforestwatch.org/v1/dataset/4f633c1b-af4c-435a-af01-4bba913f5041/layer/356f862b-3e70-493a-997b-dc2a193410e9).
 
+> For the full API requests to create the dataset and layer — including example `layerConfig` and `legendConfig` payloads and how to update an existing layer — see [Adding Layers to the GFW API](https://github.com/wri/gfw-mapbuilder/wiki/Adding-Layers-to-the-GFW-API).
+
 ---
 
 Another option, if the steps above do not fit your need, you can reach out to someone on the Mapbuilder team at [mapbuilder@wri.org](mapbuilder@wri.org) to request that a data layer be added to the Resource Watch API.
